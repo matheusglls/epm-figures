@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='figS12_meta_regression' viewBox='0 0 720 331.2' width='720' height='331.2'>
+ <defs id='figS12_meta_regression_defs'>
+  <clipPath id='figS12_meta_regression_c1'>
+   <rect x='0' y='0' width='720' height='331.2'/>
+  </clipPath>
+  <clipPath id='figS12_meta_regression_c2'>
+   <rect x='147.72' y='5.48' width='566.8' height='175.46'/>
+  </clipPath>
+  <clipPath id='figS12_meta_regression_c3'>
+   <rect x='147.72' y='186.42' width='566.8' height='113.9'/>
+  </clipPath>
+  <clipPath id='figS12_meta_regression_c4'>
+   <rect x='5.48' y='5.48' width='16.65' height='175.46'/>
+  </clipPath>
+  <clipPath id='figS12_meta_regression_c5'>
+   <rect x='5.48' y='186.42' width='16.65' height='113.9'/>
+  </clipPath>
+ </defs>
+ <g id='figS12_meta_regression_rootg' class='ggiraph-svg-rootg'>
+  <g clip-path='url(#figS12_meta_regression_c1)'>
+   <rect x='0' y='0' width='720' height='331.2' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>
+   <rect x='0' y='0' width='720' height='331.2' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS12_meta_regression_c2)'>
+   <rect x='147.72' y='5.48' width='566.8' height='175.46' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='187.23,180.94 187.23,5.48' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='255.93,180.94 255.93,5.48' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='324.63,180.94 324.63,5.48' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='393.34,180.94 393.34,5.48' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='255.93' y1='180.94' x2='255.93' y2='5.48' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='276.37' y1='39.34' x2='410.16' y2='39.34' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='204.53' y1='70.12' x2='331.88' y2='70.12' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.44' y1='100.91' x2='267.65' y2='100.91' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='250.58' y1='131.69' x2='258.01' y2='131.69' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='233.9' y1='162.47' x2='254.83' y2='162.47' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figS12_meta_regression_e1' cx='343.27' cy='39.34' r='2.35pt' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Replication vs original&amp;lt;br/&amp;gt;12.7 [3.0, 22.4]&amp;lt;br/&amp;gt;p = 0.01, 46 studies'/>
+   <circle id='figS12_meta_regression_e2' cx='268.2' cy='70.12' r='2.35pt' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Rat vs mouse&amp;lt;br/&amp;gt;1.8 [-7.5, 11.1]&amp;lt;br/&amp;gt;p = 0.69, 46 studies'/>
+   <circle id='figS12_meta_regression_e3' cx='243.55' cy='100.91' r='2.35pt' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Age at the test, each 30 days&amp;lt;br/&amp;gt;-1.8 [-5.3, 1.7]&amp;lt;br/&amp;gt;p = 0.30, 36 studies'/>
+   <circle id='figS12_meta_regression_e4' cx='254.3' cy='131.69' r='2.35pt' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Body weight, each 10% more*&amp;lt;br/&amp;gt;-0.2 [-0.8, 0.3]&amp;lt;br/&amp;gt;p = 0.38, 39 studies'/>
+   <circle id='figS12_meta_regression_e5' cx='244.36' cy='162.47' r='2.35pt' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Light, each doubling of lux&amp;lt;br/&amp;gt;-1.7 [-3.2, -0.2]&amp;lt;br/&amp;gt;p = 0.03, 28 studies'/>
+   <text x='455.17' y='42.67' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>12.7 [3.0, 22.4]</text>
+   <text x='455.17' y='73.45' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>1.8 [-7.5, 11.1]</text>
+   <text x='455.17' y='104.23' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>-1.8 [-5.3, 1.7]</text>
+   <text x='455.17' y='135.01' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>-0.2 [-0.8, 0.3]</text>
+   <text x='455.17' y='165.8' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>-1.7 [-3.2, -0.2]</text>
+   <text x='592.57' y='42.67' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>0.01</text>
+   <text x='592.57' y='73.45' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>0.69</text>
+   <text x='592.57' y='104.23' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>0.30</text>
+   <text x='592.57' y='135.01' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>0.38</text>
+   <text x='592.57' y='165.8' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>0.03</text>
+   <text x='647.54' y='42.67' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>46</text>
+   <text x='647.54' y='73.45' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>46</text>
+   <text x='647.54' y='104.23' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>36</text>
+   <text x='647.54' y='135.01' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>39</text>
+   <text x='647.54' y='165.8' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>28</text>
+   <text x='455.17' y='16.12' font-size='7.26pt' font-weight='bold' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Difference [95% CI]</text>
+   <text x='592.57' y='16.12' font-size='7.26pt' font-weight='bold' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>p</text>
+   <text x='647.54' y='16.12' font-size='7.26pt' font-weight='bold' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Studies</text>
+   <rect x='147.72' y='5.48' width='566.8' height='175.46' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS12_meta_regression_c3)'>
+   <rect x='147.72' y='186.42' width='566.8' height='113.9' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='187.23,300.32 187.23,186.42' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='255.93,300.32 255.93,186.42' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='324.63,300.32 324.63,186.42' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='393.34,300.32 393.34,186.42' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='255.93' y1='300.32' x2='255.93' y2='186.42' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='239.6' y1='220.28' x2='421.99' y2='220.28' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='192.06' y1='251.06' x2='339.65' y2='251.06' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='220.07' y1='281.85' x2='270.09' y2='281.85' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figS12_meta_regression_e6' cx='330.79' cy='220.28' r='2.35pt' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Replication vs original&amp;lt;br/&amp;gt;10.9 [-2.4, 24.2]&amp;lt;br/&amp;gt;p = 0.10, 36 studies'/>
+   <circle id='figS12_meta_regression_e7' cx='265.85' cy='251.06' r='2.35pt' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Rat vs mouse&amp;lt;br/&amp;gt;1.4 [-9.3, 12.2]&amp;lt;br/&amp;gt;p = 0.77, 36 studies'/>
+   <circle id='figS12_meta_regression_e8' cx='245.08' cy='281.85' r='2.35pt' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Age at the test, each 30 days&amp;lt;br/&amp;gt;-1.6 [-5.2, 2.1]&amp;lt;br/&amp;gt;p = 0.38, 36 studies'/>
+   <text x='455.17' y='223.61' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>10.9 [-2.4, 24.2]</text>
+   <text x='455.17' y='254.39' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>1.4 [-9.3, 12.2]</text>
+   <text x='455.17' y='285.17' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>-1.6 [-5.2, 2.1]</text>
+   <text x='592.57' y='223.61' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>0.10</text>
+   <text x='592.57' y='254.39' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>0.77</text>
+   <text x='592.57' y='285.17' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>0.38</text>
+   <text x='647.54' y='223.61' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>36</text>
+   <text x='647.54' y='254.39' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>36</text>
+   <text x='647.54' y='285.17' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>36</text>
+   <rect x='147.72' y='186.42' width='566.8' height='113.9' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS12_meta_regression_c4)'>
+   <rect x='5.48' y='5.48' width='16.65' height='175.46' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text transform='translate(16.83,136.27) rotate(-90.00)' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>One variable at a time</text>
+  </g>
+  <g clip-path='url(#figS12_meta_regression_c5)'>
+   <rect x='5.48' y='186.42' width='16.65' height='113.9' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text transform='translate(16.83,291.07) rotate(-90.00)' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>Three variables together</text>
+  </g>
+  <g clip-path='url(#figS12_meta_regression_c1)'>
+   <polyline points='187.23,303.06 187.23,300.32' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='255.93,303.06 255.93,300.32' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='324.63,303.06 324.63,300.32' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='393.34,303.06 393.34,300.32' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='180.87' y='311.3' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>-10</text>
+   <text x='253.48' y='311.3' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0</text>
+   <text x='319.74' y='311.3' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>10</text>
+   <text x='388.44' y='311.3' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>20</text>
+   <text x='40.51' y='165.5' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Light, each doubling of lux</text>
+   <text x='24.87' y='134.72' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Body weight, each 10% more*</text>
+   <text x='28.75' y='103.93' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Age at the test, each 30 days</text>
+   <text x='88.99' y='73.15' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Rat vs mouse</text>
+   <text x='57.2' y='42.37' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Replication vs original</text>
+   <polyline points='144.98,162.47 147.72,162.47' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='144.98,131.69 147.72,131.69' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='144.98,100.91 147.72,100.91' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='144.98,70.12 147.72,70.12' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='144.98,39.34 147.72,39.34' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='28.75' y='284.87' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Age at the test, each 30 days</text>
+   <text x='88.99' y='254.09' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Rat vs mouse</text>
+   <text x='57.2' y='223.31' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Replication vs original</text>
+   <polyline points='144.98,281.85 147.72,281.85' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='144.98,251.06 147.72,251.06' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='144.98,220.28 147.72,220.28' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='178.12' y='323.44' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Difference in % time in open arms (percentage points)</text>
+  </g>
+ </g>
+</svg>

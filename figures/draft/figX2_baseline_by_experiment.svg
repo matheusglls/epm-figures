@@ -1,0 +1,1005 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='figX2_baseline_by_experiment' viewBox='0 0 648 864' width='648' height='864'>
+ <defs id='figX2_baseline_by_experiment_defs'>
+  <clipPath id='figX2_baseline_by_experiment_c1'>
+   <rect x='0' y='0' width='648' height='864'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c2'>
+   <rect x='82.13' y='42.94' width='554.91' height='745.5'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c3'>
+   <rect x='5.48' y='5.48' width='637.04' height='269.81'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c4'>
+   <rect x='5.48' y='275.29' width='637.04' height='583.23'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c5'>
+   <rect x='82.13' y='42.94' width='274.71' height='44.68'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c6'>
+   <rect x='82.13' y='90.6' width='274.71' height='44.68'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c7'>
+   <rect x='82.13' y='138.27' width='274.71' height='44.68'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c8'>
+   <rect x='82.13' y='185.93' width='274.71' height='34.04'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c9'>
+   <rect x='82.13' y='222.96' width='274.71' height='34.04'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c10'>
+   <rect x='362.33' y='42.94' width='274.71' height='44.68'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c11'>
+   <rect x='362.33' y='90.6' width='274.71' height='44.68'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c12'>
+   <rect x='362.33' y='138.27' width='274.71' height='44.68'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c13'>
+   <rect x='362.33' y='185.93' width='274.71' height='34.04'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c14'>
+   <rect x='362.33' y='222.96' width='274.71' height='34.04'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c15'>
+   <rect x='82.13' y='26.29' width='274.71' height='16.65'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c16'>
+   <rect x='362.33' y='26.29' width='274.71' height='16.65'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c17'>
+   <rect x='10.96' y='42.94' width='37.62' height='44.68'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c18'>
+   <rect x='10.96' y='90.6' width='37.62' height='44.68'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c19'>
+   <rect x='10.96' y='138.27' width='37.62' height='44.68'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c20'>
+   <rect x='10.96' y='185.93' width='37.62' height='34.04'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c21'>
+   <rect x='10.96' y='222.96' width='37.62' height='34.04'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c22'>
+   <rect x='82.13' y='312.75' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c23'>
+   <rect x='82.13' y='359.6' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c24'>
+   <rect x='82.13' y='406.46' width='274.71' height='33.42'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c25'>
+   <rect x='82.13' y='442.86' width='274.71' height='22.98'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c26'>
+   <rect x='82.13' y='468.83' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c27'>
+   <rect x='82.13' y='515.68' width='274.71' height='33.42'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c28'>
+   <rect x='82.13' y='552.09' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c29'>
+   <rect x='82.13' y='598.94' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c30'>
+   <rect x='82.13' y='645.79' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c31'>
+   <rect x='82.13' y='692.65' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c32'>
+   <rect x='82.13' y='739.5' width='274.71' height='22.98'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c33'>
+   <rect x='82.13' y='765.46' width='274.71' height='22.98'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c34'>
+   <rect x='362.33' y='312.75' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c35'>
+   <rect x='362.33' y='359.6' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c36'>
+   <rect x='362.33' y='406.46' width='274.71' height='33.42'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c37'>
+   <rect x='362.33' y='442.86' width='274.71' height='22.98'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c38'>
+   <rect x='362.33' y='468.83' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c39'>
+   <rect x='362.33' y='515.68' width='274.71' height='33.42'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c40'>
+   <rect x='362.33' y='552.09' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c41'>
+   <rect x='362.33' y='598.94' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c42'>
+   <rect x='362.33' y='645.79' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c43'>
+   <rect x='362.33' y='692.65' width='274.71' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c44'>
+   <rect x='362.33' y='739.5' width='274.71' height='22.98'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c45'>
+   <rect x='362.33' y='765.46' width='274.71' height='22.98'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c46'>
+   <rect x='82.13' y='296.1' width='274.71' height='16.65'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c47'>
+   <rect x='362.33' y='296.1' width='274.71' height='16.65'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c48'>
+   <rect x='10.96' y='312.75' width='37.62' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c49'>
+   <rect x='10.96' y='359.6' width='37.62' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c50'>
+   <rect x='10.96' y='406.46' width='37.62' height='33.42'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c51'>
+   <rect x='10.96' y='442.86' width='37.62' height='22.98'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c52'>
+   <rect x='10.96' y='468.83' width='37.62' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c53'>
+   <rect x='10.96' y='515.68' width='37.62' height='33.42'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c54'>
+   <rect x='10.96' y='552.09' width='37.62' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c55'>
+   <rect x='10.96' y='598.94' width='37.62' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c56'>
+   <rect x='10.96' y='645.79' width='37.62' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c57'>
+   <rect x='10.96' y='692.65' width='37.62' height='43.86'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c58'>
+   <rect x='10.96' y='739.5' width='37.62' height='22.98'/>
+  </clipPath>
+  <clipPath id='figX2_baseline_by_experiment_c59'>
+   <rect x='10.96' y='765.46' width='37.62' height='22.98'/>
+  </clipPath>
+ </defs>
+ <g id='figX2_baseline_by_experiment_rootg' class='ggiraph-svg-rootg'>
+  <g clip-path='url(#figX2_baseline_by_experiment_c1)'>
+   <rect x='0' y='0' width='648' height='864' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>
+   <rect x='0' y='0' width='648' height='864' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c3)'>
+   <rect x='5.48' y='5.48' width='637.04' height='269.81' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c4)'>
+   <rect x='5.48' y='275.29' width='637.04' height='583.23' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c5)'>
+   <rect x='82.13' y='42.94' width='274.71' height='44.68' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,87.61 94.62,42.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,87.61 157.05,42.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,87.61 219.49,42.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,87.61 281.92,42.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,87.61 344.36,42.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='87.61' x2='219.49' y2='42.94' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='150.89' y1='49.32' x2='173.39' y2='49.32' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='188.94' y1='59.96' x2='225.56' y2='59.96' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='151.95' y1='70.6' x2='181.65' y2='70.6' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='134.01' y1='81.23' x2='172.62' y2='81.23' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e1' x='159.94' y='47.12' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM01 - Original (Mouse)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 27.0% [22.5, 31.5], n = 12'/>
+   <circle id='figX2_baseline_by_experiment_e2' cx='207.25' cy='59.96' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM01 - LAB16 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 45.1% [37.8, 52.4], n = 16'/>
+   <circle id='figX2_baseline_by_experiment_e3' cx='166.8' cy='70.6' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM01 - LAB80 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 28.9% [23.0, 34.8], n = 17'/>
+   <circle id='figX2_baseline_by_experiment_e4' cx='153.32' cy='81.23' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM01 - LAB82 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 23.5% [15.8, 31.2], n = 12'/>
+   <rect x='82.13' y='42.94' width='274.71' height='44.68' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c6)'>
+   <rect x='82.13' y='90.6' width='274.71' height='44.68' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,135.28 94.62,90.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,135.28 157.05,90.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,135.28 219.49,90.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,135.28 281.92,90.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,135.28 344.36,90.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='135.28' x2='219.49' y2='90.6' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='130.18' y1='96.99' x2='169.39' y2='96.99' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='103.47' y1='107.62' x2='133.97' y2='107.62' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='183.22' y1='118.26' x2='242.58' y2='118.26' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='110.73' y1='128.9' x2='140.71' y2='128.9' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e5' x='147.58' y='94.78' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM02 - Original (Mouse)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 22.1% [14.2, 29.9], n = 10'/>
+   <circle id='figX2_baseline_by_experiment_e6' cx='118.72' cy='107.62' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM02 - LAB07 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 9.6% [3.5, 15.8], n = 16'/>
+   <circle id='figX2_baseline_by_experiment_e7' cx='212.9' cy='118.26' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM02 - LAB24 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 47.4% [35.5, 59.2], n = 15'/>
+   <circle id='figX2_baseline_by_experiment_e8' cx='125.72' cy='128.9' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM02 - LAB86 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 12.5% [6.5, 18.5], n = 16'/>
+   <rect x='82.13' y='90.6' width='274.71' height='44.68' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c7)'>
+   <rect x='82.13' y='138.27' width='274.71' height='44.68' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,182.94 94.62,138.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,182.94 157.05,138.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,182.94 219.49,138.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,182.94 281.92,138.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,182.94 344.36,138.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='182.94' x2='219.49' y2='138.27' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='166.96' y1='144.65' x2='207.09' y2='144.65' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='154.37' y1='155.29' x2='196.79' y2='155.29' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='197.91' y1='165.92' x2='229.41' y2='165.92' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='194.28' y1='176.56' x2='221.42' y2='176.56' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e9' x='184.82' y='142.44' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - Original (Mouse)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 37.0% [29.0, 45.0], n = 10'/>
+   <circle id='figX2_baseline_by_experiment_e10' cx='175.58' cy='155.29' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - LAB07 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 32.4% [23.9, 40.9], n = 23'/>
+   <circle id='figX2_baseline_by_experiment_e11' cx='213.66' cy='165.92' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - LAB24 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 47.7% [41.4, 54.0], n = 23'/>
+   <circle id='figX2_baseline_by_experiment_e12' cx='207.85' cy='176.56' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - LAB80 (Mouse)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 45.3% [39.9, 50.8], n = 23'/>
+   <rect x='82.13' y='138.27' width='274.71' height='44.68' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c8)'>
+   <rect x='82.13' y='185.93' width='274.71' height='34.04' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,219.97 94.62,185.93' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,219.97 157.05,185.93' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,219.97 219.49,185.93' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,219.97 281.92,185.93' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,219.97 344.36,185.93' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='219.97' x2='219.49' y2='185.93' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='121.55' y1='192.31' x2='157.77' y2='192.31' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='100.27' y1='202.95' x2='128.62' y2='202.95' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='133.64' y1='213.59' x2='174.66' y2='213.59' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e13' x='137.45' y='190.11' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM19 - Original (Mouse)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 18.0% [10.8, 25.3], n = 8'/>
+   <circle id='figX2_baseline_by_experiment_e14' cx='114.44' cy='202.95' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM19 - LAB07 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 7.9% [2.3, 13.6], n = 13'/>
+   <circle id='figX2_baseline_by_experiment_e15' cx='154.15' cy='213.59' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM19 - LAB24 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 23.8% [15.6, 32.0], n = 13'/>
+   <rect x='82.13' y='185.93' width='274.71' height='34.04' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c9)'>
+   <rect x='82.13' y='222.96' width='274.71' height='34.04' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,257.00 94.62,222.96' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,257.00 157.05,222.96' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,257.00 219.49,222.96' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,257.00 281.92,222.96' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,257.00 344.36,222.96' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='257' x2='219.49' y2='222.96' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='118.22' y1='229.34' x2='153.93' y2='229.34' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='135.26' y1='239.98' x2='165.57' y2='239.98' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='171.13' y1='250.62' x2='202.48' y2='250.62' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e16' x='133.87' y='227.14' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM21 - Original (Mouse)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 16.6% [9.5, 23.7], n = 9'/>
+   <circle id='figX2_baseline_by_experiment_e17' cx='150.42' cy='239.98' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM21 - LAB24 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 22.3% [16.3, 28.4], n = 10'/>
+   <circle id='figX2_baseline_by_experiment_e18' cx='186.81' cy='250.62' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM21 - LAB80 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 36.9% [30.6, 43.2], n = 10'/>
+   <rect x='82.13' y='222.96' width='274.71' height='34.04' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c10)'>
+   <rect x='362.33' y='42.94' width='274.71' height='44.68' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,87.61 374.81,42.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,87.61 437.25,42.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,87.61 499.68,42.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,87.61 562.12,42.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,87.61 624.55,42.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='87.61' x2='499.68' y2='42.94' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='488.3' y1='59.96' x2='517.7' y2='59.96' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='467.67' y1='70.6' x2='502.33' y2='70.6' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='426.46' y1='81.23' x2='460.68' y2='81.23' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figX2_baseline_by_experiment_e19' cx='503' cy='59.96' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM01 - LAB16 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 51.3% [45.4, 57.2], n = 16'/>
+   <circle id='figX2_baseline_by_experiment_e20' cx='485' cy='70.6' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM01 - LAB80 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 44.1% [37.2, 51.1], n = 17'/>
+   <circle id='figX2_baseline_by_experiment_e21' cx='443.57' cy='81.23' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM01 - LAB82 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 27.5% [20.7, 34.4], n = 12'/>
+   <rect x='362.33' y='42.94' width='274.71' height='44.68' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c11)'>
+   <rect x='362.33' y='90.6' width='274.71' height='44.68' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,135.28 374.81,90.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,135.28 437.25,90.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,135.28 499.68,90.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,135.28 562.12,90.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,135.28 624.55,90.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='135.28' x2='499.68' y2='90.6' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='387.33' y1='107.62' x2='418.07' y2='107.62' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='450.24' y1='118.26' x2='505.99' y2='118.26' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='403.92' y1='128.9' x2='433.22' y2='128.9' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figX2_baseline_by_experiment_e22' cx='402.7' cy='107.62' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM02 - LAB07 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 11.2% [5.0, 17.3], n = 16'/>
+   <circle id='figX2_baseline_by_experiment_e23' cx='478.11' cy='118.26' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM02 - LAB24 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 41.4% [30.2, 52.5], n = 15'/>
+   <circle id='figX2_baseline_by_experiment_e24' cx='418.57' cy='128.9' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM02 - LAB86 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 17.5% [11.7, 23.4], n = 16'/>
+   <rect x='362.33' y='90.6' width='274.71' height='44.68' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c12)'>
+   <rect x='362.33' y='138.27' width='274.71' height='44.68' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,182.94 374.81,138.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,182.94 437.25,138.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,182.94 499.68,138.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,182.94 562.12,138.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,182.94 624.55,138.27' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='182.94' x2='499.68' y2='138.27' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='461.62' y1='144.65' x2='489.3' y2='144.65' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='431.25' y1='155.29' x2='469.53' y2='155.29' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='484.63' y1='165.92' x2='512.58' y2='165.92' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='496.02' y1='176.56' x2='512.21' y2='176.56' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e25' x='473.25' y='142.44' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - Original (Mouse)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 40.3% [34.8, 45.8], n = 10'/>
+   <circle id='figX2_baseline_by_experiment_e26' cx='450.39' cy='155.29' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - LAB07 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 30.3% [22.6, 37.9], n = 23'/>
+   <circle id='figX2_baseline_by_experiment_e27' cx='498.6' cy='165.92' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - LAB24 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 49.6% [44.0, 55.2], n = 23'/>
+   <circle id='figX2_baseline_by_experiment_e28' cx='504.12' cy='176.56' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - LAB80 (Mouse)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 51.8% [48.5, 55.0], n = 23'/>
+   <rect x='362.33' y='138.27' width='274.71' height='44.68' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c13)'>
+   <rect x='362.33' y='185.93' width='274.71' height='34.04' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,219.97 374.81,185.93' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,219.97 437.25,185.93' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,219.97 499.68,185.93' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,219.97 562.12,185.93' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,219.97 624.55,185.93' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='219.97' x2='499.68' y2='185.93' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='387.55' y1='202.95' x2='425.61' y2='202.95' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='475.95' y1='213.59' x2='507.12' y2='213.59' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figX2_baseline_by_experiment_e29' cx='406.58' cy='202.95' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM19 - LAB07 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 12.7% [5.1, 20.3], n = 13'/>
+   <circle id='figX2_baseline_by_experiment_e30' cx='491.53' cy='213.59' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM19 - LAB24 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 46.7% [40.5, 53.0], n = 13'/>
+   <rect x='362.33' y='185.93' width='274.71' height='34.04' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c14)'>
+   <rect x='362.33' y='222.96' width='274.71' height='34.04' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,257.00 374.81,222.96' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,257.00 437.25,222.96' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,257.00 499.68,222.96' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,257.00 562.12,222.96' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,257.00 624.55,222.96' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='257' x2='499.68' y2='222.96' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='439.39' y1='229.34' x2='485.46' y2='229.34' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='468.31' y1='239.98' x2='501.31' y2='239.98' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.52' y1='250.62' x2='513.38' y2='250.62' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e31' x='460.22' y='227.14' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM21 - Original (Mouse)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 35.1% [25.9, 44.3], n = 9'/>
+   <circle id='figX2_baseline_by_experiment_e32' cx='484.81' cy='239.98' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM21 - LAB24 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 44.0% [37.4, 50.7], n = 10'/>
+   <circle id='figX2_baseline_by_experiment_e33' cx='506.45' cy='250.62' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM21 - LAB80 (Mouse)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 52.7% [49.9, 55.5], n = 10'/>
+   <rect x='362.33' y='222.96' width='274.71' height='34.04' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c15)'>
+   <rect x='82.13' y='26.29' width='274.71' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='179.37' y='37.64' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>% time in open arms</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c16)'>
+   <rect x='362.33' y='26.29' width='274.71' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='461.28' y='37.64' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>% open-arm entries</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c17)'>
+   <rect x='10.96' y='42.94' width='37.62' height='44.68' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='68.3' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM01</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c18)'>
+   <rect x='10.96' y='90.6' width='37.62' height='44.68' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='115.97' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM02</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c19)'>
+   <rect x='10.96' y='138.27' width='37.62' height='44.68' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='163.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM09</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c20)'>
+   <rect x='10.96' y='185.93' width='37.62' height='34.04' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='205.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM19</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c21)'>
+   <rect x='10.96' y='222.96' width='37.62' height='34.04' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='243.01' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM21</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c1)'>
+   <polyline points='94.62,259.74 94.62,257.00' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,259.74 157.05,257.00' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,259.74 219.49,257.00' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,259.74 281.92,257.00' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,259.74 344.36,257.00' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='92.17' y='267.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0</text>
+   <text x='152.16' y='267.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25</text>
+   <text x='214.59' y='267.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>50</text>
+   <text x='277.03' y='267.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>75</text>
+   <text x='337.02' y='267.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>100</text>
+   <polyline points='374.81,259.74 374.81,257.00' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,259.74 437.25,257.00' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,259.74 499.68,257.00' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,259.74 562.12,257.00' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,259.74 624.55,257.00' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='372.37' y='267.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0</text>
+   <text x='432.35' y='267.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25</text>
+   <text x='494.79' y='267.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>50</text>
+   <text x='557.22' y='267.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>75</text>
+   <text x='617.21' y='267.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>100</text>
+   <text x='54.66' y='83.81' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB82</text>
+   <text x='54.66' y='73.18' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB80</text>
+   <text x='54.66' y='62.54' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB16</text>
+   <text x='51.32' y='51.9' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,81.23 82.13,81.23' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,70.60 82.13,70.60' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,59.96 82.13,59.96' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,49.32 82.13,49.32' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='131.48' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB86</text>
+   <text x='54.66' y='120.84' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB24</text>
+   <text x='54.66' y='110.2' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB07</text>
+   <text x='51.32' y='99.57' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,128.90 82.13,128.90' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,118.26 82.13,118.26' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,107.62 82.13,107.62' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,96.99 82.13,96.99' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='179.14' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB80</text>
+   <text x='54.66' y='168.51' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB24</text>
+   <text x='54.66' y='157.87' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB07</text>
+   <text x='51.32' y='147.23' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,176.56 82.13,176.56' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,165.92 82.13,165.92' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,155.29 82.13,155.29' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,144.65 82.13,144.65' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='216.17' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB24</text>
+   <text x='54.66' y='205.53' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB07</text>
+   <text x='51.32' y='194.9' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,213.59 82.13,213.59' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,202.95 82.13,202.95' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,192.31 82.13,192.31' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='253.2' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB80</text>
+   <text x='54.66' y='242.56' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB24</text>
+   <text x='51.32' y='231.92' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,250.62 82.13,250.62' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,239.98 82.13,239.98' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,229.34 82.13,229.34' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='82.13' y='18.53' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Mice</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c22)'>
+   <rect x='82.13' y='312.75' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,356.62 94.62,312.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,356.62 157.05,312.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,356.62 219.49,312.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,356.62 281.92,312.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,356.62 344.36,312.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='356.62' x2='219.49' y2='312.75' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='145.42' y1='319.02' x2='176.68' y2='319.02' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='113.26' y1='329.46' x2='154.92' y2='329.46' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='224.52' y1='339.91' x2='266.31' y2='339.91' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='133.55' y1='350.35' x2='198.71' y2='350.35' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e34' x='158.84' y='316.81' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 26.6% [20.3, 32.9], n = 21'/>
+   <circle id='figX2_baseline_by_experiment_e35' cx='134.09' cy='329.46' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - LAB07 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 15.8% [7.5, 24.1], n = 11'/>
+   <circle id='figX2_baseline_by_experiment_e36' cx='245.41' cy='339.91' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - LAB10 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 60.4% [52.0, 68.7], n = 15'/>
+   <circle id='figX2_baseline_by_experiment_e37' cx='166.13' cy='350.35' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - LAB62 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 28.6% [15.6, 41.7], n = 10'/>
+   <rect x='82.13' y='312.75' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c23)'>
+   <rect x='82.13' y='359.6' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,403.47 94.62,359.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,403.47 157.05,359.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,403.47 219.49,359.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,403.47 281.92,359.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,403.47 344.36,359.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='403.47' x2='219.49' y2='359.6' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='139.48' y1='365.87' x2='178.13' y2='365.87' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='116.32' y1='376.31' x2='193.38' y2='376.31' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='140.24' y1='386.76' x2='231.52' y2='386.76' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='155.01' y1='397.2' x2='203.35' y2='397.2' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e38' x='156.6' y='363.67' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 25.7% [18.0, 33.4], n = 10'/>
+   <circle id='figX2_baseline_by_experiment_e39' cx='154.85' cy='376.31' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - LAB62 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 24.1% [8.7, 39.5], n = 17'/>
+   <circle id='figX2_baseline_by_experiment_e40' cx='185.88' cy='386.76' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - LAB80 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 36.5% [18.3, 54.8], n = 19'/>
+   <circle id='figX2_baseline_by_experiment_e41' cx='179.18' cy='397.2' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - LAB83 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 33.9% [24.2, 43.5], n = 19'/>
+   <rect x='82.13' y='359.6' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c24)'>
+   <rect x='82.13' y='406.46' width='274.71' height='33.42' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,439.88 94.62,406.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,439.88 157.05,406.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,439.88 219.49,406.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,439.88 281.92,406.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,439.88 344.36,406.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='439.88' x2='219.49' y2='406.46' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='146.86' y1='412.72' x2='201.45' y2='412.72' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='207.96' y1='423.17' x2='253.47' y2='423.17' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='216.22' y1='433.61' x2='288.38' y2='433.61' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e42' x='171.95' y='410.52' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM13 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 31.8% [20.9, 42.8], n = 9'/>
+   <circle id='figX2_baseline_by_experiment_e43' cx='230.71' cy='423.17' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM13 - LAB11 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 54.5% [45.4, 63.6], n = 12'/>
+   <circle id='figX2_baseline_by_experiment_e44' cx='252.3' cy='433.61' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM13 - LAB91 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 63.1% [48.7, 77.6], n = 9'/>
+   <rect x='82.13' y='406.46' width='274.71' height='33.42' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c25)'>
+   <rect x='82.13' y='442.86' width='274.71' height='22.98' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,465.84 94.62,442.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,465.84 157.05,442.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,465.84 219.49,442.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,465.84 281.92,442.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,465.84 344.36,442.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='465.84' x2='219.49' y2='442.86' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='117.46' y1='449.13' x2='145.25' y2='449.13' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='150.6' y1='459.57' x2='182.49' y2='459.57' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e45' x='129.15' y='446.93' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM15 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 14.7% [9.1, 20.3], n = 11'/>
+   <circle id='figX2_baseline_by_experiment_e46' cx='166.54' cy='459.57' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM15 - LAB11 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 28.8% [22.4, 35.2], n = 25'/>
+   <rect x='82.13' y='442.86' width='274.71' height='22.98' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c26)'>
+   <rect x='82.13' y='468.83' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,512.69 94.62,468.83' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,512.69 157.05,468.83' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,512.69 219.49,468.83' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,512.69 281.92,468.83' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,512.69 344.36,468.83' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='512.69' x2='219.49' y2='468.83' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='165.77' y1='475.1' x2='200.63' y2='475.1' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='138.04' y1='485.54' x2='181.62' y2='485.54' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='122.3' y1='495.98' x2='165.17' y2='495.98' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='161.38' y1='506.43' x2='213.46' y2='506.43' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e47' x='181' y='472.89' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 35.5% [28.5, 42.4], n = 14'/>
+   <circle id='figX2_baseline_by_experiment_e48' cx='159.83' cy='485.54' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - LAB25 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 26.1% [17.4, 34.8], n = 21'/>
+   <circle id='figX2_baseline_by_experiment_e49' cx='143.73' cy='495.98' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - LAB62 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 19.7% [11.1, 28.3], n = 12'/>
+   <circle id='figX2_baseline_by_experiment_e50' cx='187.42' cy='506.43' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - LAB83 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 37.2% [26.7, 47.6], n = 21'/>
+   <rect x='82.13' y='468.83' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c27)'>
+   <rect x='82.13' y='515.68' width='274.71' height='33.42' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,549.10 94.62,515.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,549.10 157.05,515.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,549.10 219.49,515.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,549.10 281.92,515.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,549.10 344.36,515.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='549.1' x2='219.49' y2='515.68' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='107.74' y1='521.95' x2='117.63' y2='521.95' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='166.83' y1='532.39' x2='223.95' y2='532.39' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='230.39' y1='542.83' x2='262.9' y2='542.83' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e51' x='110.48' y='519.74' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM27 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 7.2% [5.3, 9.2], n = 10'/>
+   <circle id='figX2_baseline_by_experiment_e52' cx='195.39' cy='532.39' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM27 - LAB16 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 40.4% [28.9, 51.8], n = 8'/>
+   <circle id='figX2_baseline_by_experiment_e53' cx='246.65' cy='542.83' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM27 - LAB87 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 60.9% [54.4, 67.4], n = 12'/>
+   <rect x='82.13' y='515.68' width='274.71' height='33.42' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c28)'>
+   <rect x='82.13' y='552.09' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,595.95 94.62,552.09' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,595.95 157.05,552.09' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,595.95 219.49,552.09' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,595.95 281.92,552.09' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,595.95 344.36,552.09' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='595.95' x2='219.49' y2='552.09' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='147.97' y1='558.36' x2='186.12' y2='558.36' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='116.91' y1='568.8' x2='137.47' y2='568.8' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='189.92' y1='579.24' x2='207.75' y2='579.24' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='149.92' y1='589.69' x2='193.69' y2='589.69' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e54' x='164.84' y='556.15' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM28 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 29.0% [21.4, 36.6], n = 10'/>
+   <circle id='figX2_baseline_by_experiment_e55' cx='127.19' cy='568.8' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM28 - LAB07 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 13.0% [8.9, 17.2], n = 30'/>
+   <circle id='figX2_baseline_by_experiment_e56' cx='198.84' cy='579.24' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM28 - LAB82 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 41.7% [38.2, 45.3], n = 30'/>
+   <circle id='figX2_baseline_by_experiment_e57' cx='171.8' cy='589.69' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM28 - LAB85 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 30.9% [22.1, 39.7], n = 28'/>
+   <rect x='82.13' y='552.09' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c29)'>
+   <rect x='82.13' y='598.94' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,642.80 94.62,598.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,642.80 157.05,598.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,642.80 219.49,598.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,642.80 281.92,598.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,642.80 344.36,598.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='642.8' x2='219.49' y2='598.94' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='97.46' y1='605.21' x2='176.69' y2='605.21' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='178.51' y1='615.65' x2='223.44' y2='615.65' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='135.14' y1='626.1' x2='188.57' y2='626.1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='122.44' y1='636.54' x2='165.76' y2='636.54' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e58' x='134.87' y='603' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 17.0% [1.1, 32.9], n = 8'/>
+   <circle id='figX2_baseline_by_experiment_e59' cx='200.98' cy='615.65' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - LAB10 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 42.6% [33.6, 51.6], n = 34'/>
+   <circle id='figX2_baseline_by_experiment_e60' cx='161.85' cy='626.1' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - LAB85 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 26.9% [16.2, 37.6], n = 34'/>
+   <circle id='figX2_baseline_by_experiment_e61' cx='144.1' cy='636.54' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - LAB88 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 19.8% [11.1, 28.5], n = 32'/>
+   <rect x='82.13' y='598.94' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c30)'>
+   <rect x='82.13' y='645.79' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,689.66 94.62,645.79' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,689.66 157.05,645.79' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,689.66 219.49,645.79' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,689.66 281.92,645.79' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,689.66 344.36,645.79' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='689.66' x2='219.49' y2='645.79' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='94.62' y1='652.06' x2='103.97' y2='652.06' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.85' y1='662.5' x2='261.18' y2='662.5' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='94.62' y1='672.95' x2='228.81' y2='672.95' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='94.62' y1='683.39' x2='144.96' y2='683.39' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e62' x='96.91' y='649.85' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 1.8% [0.0, 3.7], n = 5'/>
+   <circle id='figX2_baseline_by_experiment_e63' cx='240.51' cy='662.5' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - LAB10 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 58.4% [50.1, 66.7], n = 12'/>
+   <circle id='figX2_baseline_by_experiment_e64' cx='156.85' cy='672.95' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - LAB76 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 24.9% [0.0, 53.7], n = 4'/>
+   <circle id='figX2_baseline_by_experiment_e65' cx='115.79' cy='683.39' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - LAB86 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 8.5% [0.0, 20.2], n = 7'/>
+   <rect x='82.13' y='645.79' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c31)'>
+   <rect x='82.13' y='692.65' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,736.51 94.62,692.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,736.51 157.05,692.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,736.51 219.49,692.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,736.51 281.92,692.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,736.51 344.36,692.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='736.51' x2='219.49' y2='692.65' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='94.62' y1='698.91' x2='120.19' y2='698.91' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='166.69' y1='709.36' x2='236.6' y2='709.36' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='190.11' y1='730.24' x2='272.83' y2='730.24' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e66' x='104.4' y='696.71' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 4.8% [0.0, 10.2], n = 8'/>
+   <circle id='figX2_baseline_by_experiment_e67' cx='201.64' cy='709.36' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - LAB10 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 42.9% [28.9, 56.9], n = 15'/>
+   <circle id='figX2_baseline_by_experiment_e68' cx='219.49' cy='719.8' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - LAB76 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 50.0% [NA, NA], n = 1'/>
+   <circle id='figX2_baseline_by_experiment_e69' cx='231.47' cy='730.24' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - LAB82 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 54.8% [38.2, 71.4], n = 13'/>
+   <rect x='82.13' y='692.65' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c32)'>
+   <rect x='82.13' y='739.5' width='274.71' height='22.98' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,762.47 94.62,739.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,762.47 157.05,739.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,762.47 219.49,739.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,762.47 281.92,739.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,762.47 344.36,739.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='762.47' x2='219.49' y2='739.5' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='133.74' y1='745.76' x2='179.87' y2='745.76' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='135.42' y1='756.21' x2='261.31' y2='756.21' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e70' x='154.6' y='743.56' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM43 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 24.9% [15.7, 34.1], n = 9'/>
+   <circle id='figX2_baseline_by_experiment_e71' cx='198.36' cy='756.21' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM43 - LAB82 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 41.5% [16.3, 66.7], n = 4'/>
+   <rect x='82.13' y='739.5' width='274.71' height='22.98' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c33)'>
+   <rect x='82.13' y='765.46' width='274.71' height='22.98' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='94.62,788.44 94.62,765.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,788.44 157.05,765.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,788.44 219.49,765.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,788.44 281.92,765.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,788.44 344.36,765.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.49' y1='788.44' x2='219.49' y2='765.46' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='113.06' y1='771.73' x2='162.59' y2='771.73' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='94.62' y1='782.17' x2='129.93' y2='782.17' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e72' x='135.62' y='769.52' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM46 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 17.3% [7.4, 27.2], n = 9'/>
+   <circle id='figX2_baseline_by_experiment_e73' cx='101.28' cy='782.17' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM46 - LAB86 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 2.7% [0.0, 14.1], n = 3'/>
+   <rect x='82.13' y='765.46' width='274.71' height='22.98' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c34)'>
+   <rect x='362.33' y='312.75' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,356.62 374.81,312.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,356.62 437.25,312.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,356.62 499.68,312.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,356.62 562.12,312.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,356.62 624.55,312.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='356.62' x2='499.68' y2='312.75' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='454.49' y1='319.02' x2='478.45' y2='319.02' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='414.36' y1='329.46' x2='466.27' y2='329.46' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='504.59' y1='339.91' x2='533.66' y2='339.91' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='426.01' y1='350.35' x2='484.7' y2='350.35' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e74' x='464.26' y='316.81' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 36.7% [31.9, 41.5], n = 21'/>
+   <circle id='figX2_baseline_by_experiment_e75' cx='440.31' cy='329.46' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - LAB07 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 26.2% [15.8, 36.6], n = 11'/>
+   <circle id='figX2_baseline_by_experiment_e76' cx='519.13' cy='339.91' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - LAB10 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 57.8% [52.0, 63.6], n = 15'/>
+   <circle id='figX2_baseline_by_experiment_e77' cx='455.36' cy='350.35' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - LAB62 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 32.3% [20.5, 44.0], n = 10'/>
+   <rect x='362.33' y='312.75' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c35)'>
+   <rect x='362.33' y='359.6' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,403.47 374.81,359.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,403.47 437.25,359.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,403.47 499.68,359.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,403.47 562.12,359.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,403.47 624.55,359.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='403.47' x2='499.68' y2='359.6' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='460.77' y1='365.87' x2='498.13' y2='365.87' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='414.58' y1='376.31' x2='489.64' y2='376.31' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='441.65' y1='386.76' x2='529.56' y2='386.76' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='448.98' y1='397.2' x2='496.78' y2='397.2' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e78' x='477.25' y='363.67' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 41.9% [34.4, 49.4], n = 10'/>
+   <circle id='figX2_baseline_by_experiment_e79' cx='452.11' cy='376.31' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - LAB62 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 31.0% [15.9, 46.0], n = 17'/>
+   <circle id='figX2_baseline_by_experiment_e80' cx='485.6' cy='386.76' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - LAB80 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 44.4% [26.8, 62.0], n = 19'/>
+   <circle id='figX2_baseline_by_experiment_e81' cx='472.88' cy='397.2' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - LAB83 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 39.3% [29.7, 48.8], n = 19'/>
+   <rect x='362.33' y='359.6' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c36)'>
+   <rect x='362.33' y='406.46' width='274.71' height='33.42' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,439.88 374.81,406.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,439.88 437.25,406.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,439.88 499.68,406.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,439.88 562.12,406.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,439.88 624.55,406.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='439.88' x2='499.68' y2='406.46' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='443.69' y1='412.72' x2='504.73' y2='412.72' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='490.74' y1='423.17' x2='520.77' y2='423.17' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='505.73' y1='433.61' x2='525.11' y2='433.61' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e82' x='472' y='410.52' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM13 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 39.8% [27.6, 52.0], n = 9'/>
+   <circle id='figX2_baseline_by_experiment_e83' cx='505.76' cy='423.17' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM13 - LAB11 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 52.4% [46.4, 58.4], n = 12'/>
+   <circle id='figX2_baseline_by_experiment_e84' cx='515.42' cy='433.61' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM13 - LAB91 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 56.3% [52.4, 60.2], n = 9'/>
+   <rect x='362.33' y='406.46' width='274.71' height='33.42' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c37)'>
+   <rect x='362.33' y='442.86' width='274.71' height='22.98' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,465.84 374.81,442.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,465.84 437.25,442.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,465.84 499.68,442.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,465.84 562.12,442.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,465.84 624.55,442.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='465.84' x2='499.68' y2='442.86' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='460.29' y1='459.57' x2='486.84' y2='459.57' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figX2_baseline_by_experiment_e85' cx='473.56' cy='459.57' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM15 - LAB11 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 39.5% [34.2, 44.9], n = 25'/>
+   <rect x='362.33' y='442.86' width='274.71' height='22.98' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c38)'>
+   <rect x='362.33' y='468.83' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,512.69 374.81,468.83' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,512.69 437.25,468.83' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,512.69 499.68,468.83' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,512.69 562.12,468.83' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,512.69 624.55,468.83' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='512.69' x2='499.68' y2='468.83' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='479.78' y1='475.1' x2='497.16' y2='475.1' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='460.79' y1='485.54' x2='504.26' y2='485.54' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='416.78' y1='495.98' x2='459.8' y2='495.98' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='460.53' y1='506.43' x2='504.92' y2='506.43' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e86' x='486.27' y='472.89' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 45.5% [42.0, 49.0], n = 14'/>
+   <circle id='figX2_baseline_by_experiment_e87' cx='482.52' cy='485.54' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - LAB25 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 43.1% [34.4, 51.8], n = 21'/>
+   <circle id='figX2_baseline_by_experiment_e88' cx='438.29' cy='495.98' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - LAB62 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 25.4% [16.8, 34.0], n = 12'/>
+   <circle id='figX2_baseline_by_experiment_e89' cx='482.73' cy='506.43' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - LAB83 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 43.2% [34.3, 52.1], n = 21'/>
+   <rect x='362.33' y='468.83' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c39)'>
+   <rect x='362.33' y='515.68' width='274.71' height='33.42' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,549.10 374.81,515.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,549.10 437.25,515.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,549.10 499.68,515.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,549.10 562.12,515.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,549.10 624.55,515.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='549.1' x2='499.68' y2='515.68' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect x='362.33' y='515.68' width='274.71' height='33.42' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c40)'>
+   <rect x='362.33' y='552.09' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,595.95 374.81,552.09' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,595.95 437.25,552.09' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,595.95 499.68,552.09' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,595.95 562.12,552.09' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,595.95 624.55,552.09' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='595.95' x2='499.68' y2='552.09' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='425.37' y1='568.8' x2='453.24' y2='568.8' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='503.68' y1='579.24' x2='521.48' y2='579.24' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='456.33' y1='589.69' x2='485.14' y2='589.69' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figX2_baseline_by_experiment_e90' cx='439.3' cy='568.8' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM28 - LAB07 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 25.8% [20.2, 31.4], n = 30'/>
+   <circle id='figX2_baseline_by_experiment_e91' cx='512.58' cy='579.24' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM28 - LAB82 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 55.2% [51.6, 58.7], n = 30'/>
+   <circle id='figX2_baseline_by_experiment_e92' cx='470.73' cy='589.69' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM28 - LAB85 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 38.4% [32.6, 44.2], n = 28'/>
+   <rect x='362.33' y='552.09' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c41)'>
+   <rect x='362.33' y='598.94' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,642.80 374.81,598.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,642.80 437.25,598.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,642.80 499.68,598.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,642.80 562.12,598.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,642.80 624.55,598.94' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='642.8' x2='499.68' y2='598.94' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='478.1' y1='605.21' x2='491.3' y2='605.21' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='468.8' y1='615.65' x2='511.64' y2='615.65' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='456.35' y1='626.1' x2='498.62' y2='626.1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='417.59' y1='636.54' x2='458.06' y2='636.54' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e93' x='482.49' y='603' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 44.0% [41.4, 46.6], n = 8'/>
+   <circle id='figX2_baseline_by_experiment_e94' cx='490.22' cy='615.65' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - LAB10 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 46.2% [37.6, 54.8], n = 34'/>
+   <circle id='figX2_baseline_by_experiment_e95' cx='477.48' cy='626.1' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - LAB85 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 41.1% [32.6, 49.6], n = 34'/>
+   <circle id='figX2_baseline_by_experiment_e96' cx='437.82' cy='636.54' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - LAB88 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 25.2% [17.1, 33.3], n = 32'/>
+   <rect x='362.33' y='598.94' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c42)'>
+   <rect x='362.33' y='645.79' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,689.66 374.81,645.79' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,689.66 437.25,645.79' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,689.66 499.68,645.79' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,689.66 562.12,645.79' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,689.66 624.55,645.79' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='689.66' x2='499.68' y2='645.79' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='374.81' y1='652.06' x2='426.39' y2='652.06' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='507.55' y1='662.5' x2='526.64' y2='662.5' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='374.81' y1='672.95' x2='573.9' y2='672.95' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='374.81' y1='683.39' x2='445.58' y2='683.39' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e97' x='395.41' y='649.85' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 9.1% [0.0, 20.7], n = 5'/>
+   <circle id='figX2_baseline_by_experiment_e98' cx='517.09' cy='662.5' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - LAB10 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 57.0% [53.1, 60.8], n = 12'/>
+   <circle id='figX2_baseline_by_experiment_e99' cx='470.2' cy='672.95' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - LAB76 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 38.2% [0.0, 79.7], n = 4'/>
+   <circle id='figX2_baseline_by_experiment_e100' cx='405' cy='683.39' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - LAB86 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 12.1% [0.0, 28.3], n = 7'/>
+   <rect x='362.33' y='645.79' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c43)'>
+   <rect x='362.33' y='692.65' width='274.71' height='43.86' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,736.51 374.81,692.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,736.51 437.25,692.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,736.51 499.68,692.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,736.51 562.12,692.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,736.51 624.55,692.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='736.51' x2='499.68' y2='692.65' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='378.14' y1='698.91' x2='415.94' y2='698.91' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='466.63' y1='709.36' x2='521.34' y2='709.36' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='450.6' y1='730.24' x2='503.62' y2='730.24' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e101' x='394.83' y='696.71' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 8.9% [1.3, 16.5], n = 8'/>
+   <circle id='figX2_baseline_by_experiment_e102' cx='493.99' cy='709.36' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - LAB10 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 47.7% [36.8, 58.7], n = 15'/>
+   <circle id='figX2_baseline_by_experiment_e103' cx='499.68' cy='719.8' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - LAB76 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 50.0% [NA, NA], n = 1'/>
+   <circle id='figX2_baseline_by_experiment_e104' cx='477.11' cy='730.24' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - LAB82 (Rat)&amp;lt;br/&amp;gt;Replication&amp;lt;br/&amp;gt;Control: 41.0% [30.3, 51.6], n = 13'/>
+   <rect x='362.33' y='692.65' width='274.71' height='43.86' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c44)'>
+   <rect x='362.33' y='739.5' width='274.71' height='22.98' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,762.47 374.81,739.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,762.47 437.25,739.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,762.47 499.68,739.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,762.47 562.12,739.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,762.47 624.55,739.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='762.47' x2='499.68' y2='739.5' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='451.82' y1='745.76' x2='501.6' y2='745.76' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='506.24' y1='756.21' x2='546.18' y2='756.21' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e105' x='474.5' y='743.56' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM43 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 40.8% [30.8, 50.8], n = 9'/>
+   <circle id='figX2_baseline_by_experiment_e106' cx='526.21' cy='756.21' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM43 - LAB82 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 60.6% [52.6, 68.6], n = 4'/>
+   <rect x='362.33' y='739.5' width='274.71' height='22.98' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c45)'>
+   <rect x='362.33' y='765.46' width='274.71' height='22.98' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='374.81,788.44 374.81,765.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,788.44 437.25,765.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,788.44 499.68,765.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,788.44 562.12,765.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,788.44 624.55,765.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='499.68' y1='788.44' x2='499.68' y2='765.46' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='437.26' y1='771.73' x2='482.19' y2='771.73' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='374.81' y1='782.17' x2='433.67' y2='782.17' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX2_baseline_by_experiment_e107' x='457.52' y='769.52' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM46 - Original (Rat)&amp;lt;br/&amp;gt;Original&amp;lt;br/&amp;gt;Control: 34.0% [25.0, 43.0], n = 9'/>
+   <circle id='figX2_baseline_by_experiment_e108' cx='385.91' cy='782.17' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM46 - LAB86 (Rat)&amp;lt;br/&amp;gt;Replication (excluded)&amp;lt;br/&amp;gt;Control: 4.4% [0.0, 23.6], n = 3'/>
+   <rect x='362.33' y='765.46' width='274.71' height='22.98' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c46)'>
+   <rect x='82.13' y='296.1' width='274.71' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='179.37' y='307.45' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>% time in open arms</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c47)'>
+   <rect x='362.33' y='296.1' width='274.71' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='461.28' y='307.45' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>% open-arm entries</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c48)'>
+   <rect x='10.96' y='312.75' width='37.62' height='43.86' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='337.71' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM05</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c49)'>
+   <rect x='10.96' y='359.6' width='37.62' height='43.86' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.67' y='384.56' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM11</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c50)'>
+   <rect x='10.96' y='406.46' width='37.62' height='33.42' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='426.19' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM13</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c51)'>
+   <rect x='10.96' y='442.86' width='37.62' height='22.98' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='457.38' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM15</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c52)'>
+   <rect x='10.96' y='468.83' width='37.62' height='43.86' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='493.79' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM25</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c53)'>
+   <rect x='10.96' y='515.68' width='37.62' height='33.42' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='535.42' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM27</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c54)'>
+   <rect x='10.96' y='552.09' width='37.62' height='43.86' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='577.05' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM28</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c55)'>
+   <rect x='10.96' y='598.94' width='37.62' height='43.86' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='623.9' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM29</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c56)'>
+   <rect x='10.96' y='645.79' width='37.62' height='43.86' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='670.75' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM31</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c57)'>
+   <rect x='10.96' y='692.65' width='37.62' height='43.86' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='717.6' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM37</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c58)'>
+   <rect x='10.96' y='739.5' width='37.62' height='22.98' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='754.01' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM43</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c59)'>
+   <rect x='10.96' y='765.46' width='37.62' height='22.98' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='15.34' y='779.98' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>EPM46</text>
+  </g>
+  <g clip-path='url(#figX2_baseline_by_experiment_c1)'>
+   <polyline points='94.62,791.18 94.62,788.44' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='157.05,791.18 157.05,788.44' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.49,791.18 219.49,788.44' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='281.92,791.18 281.92,788.44' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='344.36,791.18 344.36,788.44' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='92.17' y='799.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0</text>
+   <text x='152.16' y='799.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25</text>
+   <text x='214.59' y='799.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>50</text>
+   <text x='277.03' y='799.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>75</text>
+   <text x='337.02' y='799.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>100</text>
+   <polyline points='374.81,791.18 374.81,788.44' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='437.25,791.18 437.25,788.44' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.68,791.18 499.68,788.44' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='562.12,791.18 562.12,788.44' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='624.55,791.18 624.55,788.44' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='372.37' y='799.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0</text>
+   <text x='432.35' y='799.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25</text>
+   <text x='494.79' y='799.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>50</text>
+   <text x='557.22' y='799.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>75</text>
+   <text x='617.21' y='799.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>100</text>
+   <text x='54.66' y='352.93' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB62</text>
+   <text x='54.66' y='342.49' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB10</text>
+   <text x='54.66' y='332.04' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB07</text>
+   <text x='51.32' y='321.6' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,350.35 82.13,350.35' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,339.91 82.13,339.91' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,329.46 82.13,329.46' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,319.02 82.13,319.02' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='399.78' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB83</text>
+   <text x='54.66' y='389.34' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB80</text>
+   <text x='54.66' y='378.9' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB62</text>
+   <text x='51.32' y='368.45' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,397.20 82.13,397.20' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,386.76 82.13,386.76' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,376.31 82.13,376.31' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,365.87 82.13,365.87' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='436.19' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB91</text>
+   <text x='55.22' y='425.75' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB11</text>
+   <text x='51.32' y='415.3' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,433.61 82.13,433.61' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,423.17 82.13,423.17' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,412.72 82.13,412.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='55.22' y='462.16' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB11</text>
+   <text x='51.32' y='451.71' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,459.57 82.13,459.57' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,449.13 82.13,449.13' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='509.01' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB83</text>
+   <text x='54.66' y='498.56' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB62</text>
+   <text x='54.66' y='488.12' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB25</text>
+   <text x='51.32' y='477.68' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,506.43 82.13,506.43' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,495.98 82.13,495.98' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,485.54 82.13,485.54' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,475.10 82.13,475.10' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='545.42' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB87</text>
+   <text x='54.66' y='534.97' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB16</text>
+   <text x='51.32' y='524.53' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,542.83 82.13,542.83' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,532.39 82.13,532.39' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,521.95 82.13,521.95' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='592.27' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB85</text>
+   <text x='54.66' y='581.82' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB82</text>
+   <text x='54.66' y='571.38' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB07</text>
+   <text x='51.32' y='560.94' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,589.69 82.13,589.69' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,579.24 82.13,579.24' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,568.80 82.13,568.80' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,558.36 82.13,558.36' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='639.12' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB88</text>
+   <text x='54.66' y='628.68' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB85</text>
+   <text x='54.66' y='618.23' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB10</text>
+   <text x='51.32' y='607.79' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,636.54 82.13,636.54' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,626.10 82.13,626.10' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,615.65 82.13,615.65' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,605.21 82.13,605.21' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='685.97' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB86</text>
+   <text x='54.66' y='675.53' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB76</text>
+   <text x='54.66' y='665.08' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB10</text>
+   <text x='51.32' y='654.64' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,683.39 82.13,683.39' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,672.95 82.13,672.95' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,662.50 82.13,662.50' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,652.06 82.13,652.06' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='732.82' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB82</text>
+   <text x='54.66' y='722.38' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB76</text>
+   <text x='54.66' y='711.94' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB10</text>
+   <text x='51.32' y='701.49' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,730.24 82.13,730.24' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,719.80 82.13,719.80' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,709.36 82.13,709.36' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,698.91 82.13,698.91' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='758.79' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB82</text>
+   <text x='51.32' y='748.35' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,756.21 82.13,756.21' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,745.76 82.13,745.76' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='54.66' y='784.75' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB86</text>
+   <text x='51.32' y='774.31' font-size='5.62pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='79.39,782.17 82.13,782.17' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='79.39,771.73 82.13,771.73' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='316.16' y='811.56' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Control group (%)</text>
+   <text x='82.13' y='288.34' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Rats</text>
+   <rect x='234.03' y='824.8' width='251.12' height='28.24' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='239.51' y='830.28' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='245.94' y='836.72' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round'/>
+   <rect x='298.07' y='830.28' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <circle cx='306.71' cy='838.92' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round'/>
+   <rect x='369.84' y='830.28' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <circle cx='378.48' cy='838.92' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round'/>
+   <text x='262.27' y='841.95' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Original</text>
+   <text x='320.83' y='841.95' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Replication</text>
+   <text x='392.6' y='841.95' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Replication (excluded)</text>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='figX5_control_group_size' viewBox='0 0 432 288' width='432' height='288'>
+ <defs id='figX5_control_group_size_defs'>
+  <clipPath id='figX5_control_group_size_c1'>
+   <rect x='0' y='0' width='432' height='288'/>
+  </clipPath>
+  <clipPath id='figX5_control_group_size_c2'>
+   <rect x='20.2' y='38.78' width='193.06' height='191.73'/>
+  </clipPath>
+  <clipPath id='figX5_control_group_size_c3'>
+   <rect x='233.46' y='38.78' width='193.06' height='191.73'/>
+  </clipPath>
+  <clipPath id='figX5_control_group_size_c4'>
+   <rect x='20.2' y='5.48' width='193.06' height='16.65'/>
+  </clipPath>
+  <clipPath id='figX5_control_group_size_c5'>
+   <rect x='20.2' y='22.13' width='193.06' height='16.65'/>
+  </clipPath>
+  <clipPath id='figX5_control_group_size_c6'>
+   <rect x='233.46' y='5.48' width='193.06' height='16.65'/>
+  </clipPath>
+  <clipPath id='figX5_control_group_size_c7'>
+   <rect x='233.46' y='22.13' width='193.06' height='16.65'/>
+  </clipPath>
+ </defs>
+ <g id='figX5_control_group_size_rootg' class='ggiraph-svg-rootg'>
+  <g clip-path='url(#figX5_control_group_size_c1)'>
+   <rect x='0' y='0' width='432' height='288' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>
+   <rect x='0' y='0' width='432' height='288' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX5_control_group_size_c2)'>
+   <rect x='20.2' y='38.78' width='193.06' height='191.73' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='20.20,225.59 213.26,225.59' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='20.20,189.97 213.26,189.97' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='20.20,154.34 213.26,154.34' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='20.20,118.72 213.26,118.72' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='20.20,83.10 213.26,83.10' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='20.20,47.47 213.26,47.47' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='140.09' x2='160.99' y2='111.6' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='140.09' x2='168.04' y2='104.47' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='140.09' x2='179.81' y2='140.09' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='154.34' x2='179.47' y2='111.6' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='154.34' x2='181.09' y2='118.72' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='154.34' x2='171.13' y2='111.6' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='154.34' x2='161.42' y2='61.72' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='154.34' x2='174.96' y2='61.72' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='154.34' x2='165.4' y2='61.72' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='168.59' x2='148.4' y2='132.97' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='168.59' x2='161.36' y2='132.97' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='161.47' x2='159.88' y2='154.34' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='67.98' y1='161.47' x2='164.85' y2='154.34' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX5_control_group_size_e1' x='65.77' y='137.89' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM01 - Original&amp;lt;br/&amp;gt;n = 12'/>
+   <circle id='figX5_control_group_size_e2' cx='160.99' cy='111.6' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM01 - LAB16&amp;lt;br/&amp;gt;n = 16'/>
+   <circle id='figX5_control_group_size_e3' cx='168.04' cy='104.47' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM01 - LAB80&amp;lt;br/&amp;gt;n = 17'/>
+   <circle id='figX5_control_group_size_e4' cx='179.81' cy='140.09' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM01 - LAB82&amp;lt;br/&amp;gt;n = 12'/>
+   <rect id='figX5_control_group_size_e5' x='65.77' y='152.14' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM02 - Original&amp;lt;br/&amp;gt;n = 10'/>
+   <circle id='figX5_control_group_size_e6' cx='179.47' cy='111.6' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM02 - LAB07&amp;lt;br/&amp;gt;n = 16'/>
+   <circle id='figX5_control_group_size_e7' cx='181.09' cy='118.72' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM02 - LAB24&amp;lt;br/&amp;gt;n = 15'/>
+   <circle id='figX5_control_group_size_e8' cx='171.13' cy='111.6' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM02 - LAB86&amp;lt;br/&amp;gt;n = 16'/>
+   <rect id='figX5_control_group_size_e9' x='65.77' y='152.14' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - Original&amp;lt;br/&amp;gt;n = 10'/>
+   <circle id='figX5_control_group_size_e10' cx='161.42' cy='61.72' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - LAB07&amp;lt;br/&amp;gt;n = 23'/>
+   <circle id='figX5_control_group_size_e11' cx='174.96' cy='61.72' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - LAB24&amp;lt;br/&amp;gt;n = 23'/>
+   <circle id='figX5_control_group_size_e12' cx='165.4' cy='61.72' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM09 - LAB80&amp;lt;br/&amp;gt;n = 23'/>
+   <rect id='figX5_control_group_size_e13' x='65.77' y='166.39' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM19 - Original&amp;lt;br/&amp;gt;n = 8'/>
+   <circle id='figX5_control_group_size_e14' cx='148.4' cy='132.97' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM19 - LAB07&amp;lt;br/&amp;gt;n = 13'/>
+   <circle id='figX5_control_group_size_e15' cx='161.36' cy='132.97' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM19 - LAB24&amp;lt;br/&amp;gt;n = 13'/>
+   <rect id='figX5_control_group_size_e16' x='65.77' y='159.26' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM21 - Original&amp;lt;br/&amp;gt;n = 9'/>
+   <circle id='figX5_control_group_size_e17' cx='159.88' cy='154.34' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM21 - LAB24&amp;lt;br/&amp;gt;n = 10'/>
+   <circle id='figX5_control_group_size_e18' cx='164.85' cy='154.34' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM21 - LAB80&amp;lt;br/&amp;gt;n = 10'/>
+   <text x='156.2' y='46.72' font-size='6.19pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#4D4D4D' fill-opacity='1'>n=13</text>
+   <text x='60.98' y='46.72' font-size='6.19pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#4D4D4D' fill-opacity='1'>n=5</text>
+   <rect x='20.2' y='38.78' width='193.06' height='191.73' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX5_control_group_size_c3)'>
+   <rect x='233.46' y='38.78' width='193.06' height='191.73' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='233.46,225.59 426.52,225.59' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='233.46,177.39 426.52,177.39' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='233.46,129.20 426.52,129.20' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='233.46,81.00 426.52,81.00' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='124.38' x2='363.36' y2='172.58' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='124.38' x2='368.42' y2='153.3' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='124.38' x2='367.39' y2='177.39' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='177.39' x2='396.01' y2='143.66' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='177.39' x2='374.53' y2='134.02' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='177.39' x2='388.48' y2='134.02' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='182.21' x2='368.64' y2='167.76' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='182.21' x2='384.07' y2='182.21' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='172.58' x2='370.57' y2='105.1' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='158.12' x2='378.52' y2='124.38' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='158.12' x2='367.73' y2='167.76' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='158.12' x2='390.23' y2='124.38' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='177.39' x2='389.07' y2='187.03' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='177.39' x2='364.98' y2='167.76' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='177.39' x2='375.63' y2='81' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='177.39' x2='390.01' y2='81' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='177.39' x2='383.91' y2='90.64' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='187.03' x2='380.61' y2='61.72' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='187.03' x2='379.79' y2='61.72' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='187.03' x2='388.9' y2='71.36' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='201.49' x2='377.94' y2='167.76' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='201.49' x2='386.9' y2='206.31' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='201.49' x2='385.51' y2='191.85' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='187.03' x2='391.42' y2='153.3' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='187.03' x2='376.57' y2='220.77' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='187.03' x2='369.79' y2='162.94' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='182.21' x2='364.68' y2='206.31' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='281.24' y1='182.21' x2='379.4' y2='211.13' stroke='#CCCCCC' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figX5_control_group_size_e19' x='279.03' y='122.17' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - Original&amp;lt;br/&amp;gt;n = 21'/>
+   <circle id='figX5_control_group_size_e20' cx='363.36' cy='172.58' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - LAB07&amp;lt;br/&amp;gt;n = 11'/>
+   <circle id='figX5_control_group_size_e21' cx='368.42' cy='153.3' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - LAB10&amp;lt;br/&amp;gt;n = 15'/>
+   <circle id='figX5_control_group_size_e22' cx='367.39' cy='177.39' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM05 - LAB62&amp;lt;br/&amp;gt;n = 10'/>
+   <rect id='figX5_control_group_size_e23' x='279.03' y='175.19' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - Original&amp;lt;br/&amp;gt;n = 10'/>
+   <circle id='figX5_control_group_size_e24' cx='396.01' cy='143.66' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - LAB62&amp;lt;br/&amp;gt;n = 17'/>
+   <circle id='figX5_control_group_size_e25' cx='374.53' cy='134.02' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - LAB80&amp;lt;br/&amp;gt;n = 19'/>
+   <circle id='figX5_control_group_size_e26' cx='388.48' cy='134.02' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM11 - LAB83&amp;lt;br/&amp;gt;n = 19'/>
+   <rect id='figX5_control_group_size_e27' x='279.03' y='180.01' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM13 - Original&amp;lt;br/&amp;gt;n = 9'/>
+   <circle id='figX5_control_group_size_e28' cx='368.64' cy='167.76' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM13 - LAB11&amp;lt;br/&amp;gt;n = 12'/>
+   <circle id='figX5_control_group_size_e29' cx='384.07' cy='182.21' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM13 - LAB91&amp;lt;br/&amp;gt;n = 9'/>
+   <rect id='figX5_control_group_size_e30' x='279.03' y='170.37' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM15 - Original&amp;lt;br/&amp;gt;n = 11'/>
+   <circle id='figX5_control_group_size_e31' cx='370.57' cy='105.1' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM15 - LAB11&amp;lt;br/&amp;gt;n = 25'/>
+   <rect id='figX5_control_group_size_e32' x='279.03' y='155.91' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - Original&amp;lt;br/&amp;gt;n = 14'/>
+   <circle id='figX5_control_group_size_e33' cx='378.52' cy='124.38' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - LAB25&amp;lt;br/&amp;gt;n = 21'/>
+   <circle id='figX5_control_group_size_e34' cx='367.73' cy='167.76' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - LAB62&amp;lt;br/&amp;gt;n = 12'/>
+   <circle id='figX5_control_group_size_e35' cx='390.23' cy='124.38' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM25 - LAB83&amp;lt;br/&amp;gt;n = 21'/>
+   <rect id='figX5_control_group_size_e36' x='279.03' y='175.19' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM27 - Original&amp;lt;br/&amp;gt;n = 10'/>
+   <circle id='figX5_control_group_size_e37' cx='389.07' cy='187.03' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM27 - LAB16&amp;lt;br/&amp;gt;n = 8'/>
+   <circle id='figX5_control_group_size_e38' cx='364.98' cy='167.76' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM27 - LAB87&amp;lt;br/&amp;gt;n = 12'/>
+   <rect id='figX5_control_group_size_e39' x='279.03' y='175.19' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM28 - Original&amp;lt;br/&amp;gt;n = 10'/>
+   <circle id='figX5_control_group_size_e40' cx='375.63' cy='81' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM28 - LAB07&amp;lt;br/&amp;gt;n = 30'/>
+   <circle id='figX5_control_group_size_e41' cx='390.01' cy='81' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM28 - LAB82&amp;lt;br/&amp;gt;n = 30'/>
+   <circle id='figX5_control_group_size_e42' cx='383.91' cy='90.64' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM28 - LAB85&amp;lt;br/&amp;gt;n = 28'/>
+   <rect id='figX5_control_group_size_e43' x='279.03' y='184.83' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - Original&amp;lt;br/&amp;gt;n = 8'/>
+   <circle id='figX5_control_group_size_e44' cx='380.61' cy='61.72' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - LAB10&amp;lt;br/&amp;gt;n = 34'/>
+   <circle id='figX5_control_group_size_e45' cx='379.79' cy='61.72' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - LAB85&amp;lt;br/&amp;gt;n = 34'/>
+   <circle id='figX5_control_group_size_e46' cx='388.9' cy='71.36' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM29 - LAB88&amp;lt;br/&amp;gt;n = 32'/>
+   <rect id='figX5_control_group_size_e47' x='279.03' y='199.29' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - Original&amp;lt;br/&amp;gt;n = 5'/>
+   <circle id='figX5_control_group_size_e48' cx='377.94' cy='167.76' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - LAB10&amp;lt;br/&amp;gt;n = 12'/>
+   <circle id='figX5_control_group_size_e49' cx='386.9' cy='206.31' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - LAB76&amp;lt;br/&amp;gt;n = 4'/>
+   <circle id='figX5_control_group_size_e50' cx='385.51' cy='191.85' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM31 - LAB86&amp;lt;br/&amp;gt;n = 7'/>
+   <rect id='figX5_control_group_size_e51' x='279.03' y='184.83' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - Original&amp;lt;br/&amp;gt;n = 8'/>
+   <circle id='figX5_control_group_size_e52' cx='391.42' cy='153.3' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - LAB10&amp;lt;br/&amp;gt;n = 15'/>
+   <circle id='figX5_control_group_size_e53' cx='376.57' cy='220.77' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - LAB76&amp;lt;br/&amp;gt;n = 1'/>
+   <circle id='figX5_control_group_size_e54' cx='369.79' cy='162.94' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM37 - LAB82&amp;lt;br/&amp;gt;n = 13'/>
+   <rect id='figX5_control_group_size_e55' x='279.03' y='180.01' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM43 - Original&amp;lt;br/&amp;gt;n = 9'/>
+   <circle id='figX5_control_group_size_e56' cx='364.68' cy='206.31' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM43 - LAB82&amp;lt;br/&amp;gt;n = 4'/>
+   <rect id='figX5_control_group_size_e57' x='279.03' y='180.01' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM46 - Original&amp;lt;br/&amp;gt;n = 9'/>
+   <circle id='figX5_control_group_size_e58' cx='379.4' cy='211.13' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='EPM46 - LAB86&amp;lt;br/&amp;gt;n = 3'/>
+   <text x='369.46' y='46.72' font-size='6.19pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#4D4D4D' fill-opacity='1'>n=28</text>
+   <text x='271.95' y='46.72' font-size='6.19pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#4D4D4D' fill-opacity='1'>n=12</text>
+   <rect x='233.46' y='38.78' width='193.06' height='191.73' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figX5_control_group_size_c4)'>
+   <rect x='20.2' y='5.48' width='193.06' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='74.18' y='16.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>Control-group size (n)</text>
+  </g>
+  <g clip-path='url(#figX5_control_group_size_c5)'>
+   <rect x='20.2' y='22.13' width='193.06' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='107.44' y='33.48' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>Mice</text>
+  </g>
+  <g clip-path='url(#figX5_control_group_size_c6)'>
+   <rect x='233.46' y='5.48' width='193.06' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='287.44' y='16.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>Control-group size (n)</text>
+  </g>
+  <g clip-path='url(#figX5_control_group_size_c7)'>
+   <rect x='233.46' y='22.13' width='193.06' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='320.95' y='33.48' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>Rats</text>
+  </g>
+  <g clip-path='url(#figX5_control_group_size_c1)'>
+   <polyline points='67.98,233.25 67.98,230.51' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='165.48,233.25 165.48,230.51' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='52.82' y='241.49' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <text x='143.72' y='241.49' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Replication</text>
+   <polyline points='281.24,233.25 281.24,230.51' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='378.74,233.25 378.74,230.51' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='266.08' y='241.49' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <text x='356.98' y='241.49' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Replication</text>
+   <text x='223.64' y='228.62' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0</text>
+   <text x='218.74' y='180.42' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>10</text>
+   <text x='218.74' y='132.23' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>20</text>
+   <text x='218.74' y='84.03' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>30</text>
+   <polyline points='230.72,225.59 233.46,225.59' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='230.72,177.39 233.46,177.39' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='230.72,129.20 233.46,129.20' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='230.72,81.00 233.46,81.00' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='10.38' y='228.62' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0</text>
+   <text x='10.38' y='193' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>5</text>
+   <text x='5.48' y='157.37' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>10</text>
+   <text x='5.48' y='121.75' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>15</text>
+   <text x='5.48' y='86.12' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>20</text>
+   <text x='5.48' y='50.5' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25</text>
+   <polyline points='17.46,225.59 20.20,225.59' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='17.46,189.97 20.20,189.97' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='17.46,154.34 20.20,154.34' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='17.46,118.72 20.20,118.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='17.46,83.10 20.20,83.10' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='17.46,47.47 20.20,47.47' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect x='97.8' y='254.28' width='251.12' height='28.24' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='103.28' y='259.76' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='109.72' y='266.2' width='4.41' height='4.41' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round'/>
+   <rect x='161.84' y='259.76' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <circle cx='170.48' cy='268.4' r='1.87pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round'/>
+   <rect x='233.61' y='259.76' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <circle cx='242.25' cy='268.4' r='1.87pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round'/>
+   <text x='126.04' y='271.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Original</text>
+   <text x='184.6' y='271.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Replication</text>
+   <text x='256.37' y='271.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Replication (excluded)</text>
+  </g>
+ </g>
+</svg>

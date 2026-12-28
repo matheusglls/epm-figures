@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='fig5_risk_of_bias' viewBox='0 0 792 331.2' width='792' height='331.2'>
+ <defs id='fig5_risk_of_bias_defs'>
+  <clipPath id='fig5_risk_of_bias_c1'>
+   <rect x='0' y='0' width='792' height='331.2'/>
+  </clipPath>
+  <clipPath id='fig5_risk_of_bias_c2'>
+   <rect x='178.55' y='22.77' width='602.5' height='232.87'/>
+  </clipPath>
+  <clipPath id='fig5_risk_of_bias_c3'>
+   <rect x='5.48' y='5.48' width='411.35' height='320.24'/>
+  </clipPath>
+  <clipPath id='fig5_risk_of_bias_c4'>
+   <rect x='416.83' y='5.48' width='369.69' height='320.24'/>
+  </clipPath>
+  <clipPath id='fig5_risk_of_bias_c5'>
+   <rect x='178.55' y='22.77' width='232.8' height='232.87'/>
+  </clipPath>
+  <clipPath id='fig5_risk_of_bias_c6'>
+   <rect x='431.83' y='22.77' width='349.21' height='232.87'/>
+  </clipPath>
+ </defs>
+ <g id='fig5_risk_of_bias_rootg' class='ggiraph-svg-rootg'>
+  <g clip-path='url(#fig5_risk_of_bias_c1)'>
+   <rect x='0' y='0' width='792' height='331.2' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>
+   <rect x='0' y='0' width='792' height='331.2' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#fig5_risk_of_bias_c3)'>
+   <rect x='5.48' y='5.48' width='411.35' height='320.24' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#fig5_risk_of_bias_c4)'>
+   <rect x='416.83' y='5.48' width='369.69' height='320.24' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#fig5_risk_of_bias_c5)'>
+   <rect x='178.55' y='22.77' width='232.8' height='232.87' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='178.55,243.16 411.35,243.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,222.37 411.35,222.37' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,201.58 411.35,201.58' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,180.79 411.35,180.79' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,159.99 411.35,159.99' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,139.20 411.35,139.20' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,118.41 411.35,118.41' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,97.62 411.35,97.62' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,76.83 411.35,76.83' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,56.03 411.35,56.03' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,35.24 411.35,35.24' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,255.64 178.55,22.77' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='234.51,255.64 234.51,22.77' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='290.47,255.64 290.47,22.77' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='346.43,255.64 346.43,22.77' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='402.40,255.64 402.40,22.77' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect x='178.55' y='235.37' width='184.35' height='15.59' fill='#4A90C2' fill-opacity='1' stroke='none'/>
+   <rect x='362.89' y='235.37' width='39.5' height='15.59' fill='#C8443A' fill-opacity='1' stroke='none'/>
+   <rect x='178.55' y='214.57' width='39.5' height='15.59' fill='#4A90C2' fill-opacity='1' stroke='none'/>
+   <rect x='218.05' y='214.57' width='131.68' height='15.59' fill='#F0E2B6' fill-opacity='1' stroke='none'/>
+   <rect x='349.73' y='214.57' width='52.67' height='15.59' fill='#C8443A' fill-opacity='1' stroke='none'/>
+   <rect x='178.55' y='193.78' width='79.01' height='15.59' fill='#4A90C2' fill-opacity='1' stroke='none'/>
+   <rect x='257.55' y='193.78' width='144.84' height='15.59' fill='#C8443A' fill-opacity='1' stroke='none'/>
+   <rect x='178.55' y='172.99' width='52.67' height='15.59' fill='#4A90C2' fill-opacity='1' stroke='none'/>
+   <rect x='231.22' y='172.99' width='118.51' height='15.59' fill='#F0E2B6' fill-opacity='1' stroke='none'/>
+   <rect x='349.73' y='172.99' width='52.67' height='15.59' fill='#C8443A' fill-opacity='1' stroke='none'/>
+   <rect x='178.55' y='152.2' width='39.5' height='15.59' fill='#4A90C2' fill-opacity='1' stroke='none'/>
+   <rect x='218.05' y='152.2' width='184.35' height='15.59' fill='#F0E2B6' fill-opacity='1' stroke='none'/>
+   <rect x='178.55' y='131.41' width='223.85' height='15.59' fill='#F0E2B6' fill-opacity='1' stroke='none'/>
+   <rect x='178.55' y='110.61' width='144.84' height='15.59' fill='#F0E2B6' fill-opacity='1' stroke='none'/>
+   <rect x='323.39' y='110.61' width='79.01' height='15.59' fill='#C8443A' fill-opacity='1' stroke='none'/>
+   <rect x='178.55' y='89.82' width='223.85' height='15.59' fill='#F0E2B6' fill-opacity='1' stroke='none'/>
+   <rect x='178.55' y='69.03' width='223.85' height='15.59' fill='#F0E2B6' fill-opacity='1' stroke='none'/>
+   <rect x='178.55' y='48.24' width='223.85' height='15.59' fill='#F0E2B6' fill-opacity='1' stroke='none'/>
+   <rect x='178.55' y='27.45' width='223.85' height='15.59' fill='#F0E2B6' fill-opacity='1' stroke='none'/>
+   <rect x='178.55' y='22.77' width='232.8' height='232.87' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#fig5_risk_of_bias_c1)'>
+   <text x='55.69' y='246.19' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Other: procedural equivalence</text>
+   <text x='77.71' y='225.4' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Other: pseudoreplication</text>
+   <text x='64.51' y='204.61' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Selective outcome reporting</text>
+   <text x='74.77' y='183.81' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Incomplete outcome data</text>
+   <text x='54.25' y='163.02' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Blinding of outcome assessors</text>
+   <text x='54.73' y='142.23' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Random outcome assessment</text>
+   <text x='20.48' y='121.44' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Blinding of caregivers and investigators</text>
+   <text x='107.07' y='100.65' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Random housing</text>
+   <text x='83.11' y='79.85' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Allocation concealment</text>
+   <text x='81.17' y='59.06' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Baseline characteristics</text>
+   <text x='89.92' y='38.27' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Sequence generation</text>
+   <polyline points='175.81,243.16 178.55,243.16' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='175.81,222.37 178.55,222.37' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='175.81,201.58 178.55,201.58' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='175.81,180.79 178.55,180.79' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='175.81,159.99 178.55,159.99' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='175.81,139.20 178.55,139.20' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='175.81,118.41 178.55,118.41' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='175.81,97.62 178.55,97.62' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='175.81,76.83 178.55,76.83' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='175.81,56.03 178.55,56.03' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='175.81,35.24 178.55,35.24' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='178.55,258.38 178.55,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='234.51,258.38 234.51,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='290.47,258.38 290.47,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='346.43,258.38 346.43,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='402.40,258.38 402.40,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='172.18' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0%</text>
+   <text x='225.7' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25%</text>
+   <text x='281.66' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>50%</text>
+   <text x='337.62' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>75%</text>
+   <text x='391.14' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>100%</text>
+   <text x='236.39' y='278.76' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Original studies (n = 17)</text>
+   <text x='10.96' y='21.4' font-size='9.9pt' font-weight='bold' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>A</text>
+  </g>
+  <g clip-path='url(#fig5_risk_of_bias_c6)'>
+   <rect x='431.83' y='22.77' width='349.21' height='232.87' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect id='fig5_risk_of_bias_e1' x='431.83' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM01&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e2' x='431.83' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM01&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e3' x='431.83' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM01&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e4' x='431.83' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM01&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e5' x='431.83' y='108.01' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM01&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: High risk'/>
+   <rect id='fig5_risk_of_bias_e6' x='431.83' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM01&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e7' x='431.83' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM01&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e8' x='431.83' y='170.39' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM01&amp;lt;br/&amp;gt;Incomplete outcome data: Low risk'/>
+   <rect id='fig5_risk_of_bias_e9' x='431.83' y='191.18' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM01&amp;lt;br/&amp;gt;Selective outcome reporting: High risk'/>
+   <rect id='fig5_risk_of_bias_e10' x='431.83' y='211.98' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM01&amp;lt;br/&amp;gt;Other: pseudoreplication: High risk'/>
+   <rect id='fig5_risk_of_bias_e11' x='431.83' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM01&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e12' x='452.38' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM02&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e13' x='452.38' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM02&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e14' x='452.38' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM02&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e15' x='452.38' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM02&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e16' x='452.38' y='108.01' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM02&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e17' x='452.38' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM02&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e18' x='452.38' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM02&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e19' x='452.38' y='170.39' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM02&amp;lt;br/&amp;gt;Incomplete outcome data: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e20' x='452.38' y='191.18' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM02&amp;lt;br/&amp;gt;Selective outcome reporting: High risk'/>
+   <rect id='fig5_risk_of_bias_e21' x='452.38' y='211.98' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM02&amp;lt;br/&amp;gt;Other: pseudoreplication: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e22' x='452.38' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM02&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e23' x='472.92' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM05&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e24' x='472.92' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM05&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e25' x='472.92' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM05&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e26' x='472.92' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM05&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e27' x='472.92' y='108.01' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM05&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e28' x='472.92' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM05&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e29' x='472.92' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM05&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e30' x='472.92' y='170.39' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM05&amp;lt;br/&amp;gt;Incomplete outcome data: Low risk'/>
+   <rect id='fig5_risk_of_bias_e31' x='472.92' y='191.18' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM05&amp;lt;br/&amp;gt;Selective outcome reporting: Low risk'/>
+   <rect id='fig5_risk_of_bias_e32' x='472.92' y='211.98' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM05&amp;lt;br/&amp;gt;Other: pseudoreplication: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e33' x='472.92' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM05&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e34' x='493.46' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM09&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e35' x='493.46' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM09&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e36' x='493.46' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM09&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e37' x='493.46' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM09&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e38' x='493.46' y='108.01' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM09&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: High risk'/>
+   <rect id='fig5_risk_of_bias_e39' x='493.46' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM09&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e40' x='493.46' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM09&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e41' x='493.46' y='170.39' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM09&amp;lt;br/&amp;gt;Incomplete outcome data: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e42' x='493.46' y='191.18' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM09&amp;lt;br/&amp;gt;Selective outcome reporting: High risk'/>
+   <rect id='fig5_risk_of_bias_e43' x='493.46' y='211.98' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM09&amp;lt;br/&amp;gt;Other: pseudoreplication: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e44' x='493.46' y='232.77' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM09&amp;lt;br/&amp;gt;Other: procedural equivalence: High risk'/>
+   <rect id='fig5_risk_of_bias_e45' x='514' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM11&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e46' x='514' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM11&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e47' x='514' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM11&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e48' x='514' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM11&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e49' x='514' y='108.01' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM11&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e50' x='514' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM11&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e51' x='514' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM11&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e52' x='514' y='170.39' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM11&amp;lt;br/&amp;gt;Incomplete outcome data: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e53' x='514' y='191.18' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM11&amp;lt;br/&amp;gt;Selective outcome reporting: Low risk'/>
+   <rect id='fig5_risk_of_bias_e54' x='514' y='211.98' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM11&amp;lt;br/&amp;gt;Other: pseudoreplication: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e55' x='514' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM11&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e56' x='534.54' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM13&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e57' x='534.54' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM13&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e58' x='534.54' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM13&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e59' x='534.54' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM13&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e60' x='534.54' y='108.01' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM13&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e61' x='534.54' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM13&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e62' x='534.54' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM13&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e63' x='534.54' y='170.39' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM13&amp;lt;br/&amp;gt;Incomplete outcome data: Low risk'/>
+   <rect id='fig5_risk_of_bias_e64' x='534.54' y='191.18' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM13&amp;lt;br/&amp;gt;Selective outcome reporting: High risk'/>
+   <rect id='fig5_risk_of_bias_e65' x='534.54' y='211.98' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM13&amp;lt;br/&amp;gt;Other: pseudoreplication: High risk'/>
+   <rect id='fig5_risk_of_bias_e66' x='534.54' y='232.77' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM13&amp;lt;br/&amp;gt;Other: procedural equivalence: High risk'/>
+   <rect id='fig5_risk_of_bias_e67' x='555.08' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM15&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e68' x='555.08' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM15&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e69' x='555.08' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM15&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e70' x='555.08' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM15&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e71' x='555.08' y='108.01' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM15&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e72' x='555.08' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM15&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e73' x='555.08' y='149.6' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM15&amp;lt;br/&amp;gt;Blinding of outcome assessors: Low risk'/>
+   <rect id='fig5_risk_of_bias_e74' x='555.08' y='170.39' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM15&amp;lt;br/&amp;gt;Incomplete outcome data: High risk'/>
+   <rect id='fig5_risk_of_bias_e75' x='555.08' y='191.18' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM15&amp;lt;br/&amp;gt;Selective outcome reporting: High risk'/>
+   <rect id='fig5_risk_of_bias_e76' x='555.08' y='211.98' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM15&amp;lt;br/&amp;gt;Other: pseudoreplication: High risk'/>
+   <rect id='fig5_risk_of_bias_e77' x='555.08' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM15&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e78' x='575.63' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM19&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e79' x='575.63' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM19&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e80' x='575.63' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM19&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e81' x='575.63' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM19&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e82' x='575.63' y='108.01' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM19&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: High risk'/>
+   <rect id='fig5_risk_of_bias_e83' x='575.63' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM19&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e84' x='575.63' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM19&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e85' x='575.63' y='170.39' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM19&amp;lt;br/&amp;gt;Incomplete outcome data: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e86' x='575.63' y='191.18' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM19&amp;lt;br/&amp;gt;Selective outcome reporting: Low risk'/>
+   <rect id='fig5_risk_of_bias_e87' x='575.63' y='211.98' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM19&amp;lt;br/&amp;gt;Other: pseudoreplication: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e88' x='575.63' y='232.77' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM19&amp;lt;br/&amp;gt;Other: procedural equivalence: High risk'/>
+   <rect id='fig5_risk_of_bias_e89' x='596.17' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM21&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e90' x='596.17' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM21&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e91' x='596.17' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM21&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e92' x='596.17' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM21&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e93' x='596.17' y='108.01' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM21&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: High risk'/>
+   <rect id='fig5_risk_of_bias_e94' x='596.17' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM21&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e95' x='596.17' y='149.6' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM21&amp;lt;br/&amp;gt;Blinding of outcome assessors: Low risk'/>
+   <rect id='fig5_risk_of_bias_e96' x='596.17' y='170.39' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM21&amp;lt;br/&amp;gt;Incomplete outcome data: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e97' x='596.17' y='191.18' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM21&amp;lt;br/&amp;gt;Selective outcome reporting: Low risk'/>
+   <rect id='fig5_risk_of_bias_e98' x='596.17' y='211.98' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM21&amp;lt;br/&amp;gt;Other: pseudoreplication: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e99' x='596.17' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM21&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e100' x='616.71' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM25&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e101' x='616.71' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM25&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e102' x='616.71' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM25&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e103' x='616.71' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM25&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e104' x='616.71' y='108.01' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM25&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e105' x='616.71' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM25&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e106' x='616.71' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM25&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e107' x='616.71' y='170.39' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM25&amp;lt;br/&amp;gt;Incomplete outcome data: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e108' x='616.71' y='191.18' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM25&amp;lt;br/&amp;gt;Selective outcome reporting: High risk'/>
+   <rect id='fig5_risk_of_bias_e109' x='616.71' y='211.98' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM25&amp;lt;br/&amp;gt;Other: pseudoreplication: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e110' x='616.71' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM25&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e111' x='637.25' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM27&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e112' x='637.25' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM27&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e113' x='637.25' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM27&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e114' x='637.25' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM27&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e115' x='637.25' y='108.01' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM27&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: High risk'/>
+   <rect id='fig5_risk_of_bias_e116' x='637.25' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM27&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e117' x='637.25' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM27&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e118' x='637.25' y='170.39' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM27&amp;lt;br/&amp;gt;Incomplete outcome data: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e119' x='637.25' y='191.18' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM27&amp;lt;br/&amp;gt;Selective outcome reporting: Low risk'/>
+   <rect id='fig5_risk_of_bias_e120' x='637.25' y='211.98' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM27&amp;lt;br/&amp;gt;Other: pseudoreplication: High risk'/>
+   <rect id='fig5_risk_of_bias_e121' x='637.25' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM27&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e122' x='657.79' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM28&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e123' x='657.79' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM28&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e124' x='657.79' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM28&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e125' x='657.79' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM28&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e126' x='657.79' y='108.01' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM28&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: High risk'/>
+   <rect id='fig5_risk_of_bias_e127' x='657.79' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM28&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e128' x='657.79' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM28&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e129' x='657.79' y='170.39' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM28&amp;lt;br/&amp;gt;Incomplete outcome data: High risk'/>
+   <rect id='fig5_risk_of_bias_e130' x='657.79' y='191.18' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM28&amp;lt;br/&amp;gt;Selective outcome reporting: High risk'/>
+   <rect id='fig5_risk_of_bias_e131' x='657.79' y='211.98' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM28&amp;lt;br/&amp;gt;Other: pseudoreplication: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e132' x='657.79' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM28&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e133' x='678.33' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM29&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e134' x='678.33' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM29&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e135' x='678.33' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM29&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e136' x='678.33' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM29&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e137' x='678.33' y='108.01' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM29&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e138' x='678.33' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM29&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e139' x='678.33' y='149.6' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM29&amp;lt;br/&amp;gt;Blinding of outcome assessors: Low risk'/>
+   <rect id='fig5_risk_of_bias_e140' x='678.33' y='170.39' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM29&amp;lt;br/&amp;gt;Incomplete outcome data: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e141' x='678.33' y='191.18' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM29&amp;lt;br/&amp;gt;Selective outcome reporting: High risk'/>
+   <rect id='fig5_risk_of_bias_e142' x='678.33' y='211.98' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM29&amp;lt;br/&amp;gt;Other: pseudoreplication: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e143' x='678.33' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM29&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e144' x='698.87' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM31&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e145' x='698.87' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM31&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e146' x='698.87' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM31&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e147' x='698.87' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM31&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e148' x='698.87' y='108.01' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM31&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e149' x='698.87' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM31&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e150' x='698.87' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM31&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e151' x='698.87' y='170.39' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM31&amp;lt;br/&amp;gt;Incomplete outcome data: Low risk'/>
+   <rect id='fig5_risk_of_bias_e152' x='698.87' y='191.18' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM31&amp;lt;br/&amp;gt;Selective outcome reporting: Low risk'/>
+   <rect id='fig5_risk_of_bias_e153' x='698.87' y='211.98' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM31&amp;lt;br/&amp;gt;Other: pseudoreplication: Low risk'/>
+   <rect id='fig5_risk_of_bias_e154' x='698.87' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM31&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e155' x='719.42' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM37&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e156' x='719.42' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM37&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e157' x='719.42' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM37&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e158' x='719.42' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM37&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e159' x='719.42' y='108.01' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM37&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e160' x='719.42' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM37&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e161' x='719.42' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM37&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e162' x='719.42' y='170.39' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM37&amp;lt;br/&amp;gt;Incomplete outcome data: High risk'/>
+   <rect id='fig5_risk_of_bias_e163' x='719.42' y='191.18' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM37&amp;lt;br/&amp;gt;Selective outcome reporting: High risk'/>
+   <rect id='fig5_risk_of_bias_e164' x='719.42' y='211.98' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM37&amp;lt;br/&amp;gt;Other: pseudoreplication: Low risk'/>
+   <rect id='fig5_risk_of_bias_e165' x='719.42' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM37&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e166' x='739.96' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM43&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e167' x='739.96' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM43&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e168' x='739.96' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM43&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e169' x='739.96' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM43&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e170' x='739.96' y='108.01' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM43&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e171' x='739.96' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM43&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e172' x='739.96' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM43&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e173' x='739.96' y='170.39' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM43&amp;lt;br/&amp;gt;Incomplete outcome data: High risk'/>
+   <rect id='fig5_risk_of_bias_e174' x='739.96' y='191.18' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM43&amp;lt;br/&amp;gt;Selective outcome reporting: High risk'/>
+   <rect id='fig5_risk_of_bias_e175' x='739.96' y='211.98' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM43&amp;lt;br/&amp;gt;Other: pseudoreplication: Low risk'/>
+   <rect id='fig5_risk_of_bias_e176' x='739.96' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM43&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <rect id='fig5_risk_of_bias_e177' x='760.5' y='24.85' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM46&amp;lt;br/&amp;gt;Sequence generation: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e178' x='760.5' y='45.64' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM46&amp;lt;br/&amp;gt;Baseline characteristics: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e179' x='760.5' y='66.43' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM46&amp;lt;br/&amp;gt;Allocation concealment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e180' x='760.5' y='87.22' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM46&amp;lt;br/&amp;gt;Random housing: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e181' x='760.5' y='108.01' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM46&amp;lt;br/&amp;gt;Blinding of caregivers and investigators: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e182' x='760.5' y='128.81' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM46&amp;lt;br/&amp;gt;Random outcome assessment: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e183' x='760.5' y='149.6' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM46&amp;lt;br/&amp;gt;Blinding of outcome assessors: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e184' x='760.5' y='170.39' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM46&amp;lt;br/&amp;gt;Incomplete outcome data: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e185' x='760.5' y='191.18' width='20.54' height='20.79' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM46&amp;lt;br/&amp;gt;Selective outcome reporting: High risk'/>
+   <rect id='fig5_risk_of_bias_e186' x='760.5' y='211.98' width='20.54' height='20.79' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM46&amp;lt;br/&amp;gt;Other: pseudoreplication: Unclear risk'/>
+   <rect id='fig5_risk_of_bias_e187' x='760.5' y='232.77' width='20.54' height='20.79' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt' title='EPM46&amp;lt;br/&amp;gt;Other: procedural equivalence: Low risk'/>
+   <text x='439.26' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='439.26' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='439.26' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='439.26' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='439.26' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='439.26' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='439.26' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='439.12' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='439.26' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='439.26' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='439.12' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='459.8' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='459.8' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='459.8' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='459.8' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='459.8' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='459.8' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='459.8' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='459.8' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='459.8' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='459.8' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='459.66' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='480.34' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='480.34' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='480.34' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='480.34' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='480.34' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='480.34' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='480.34' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='480.2' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='480.2' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='480.34' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='480.2' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='500.89' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='500.89' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='500.89' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='500.89' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='500.89' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='500.89' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='500.89' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='500.89' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='500.89' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='500.89' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='500.89' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='521.43' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='521.43' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='521.43' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='521.43' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='521.43' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='521.43' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='521.43' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='521.43' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='521.28' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='521.43' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='521.28' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='541.97' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='541.97' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='541.97' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='541.97' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='541.97' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='541.97' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='541.97' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='541.83' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='541.97' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='541.97' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='541.97' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='562.51' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='562.51' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='562.51' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='562.51' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='562.51' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='562.51' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='562.37' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='562.51' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='562.51' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='562.51' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='562.37' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='583.05' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='583.05' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='583.05' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='583.05' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='583.05' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='583.05' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='583.05' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='583.05' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='582.91' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='583.05' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='583.05' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='603.59' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='603.59' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='603.59' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='603.59' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='603.59' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='603.59' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='603.45' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='603.59' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='603.45' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='603.59' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='603.45' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='624.14' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='624.14' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='624.14' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='624.14' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='624.14' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='624.14' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='624.14' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='624.14' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='624.14' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='624.14' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='623.99' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='644.68' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='644.68' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='644.68' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='644.68' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='644.68' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='644.68' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='644.68' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='644.68' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='644.53' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='644.68' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='644.53' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='665.22' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='665.22' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='665.22' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='665.22' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='665.22' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='665.22' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='665.22' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='665.22' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='665.22' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='665.22' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='665.07' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='685.76' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='685.76' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='685.76' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='685.76' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='685.76' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='685.76' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='685.62' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='685.76' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='685.76' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='685.76' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='685.62' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='706.3' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='706.3' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='706.3' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='706.3' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='706.3' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='706.3' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='706.3' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='706.16' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='706.16' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='706.16' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='706.16' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='726.84' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='726.84' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='726.84' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='726.84' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='726.84' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='726.84' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='726.84' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='726.84' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='726.84' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='726.7' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='726.7' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='747.38' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='747.38' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='747.38' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='747.38' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='747.38' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='747.38' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='747.38' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='747.38' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='747.38' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='747.24' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='747.24' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <text x='767.93' y='38.76' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='767.93' y='59.56' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='767.93' y='80.35' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='767.93' y='101.14' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='767.93' y='121.93' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='767.93' y='142.72' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='767.93' y='163.52' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='767.93' y='184.31' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='767.93' y='205.1' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>–</text>
+   <text x='767.93' y='225.89' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>?</text>
+   <text x='767.78' y='246.68' font-size='7.68pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>+</text>
+   <rect x='431.83' y='22.77' width='349.21' height='232.87' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#fig5_risk_of_bias_c1)'>
+   <polyline points='442.11,258.38 442.11,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='462.65,258.38 462.65,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='483.19,258.38 483.19,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='503.73,258.38 503.73,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='524.27,258.38 524.27,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='544.81,258.38 544.81,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='565.35,258.38 565.35,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='585.90,258.38 585.90,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='606.44,258.38 606.44,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='626.98,258.38 626.98,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='647.52,258.38 647.52,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='668.06,258.38 668.06,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='688.60,258.38 688.60,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='709.15,258.38 709.15,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='729.69,258.38 729.69,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='750.23,258.38 750.23,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='770.77,258.38 770.77,255.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='437.21' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>01</text>
+   <text x='457.75' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>02</text>
+   <text x='478.29' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>05</text>
+   <text x='498.83' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>09</text>
+   <text x='519.7' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>11</text>
+   <text x='539.92' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>13</text>
+   <text x='560.46' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>15</text>
+   <text x='581' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>19</text>
+   <text x='601.54' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>21</text>
+   <text x='622.08' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25</text>
+   <text x='642.62' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>27</text>
+   <text x='663.17' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>28</text>
+   <text x='683.71' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>29</text>
+   <text x='704.25' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>31</text>
+   <text x='724.79' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>37</text>
+   <text x='745.33' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>43</text>
+   <text x='765.87' y='266.63' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>46</text>
+   <text x='541.31' y='278.76' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Experiment (EPM number)</text>
+   <text x='422.31' y='21.4' font-size='9.9pt' font-weight='bold' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>B</text>
+   <rect x='378.23' y='292' width='203.14' height='28.24' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='383.71' y='297.48' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='384.7' y='298.47' width='15.3' height='15.3' fill='#4A90C2' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt'/>
+   <rect x='444.21' y='297.48' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='445.21' y='298.47' width='15.3' height='15.3' fill='#F0E2B6' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt'/>
+   <rect x='518.9' y='297.48' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='519.89' y='298.47' width='15.3' height='15.3' fill='#C8443A' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.49' stroke-linejoin='miter' stroke-linecap='butt'/>
+   <text x='406.46' y='309.15' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Low risk</text>
+   <text x='466.97' y='309.15' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Unclear risk</text>
+   <text x='541.66' y='309.15' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>High risk</text>
+  </g>
+ </g>
+</svg>

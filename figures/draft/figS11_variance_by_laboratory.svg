@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='figS11_variance_by_laboratory' viewBox='0 0 648 273.6' width='648' height='273.6'>
+ <defs id='figS11_variance_by_laboratory_defs'>
+  <clipPath id='figS11_variance_by_laboratory_c1'>
+   <rect x='0' y='0' width='648' height='273.6'/>
+  </clipPath>
+  <clipPath id='figS11_variance_by_laboratory_c2'>
+   <rect x='77.77' y='22.13' width='273.41' height='220.59'/>
+  </clipPath>
+  <clipPath id='figS11_variance_by_laboratory_c3'>
+   <rect x='369.11' y='22.13' width='273.41' height='220.59'/>
+  </clipPath>
+  <clipPath id='figS11_variance_by_laboratory_c4'>
+   <rect x='77.77' y='5.48' width='273.41' height='16.65'/>
+  </clipPath>
+  <clipPath id='figS11_variance_by_laboratory_c5'>
+   <rect x='369.11' y='5.48' width='273.41' height='16.65'/>
+  </clipPath>
+ </defs>
+ <g id='figS11_variance_by_laboratory_rootg' class='ggiraph-svg-rootg'>
+  <g clip-path='url(#figS11_variance_by_laboratory_c1)'>
+   <rect x='0' y='0' width='648' height='273.6' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>
+   <rect x='0' y='-0' width='648' height='273.6' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS11_variance_by_laboratory_c2)'>
+   <rect x='77.77' y='22.13' width='273.41' height='220.59' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='77.77,211.20 351.18,211.20' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='77.77,158.68 351.18,158.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='77.77,106.16 351.18,106.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='77.77,53.64 351.18,53.64' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='90.20,242.72 90.20,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='152.34,242.72 152.34,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='214.48,242.72 214.48,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='276.62,242.72 276.62,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='338.75,242.72 338.75,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='93.23' y1='53.64' x2='302.18' y2='53.64' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='90.2' y1='106.16' x2='193.04' y2='106.16' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='94.54' y1='158.68' x2='287.65' y2='158.68' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='96.09' y1='211.2' x2='113.81' y2='211.2' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figS11_variance_by_laboratory_e1' cx='240.41' cy='53.64' r='2.67pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Laboratory&amp;lt;br/&amp;gt;% time as in the table&amp;lt;br/&amp;gt;60% [1, 85]'/>
+   <circle id='figS11_variance_by_laboratory_e2' cx='93.13' cy='106.16' r='2.67pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Experiment&amp;lt;br/&amp;gt;% time as in the table&amp;lt;br/&amp;gt;1% [0, 41]'/>
+   <circle id='figS11_variance_by_laboratory_e3' cx='174.88' cy='158.68' r='2.67pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Other differences&amp;lt;br/&amp;gt;between studies&amp;lt;br/&amp;gt;% time as in the table&amp;lt;br/&amp;gt;34% [2, 79]'/>
+   <circle id='figS11_variance_by_laboratory_e4' cx='100.94' cy='211.2' r='2.67pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Sampling error&amp;lt;br/&amp;gt;% time as in the table&amp;lt;br/&amp;gt;4% [2, 9]'/>
+   <text x='230.73' y='46.99' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>60%</text>
+   <text x='86.14' y='99.51' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>1%</text>
+   <text x='165.21' y='152.03' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>34%</text>
+   <text x='93.95' y='204.55' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>4%</text>
+   <rect x='77.77' y='22.13' width='273.41' height='220.59' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS11_variance_by_laboratory_c3)'>
+   <rect x='369.11' y='22.13' width='273.41' height='220.59' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='369.11,211.20 642.52,211.20' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='369.11,158.68 642.52,158.68' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='369.11,106.16 642.52,106.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='369.11,53.64 642.52,53.64' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='381.54,242.72 381.54,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='443.68,242.72 443.68,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='505.82,242.72 505.82,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='567.96,242.72 567.96,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='630.09,242.72 630.09,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='488.65' y1='53.64' x2='610.68' y2='53.64' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='381.54' y1='106.16' x2='449.04' y2='106.16' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='381.54' y1='158.68' x2='495.85' y2='158.68' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='386.49' y1='211.2' x2='403.47' y2='211.2' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figS11_variance_by_laboratory_e5' cx='574.71' cy='53.64' r='2.67pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Laboratory&amp;lt;br/&amp;gt;% of 300 s for all&amp;lt;br/&amp;gt;78% [43, 92]'/>
+   <circle id='figS11_variance_by_laboratory_e6' cx='381.54' cy='106.16' r='2.67pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Experiment&amp;lt;br/&amp;gt;% of 300 s for all&amp;lt;br/&amp;gt;0% [0, 27]'/>
+   <circle id='figS11_variance_by_laboratory_e7' cx='427.57' cy='158.68' r='2.67pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Other differences&amp;lt;br/&amp;gt;between studies&amp;lt;br/&amp;gt;% of 300 s for all&amp;lt;br/&amp;gt;19% [0, 46]'/>
+   <circle id='figS11_variance_by_laboratory_e8' cx='390.89' cy='211.2' r='2.67pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Sampling error&amp;lt;br/&amp;gt;% of 300 s for all&amp;lt;br/&amp;gt;4% [2, 9]'/>
+   <text x='565.04' y='46.99' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>78%</text>
+   <text x='374.55' y='99.51' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>0%</text>
+   <text x='417.89' y='152.03' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>19%</text>
+   <text x='383.9' y='204.55' font-size='7.26pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>4%</text>
+   <rect x='369.11' y='22.13' width='273.41' height='220.59' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS11_variance_by_laboratory_c4)'>
+   <rect x='77.77' y='5.48' width='273.41' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='172.4' y='16.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>% time as in the table</text>
+  </g>
+  <g clip-path='url(#figS11_variance_by_laboratory_c5)'>
+   <rect x='369.11' y='5.48' width='273.41' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='473.03' y='16.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>% of 300 s for all</text>
+  </g>
+  <g clip-path='url(#figS11_variance_by_laboratory_c1)'>
+   <polyline points='90.20,245.46 90.20,242.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='152.34,245.46 152.34,242.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='214.48,245.46 214.48,242.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='276.62,245.46 276.62,242.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='338.75,245.46 338.75,242.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='83.84' y='253.7' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0%</text>
+   <text x='143.53' y='253.7' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25%</text>
+   <text x='205.67' y='253.7' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>50%</text>
+   <text x='267.81' y='253.7' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>75%</text>
+   <text x='327.5' y='253.7' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>100%</text>
+   <polyline points='381.54,245.46 381.54,242.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='443.68,245.46 443.68,242.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='505.82,245.46 505.82,242.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='567.96,245.46 567.96,242.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='630.09,245.46 630.09,242.72' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='375.18' y='253.7' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0%</text>
+   <text x='434.87' y='253.7' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25%</text>
+   <text x='497.01' y='253.7' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>50%</text>
+   <text x='559.15' y='253.7' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>75%</text>
+   <text x='618.84' y='253.7' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>100%</text>
+   <text x='15.13' y='214.23' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Sampling error</text>
+   <text x='5.48' y='156.96' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Other differences</text>
+   <text x='9.23' y='166.46' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>between studies</text>
+   <text x='28.33' y='109.19' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Experiment</text>
+   <text x='30.76' y='56.67' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Laboratory</text>
+   <polyline points='75.03,211.20 77.77,211.20' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='75.03,158.68 77.77,158.68' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='75.03,106.16 77.77,106.16' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='75.03,53.64 77.77,53.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='249.12' y='265.84' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Share of the variation between control groups</text>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,840 @@
+experiment_id,record,variable,old_value,new_value,change
+EPM01,Original,species,Mice,Mouse,spelling or label
+EPM01,Original,age_reported,5-6 weeks,6–7 weeks,value changed
+EPM01,Original,age_min,5,6,value changed
+EPM01,Original,age_max,6,7,value changed
+EPM01,Original,illumination_description,Dim red light; 100 lux,Dim red light,value changed
+EPM01,Original,starting_position_orientation,they were placed individually on the central platform of the plus maze facing an open arm.,"Central platform, facing an open arm",value changed
+EPM01,Original,epm_outcomes_reported,"Time in open arms
+Entries in open arms
+Time in closed arms
+Entries in closed arms
+Total entries",Time in open arms; Open-arm entries; Time in closed arms; Closed-arm entries; Total arm entries,value changed
+EPM01,Original,locomotion_outcomes,Total entries (EPM); crossings (OF),Total arm entries (EPM); Crossings (Open field),value changed
+EPM01,LAB16,species,Mice,Mouse,spelling or label
+EPM01,LAB16,room_habituation_min,60-243,60–243,spelling or label
+EPM01,LAB16,locomotion_assessed,Yes,NA,value removed
+EPM01,LAB16,locomotion_outcomes,Total number of entries in arms (EPM),NA,value removed
+EPM01,LAB80,species,Mice,Mouse,spelling or label
+EPM01,LAB80,test_start_period,Morning,Morning and afternoon,value changed
+EPM01,LAB80,room_habituation_min,60-507,60–307,value changed
+EPM01,LAB80,locomotion_assessed,Yes,NA,value removed
+EPM01,LAB80,locomotion_outcomes,Total number of entries in arms (EPM),NA,value removed
+EPM01,LAB82,species,Mice,Mouse,spelling or label
+EPM01,LAB82,room_habituation_min,5-10,5–10,spelling or label
+EPM01,LAB82,locomotion_assessed,Yes,NA,value removed
+EPM01,LAB82,locomotion_outcomes,Total number of entries in arms (EPM),NA,value removed
+EPM01,LAB82,time_open_arms_experimental_mean,58.52322935,47.97738882352941,value changed
+EPM01,LAB82,time_open_arms_experimental_sd,26.83972528,25.643176577883576,value changed
+EPM01,LAB82,time_open_arms_effect_size,-0.385003809121696,-0.7379637458752661,value changed
+EPM01,LAB82,time_open_arms_effect_size_ci_lower,-1.12753348615855,-1.4961000602719716,value changed
+EPM01,LAB82,time_open_arms_effect_size_ci_upper,0.364491979548998,0.0329066813685296,value changed
+EPM01,LAB82,pct_time_open_arms_experimental_mean,19.50774312,15.99246294117647,value changed
+EPM01,LAB82,pct_time_open_arms_experimental_sd,8.94657509,8.54772552596119,value changed
+EPM01,LAB82,pct_time_open_arms_effect_size,-0.385003808922756,-0.7379637458752663,value changed
+EPM01,LAB82,pct_time_open_arms_effect_size_ci_lower,-1.12753348595411,-1.4961000602719723,value changed
+EPM01,LAB82,pct_time_open_arms_effect_size_ci_upper,0.364491979738969,0.03290668136852976,value changed
+EPM02,Original,type_of_effect,,anxiolytic,value changed
+EPM02,Original,species,Mice,Mouse,spelling or label
+EPM02,Original,illumination_description,40 W fluorescent lamps mounted above the maze so all arms were equally illuminated; 300 lux at maze-floor level.,40 W fluorescent lamps mounted above the maze so all arms were equally illuminated.,value changed
+EPM02,Original,circadian_phase,Unclear,Not reported,missing code changed
+EPM02,Original,starting_position_orientation,each mouse was placed on the central platform of the apparatus,Central platform; direction not reported,value changed
+EPM02,Original,epm_outcomes_reported,"Time in open arms
+% Time in open arms
+Entries in open arms
+Time in closed arms
+Entries in closed arms
+Total entries",Time in open arms; % Time in open arms; Entries in open arms; Time in closed arms; Entries in closed arms; Total entries,spelling or label
+EPM02,Original,time_open_arms_control_mean,NA,Not reported,missing code changed
+EPM02,Original,time_open_arms_control_n_lower,NA,10,value added
+EPM02,Original,time_open_arms_control_n_upper,NA,10,value added
+EPM02,Original,time_open_arms_control_sd,NA,Not reported,missing code changed
+EPM02,Original,time_open_arms_experimental_mean,NA,Not reported,missing code changed
+EPM02,Original,time_open_arms_experimental_n_lower,NA,10,value added
+EPM02,Original,time_open_arms_experimental_n_upper,NA,10,value added
+EPM02,Original,time_open_arms_experimental_sd,NA,Not reported,missing code changed
+EPM02,Original,open_arm_entries_control_mean,NA,6.6,value added
+EPM02,Original,open_arm_entries_control_n_lower,NA,10,value added
+EPM02,Original,open_arm_entries_control_n_upper,NA,10,value added
+EPM02,Original,open_arm_entries_control_sd,NA,Not reported,missing code changed
+EPM02,Original,open_arm_entries_experimental_mean,NA,10.4,value added
+EPM02,Original,open_arm_entries_experimental_n_lower,NA,10,value added
+EPM02,Original,open_arm_entries_experimental_n_upper,NA,10,value added
+EPM02,Original,open_arm_entries_experimental_sd,NA,Not reported,missing code changed
+EPM02,LAB07,type_of_effect,,NA,value removed
+EPM02,LAB07,species,Mice,Mouse,spelling or label
+EPM02,LAB07,age_reported,87-93 days,88–93 days,value changed
+EPM02,LAB07,age_min,87,88,value changed
+EPM02,LAB07,illumination_description,"40 W fluorescent lamps above the maze, arms equally illuminated; actual room illumination 160 lux","40 W fluorescent lamps above the maze, arms equally illuminated",value changed
+EPM02,LAB07,apparatus_material,Wood and Acrylic,Wood; Acrylic,spelling or label
+EPM02,LAB07,locomotion_assessed,Yes,NA,value removed
+EPM02,LAB07,locomotion_outcomes,Total entries (EPM),NA,value removed
+EPM02,LAB24,type_of_effect,,NA,value removed
+EPM02,LAB24,species,Mice,Mouse,spelling or label
+EPM02,LAB24,room_habituation,No,Unclear,value removed
+EPM02,LAB24,room_habituation_min,NA,Not reported,missing code changed
+EPM02,LAB24,locomotion_assessed,Yes,NA,value removed
+EPM02,LAB24,locomotion_outcomes,Total entries (EPM),NA,value removed
+EPM02,LAB86,type_of_effect,,NA,value removed
+EPM02,LAB86,species,Mice,Mouse,spelling or label
+EPM02,LAB86,age_reported,88-93 days,88–93 days,spelling or label
+EPM02,LAB86,handling,NA,No additional handling,value added
+EPM02,LAB86,room_habituation_min,≥60,93–259,value changed
+EPM02,LAB86,locomotion_assessed,Yes,NA,value removed
+EPM02,LAB86,locomotion_outcomes,Total entries (EPM); Total distance travelled (EPM),NA,value removed
+EPM05,Original,type_of_effect,,anxiogenic,value changed
+EPM05,Original,species,Rats,Rat,spelling or label
+EPM05,Original,experimental_group,Diazepam,"Diazepam (withdrawal, 48 h)",value changed
+EPM05,Original,handling,Not reported,Cage cleaning (bedding changed every 3 days),value added
+EPM05,Original,test_start_period,Morning,Not reported,value removed
+EPM05,Original,apparatus_material,Wood,Wood; Plexiglas,value changed
+EPM05,Original,starting_position_orientation,The animals were placed in the center of the plus-maze facing one of the closed arms.,"Central platform, facing a closed arm",value changed
+EPM05,Original,epm_outcomes_reported,"% Time in open arms
+% Entries in open arms
+Entries in closed arms",% time in open arms; % open-arm entries; Closed-arm entries,value changed
+EPM05,Original,locomotion_assessed,Yes,No,value changed
+EPM05,Original,locomotion_outcomes,Entries in closed arms (EPM),NA,value removed
+EPM05,Original,pct_time_open_arms_experimental_sd,3.487119155,3.7094230009531133,value changed
+EPM05,Original,pct_time_open_arms_effect_size,-1.74492049427194,-1.7386714615857497,value changed
+EPM05,Original,pct_time_open_arms_effect_size_ci_lower,-2.47006906080356,-2.4630885582573128,value changed
+EPM05,Original,pct_time_open_arms_effect_size_ci_upper,-1.0031569767288,-0.9976668611493577,value changed
+EPM05,LAB07,type_of_effect,,NA,value removed
+EPM05,LAB07,species,Rats,Rat,spelling or label
+EPM05,LAB07,age_reported,Not reported,30–39 days,value added
+EPM05,LAB07,age_min,Not reported,30,value added
+EPM05,LAB07,age_max,Not reported,39,value added
+EPM05,LAB07,age_unit,Not reported,days,value added
+EPM05,LAB07,weight_reported,112-152 g,106–152 g,value changed
+EPM05,LAB07,weight_min_g,112,106,value changed
+EPM05,LAB07,handling,No additional handling,Cage cleaning (every 3 days),value changed
+EPM05,LAB07,illumination_description,80 lux in the experimental room/open-arm endpoint,80 lux in the experimental room,value changed
+EPM05,LAB07,starting_position_orientation,"Central platform, facing an enclosed/closed arm.","Central arena, facing an enclosed arm",value changed
+EPM05,LAB07,locomotion_assessed,No,NA,value removed
+EPM05,LAB07,pct_time_open_arms_power,0.97843388,0.977689,value changed
+EPM05,LAB10,type_of_effect,,NA,value removed
+EPM05,LAB10,species,Rats,Rat,spelling or label
+EPM05,LAB10,age_reported,37 days,42 days,value changed
+EPM05,LAB10,age_min,37,42,value changed
+EPM05,LAB10,age_max,37,42,value changed
+EPM05,LAB10,illumination_description,Low lighting (actual execution record); protocol specified indirect low-intensity white light.,Low lighting,value changed
+EPM05,LAB10,central_platform_length_cm,11,Unclear,value removed
+EPM05,LAB10,central_platform_width_cm,13,Unclear,value removed
+EPM05,LAB10,starting_position_orientation,"Center of maze, facing an enclosed arm and away from the experimenter.","Central arena, facing an enclosed arm",value changed
+EPM05,LAB10,locomotion_assessed,No,NA,value removed
+EPM05,LAB10,pct_time_open_arms_power,0.99481031,0.994564,value changed
+EPM05,LAB62,type_of_effect,,NA,value removed
+EPM05,LAB62,species,Rats,Rat,spelling or label
+EPM05,LAB62,age_reported,62–63 days,61–62 days,value changed
+EPM05,LAB62,age_min,62,61,value changed
+EPM05,LAB62,age_max,63,62,value changed
+EPM05,LAB62,control_group,Sucrose,Vehicle (5% propylene glycol; 5% sucrose),value changed
+EPM05,LAB62,intervention_duration_reported,18 days,18-day period (one treatment day skipped),value changed
+EPM05,LAB62,test_start_period,Not reported,Morning,value added
+EPM05,LAB62,circadian_phase,Not reported,Light,value added
+EPM05,LAB62,starting_position_orientation,"Central platform, facing an enclosed arm.","Central arena, facing an enclosed arm",value changed
+EPM05,LAB62,locomotion_assessed,No,NA,value removed
+EPM05,LAB62,pct_time_open_arms_power,0.9578552,0.956659,value changed
+EPM09,Original,type_of_effect,,anxiolytic,value changed
+EPM09,Original,species,Mice,Mouse,spelling or label
+EPM09,Original,control_group,Control,Vehicle control (saline + 0.2% Tween 80),value changed
+EPM09,Original,experimental_group,Cineole,"1,4-Cineole (400 mg/kg, oral)",value changed
+EPM09,Original,starting_position_orientation,the animal was placed at the center of the plus maze with its nose in the direction of one of the closed arms,"Central platform, facing a closed arm",value changed
+EPM09,Original,epm_outcomes_reported,"Time in open arms
+% Time in open arms
+Entries in open arms
+% Entries in open arms
+Time in closed arms
+Entries in closed arms",Time in open arms; % time in open arms; Open-arm entries; % open-arm entries; Time in closed arms; Closed-arm entries,value changed
+EPM09,LAB07,type_of_effect,,NA,value removed
+EPM09,LAB07,species,Mice,Mouse,spelling or label
+EPM09,LAB07,age_reported,60–90 days,69–81 days,value changed
+EPM09,LAB07,age_min,60,69,value changed
+EPM09,LAB07,age_max,90,81,value changed
+EPM09,LAB07,test_start_period,Morning,Morning and afternoon,value changed
+EPM09,LAB07,locomotion_assessed,No,NA,value removed
+EPM09,LAB24,type_of_effect,,NA,value removed
+EPM09,LAB24,species,Mice,Mouse,spelling or label
+EPM09,LAB24,test_start_period,Morning,Unclear,value removed
+EPM09,LAB24,room_habituation,Not reported,Unclear,missing code changed
+EPM09,LAB24,room_habituation_min,Not reported,Unclear,missing code changed
+EPM09,LAB24,apparatus_description,"5 cm above floor; arms 30 × 5 cm; closed walls 30 cm; open arms with 0.5-cm rim; central platform 5 × 5 cm; entirely wood, painted black","45 cm above floor; arms 30 × 5 cm; closed walls 30 cm; open arms with 0.5-cm rim; central platform 5 × 5 cm; entirely wood, painted black",value changed
+EPM09,LAB24,locomotion_assessed,No,NA,value removed
+EPM09,LAB80,type_of_effect,,NA,value removed
+EPM09,LAB80,species,Mice,Mouse,spelling or label
+EPM09,LAB80,age_reported,10 weeks,68–71 days,value changed
+EPM09,LAB80,age_min,10,68,value changed
+EPM09,LAB80,age_max,10,71,value changed
+EPM09,LAB80,age_unit,weeks,days,value changed
+EPM09,LAB80,handling,NA,No additional handling,value added
+EPM09,LAB80,test_start_period,Morning,Morning and afternoon,value changed
+EPM09,LAB80,locomotion_assessed,No,NA,value removed
+EPM11,Original,type_of_effect,,anxiolytic,value changed
+EPM11,Original,species,Rats,Rat,spelling or label
+EPM11,Original,age_reported,13-15 weeks,13–15 weeks,spelling or label
+EPM11,Original,animal_source,Not reported,Bred in another room of the department,value added
+EPM11,Original,handling,Not reported,No additional handling,value added
+EPM11,Original,illumination_description,low illumination (44 lux) condition room,low illumination condition room,value changed
+EPM11,Original,room_habituation,Not reported,Unclear,missing code changed
+EPM11,Original,starting_position_orientation,Not reported,Facing a closed arm,value added
+EPM11,Original,epm_outcomes_reported,"% open-arm time 
+% open-arm entries
+enclosed-arm entries
+% central-platform time
+number of tries
+% enclosed-arm time",% time in open arms; % open-arm entries; Closed-arm entries; % central-platform time; Number of tries; % time in closed arms,value changed
+EPM11,Original,time_open_arms_control_mean,NA,Not reported,missing code changed
+EPM11,Original,time_open_arms_control_n_lower,NA,10,value added
+EPM11,Original,time_open_arms_control_n_upper,NA,13,value added
+EPM11,Original,time_open_arms_control_sd,NA,Not reported,missing code changed
+EPM11,Original,time_open_arms_experimental_mean,NA,Not reported,missing code changed
+EPM11,Original,time_open_arms_experimental_n_lower,NA,10,value added
+EPM11,Original,time_open_arms_experimental_n_upper,NA,13,value added
+EPM11,Original,time_open_arms_experimental_sd,NA,Not reported,missing code changed
+EPM11,Original,open_arm_entries_control_mean,NA,Not reported,missing code changed
+EPM11,Original,open_arm_entries_control_n_lower,NA,10,value added
+EPM11,Original,open_arm_entries_control_n_upper,NA,13,value added
+EPM11,Original,open_arm_entries_control_sd,NA,Not reported,missing code changed
+EPM11,Original,open_arm_entries_experimental_mean,NA,Not reported,missing code changed
+EPM11,Original,open_arm_entries_experimental_n_lower,NA,10,value added
+EPM11,Original,open_arm_entries_experimental_n_upper,NA,13,value added
+EPM11,Original,open_arm_entries_experimental_sd,NA,Not reported,missing code changed
+EPM11,LAB62,type_of_effect,,NA,value removed
+EPM11,LAB62,species,Rats,Rat,spelling or label
+EPM11,LAB62,age_reported,95-107 days,95–107 days,spelling or label
+EPM11,LAB62,handling,Tail marking with numbers,No additional handling (cage cleaning 2x/week; tail-marking on treatment day per protocol),value changed
+EPM11,LAB62,illumination_description,room illumination was between 40 and 50 lux,"room illumination 40-45 lux (notebook); 40-50 lux per Final notes (smartphone app, no specific records)",value changed
+EPM11,LAB62,room_habituation,Yes,Unclear,value removed
+EPM11,LAB62,room_habituation_min,30,Unclear,value removed
+EPM11,LAB62,locomotion_assessed,No,NA,value removed
+EPM11,LAB80,type_of_effect,,NA,value removed
+EPM11,LAB80,species,Rats,Rat,spelling or label
+EPM11,LAB80,age_reported,110-112 days,110–112 days,spelling or label
+EPM11,LAB80,handling,Not reported,Cage cleaning (2 times/week),value added
+EPM11,LAB80,test_start_period,Afternoon,Afternoon and night,value changed
+EPM11,LAB80,room_habituation_min,90-467,90–467,spelling or label
+EPM11,LAB80,starting_position_orientation,placed in the maze facing an enclosed arm,"Central arena, facing an enclosed arm",value changed
+EPM11,LAB80,epm_outcome_count,5,6,value changed
+EPM11,LAB80,epm_outcomes_reported,open-arm time; closed-arm time; open-arm entries; closed-arm entries; % open-arm entries,Time in open arms; Time in closed arms; Open-arm entries; Closed-arm entries; % open-arm entries; % time in open arms,value changed
+EPM11,LAB80,locomotion_assessed,No,NA,value removed
+EPM11,LAB80,behavioral_measure_count_total,5,6,value changed
+EPM11,LAB80,pct_time_open_arms_control_mean,36.54434211,36.543859649122815,value changed
+EPM11,LAB80,pct_time_open_arms_control_sd,37.9159558,37.91644656449195,value changed
+EPM11,LAB80,pct_time_open_arms_experimental_mean,32.52586863,32.52941176470589,value changed
+EPM11,LAB80,pct_time_open_arms_experimental_sd,27.55411651,27.55097770586408,value changed
+EPM11,LAB80,pct_time_open_arms_effect_size,-0.120161947488951,-0.1200448836007138,value changed
+EPM11,LAB80,pct_time_open_arms_effect_size_ci_lower,-0.77423360583186,-0.7741161910801442,value changed
+EPM11,LAB80,pct_time_open_arms_effect_size_ci_upper,0.535666860052517,0.5357818674587985,value changed
+EPM11,LAB83,type_of_effect,,NA,value removed
+EPM11,LAB83,species,Rats,Rat,spelling or label
+EPM11,LAB83,age_reported,93-98 days,93–98 days,spelling or label
+EPM11,LAB83,locomotion_assessed,No,NA,value removed
+EPM13,Original,type_of_effect,,anxiogenic,value changed
+EPM13,Original,species,Rats,Rat,spelling or label
+EPM13,Original,age_reported,NA,Prenatal intervention,missing code changed
+EPM13,Original,age_min,NA,Prenatal intervention,missing code changed
+EPM13,Original,age_max,NA,Prenatal intervention,missing code changed
+EPM13,Original,age_unit,NA,Prenatal intervention,missing code changed
+EPM13,Original,handling,NA,Not reported,missing code changed
+EPM13,Original,test_start_period,Unclear,Not reported,missing code changed
+EPM13,Original,starting_position_orientation,placed individually in the center of the maze facing the closed arms,"Central platform, facing a closed arm",value changed
+EPM13,Original,epm_outcomes_reported,"% time closed arms
+% time open arms
+% closed-arm entries
+% open-arm entries",% time closed arms; % time open arms; % closed-arm entries; % open-arm entries,spelling or label
+EPM13,Original,time_open_arms_control_mean,NA,Not reported,missing code changed
+EPM13,Original,time_open_arms_control_sd,NA,Not reported,missing code changed
+EPM13,Original,time_open_arms_experimental_mean,NA,Not reported,missing code changed
+EPM13,Original,time_open_arms_experimental_sd,NA,Not reported,missing code changed
+EPM13,Original,open_arm_entries_control_mean,NA,Not reported,missing code changed
+EPM13,Original,open_arm_entries_control_sd,NA,Not reported,missing code changed
+EPM13,Original,open_arm_entries_experimental_mean,NA,Not reported,missing code changed
+EPM13,Original,open_arm_entries_experimental_sd,NA,Not reported,missing code changed
+EPM13,LAB11,type_of_effect,,NA,value removed
+EPM13,LAB11,species,Rats,Rat,spelling or label
+EPM13,LAB11,age_reported,NA,Prenatal intervention,missing code changed
+EPM13,LAB11,age_min,NA,Prenatal intervention,missing code changed
+EPM13,LAB11,age_max,NA,Prenatal intervention,missing code changed
+EPM13,LAB11,age_unit,NA,Prenatal intervention,missing code changed
+EPM13,LAB11,illumination_description,Unclear,Red light,value added
+EPM13,LAB11,illuminance_lux,Unclear,Not reported,missing code changed
+EPM13,LAB11,starting_position_orientation,placed individually on the central platform facing an enclosed arm.,"Central arena, facing an enclosed arm",value changed
+EPM13,LAB11,locomotion_assessed,Yes,NA,value removed
+EPM13,LAB11,locomotion_outcomes,Entries in closed arms (EPM),NA,value removed
+EPM13,LAB11,time_open_arms_control_mean,126.06896552,128.56944444444443,value changed
+EPM13,LAB11,time_open_arms_control_n_lower,29,12,value changed
+EPM13,LAB11,time_open_arms_control_n_upper,29,12,value changed
+EPM13,LAB11,time_open_arms_control_sd,61.14381819,36.565940045081184,value changed
+EPM13,LAB11,time_open_arms_experimental_mean,109.53571429,100.81666666666666,value changed
+EPM13,LAB11,time_open_arms_experimental_n_lower,28,10,value changed
+EPM13,LAB11,time_open_arms_experimental_n_upper,28,10,value changed
+EPM13,LAB11,time_open_arms_experimental_sd,77.99025682,50.24166597556256,value changed
+EPM13,LAB11,time_open_arms_effect_size,-0.236449661292164,-0.6415582119235123,value changed
+EPM13,LAB11,time_open_arms_effect_size_ci_lower,-0.756539758444829,-1.4961430927441428,value changed
+EPM13,LAB11,time_open_arms_effect_size_ci_upper,0.285770281986732,0.2281418064593813,value changed
+EPM13,LAB11,pct_time_open_arms_control_mean,53.60744424,54.49424741836112,value changed
+EPM13,LAB11,pct_time_open_arms_control_n_lower,29,12,value changed
+EPM13,LAB11,pct_time_open_arms_control_n_upper,29,12,value changed
+EPM13,LAB11,pct_time_open_arms_control_sd,23.45576681,14.3398934626505,value changed
+EPM13,LAB11,pct_time_open_arms_experimental_mean,46.90824875,43.52141322733333,value changed
+EPM13,LAB11,pct_time_open_arms_experimental_n_lower,28,10,value changed
+EPM13,LAB11,pct_time_open_arms_experimental_n_upper,28,10,value changed
+EPM13,LAB11,pct_time_open_arms_experimental_sd,29.40508427,21.88602229336626,value changed
+EPM13,LAB11,pct_time_open_arms_effect_size,-0.252385602297653,-0.6052767461577963,value changed
+EPM13,LAB11,pct_time_open_arms_effect_size_ci_lower,-0.772664753414435,-1.4577577771773294,value changed
+EPM13,LAB11,pct_time_open_arms_effect_size_ci_upper,0.270164771083599,0.2615454311233693,value changed
+EPM13,LAB11,pct_time_open_arms_power,0.99579597,0.78628029,value changed
+EPM13,LAB11,open_arm_entries_control_mean,4.93103448,5.138888888888888,value changed
+EPM13,LAB11,open_arm_entries_control_n_lower,29,12,value changed
+EPM13,LAB11,open_arm_entries_control_n_upper,29,12,value changed
+EPM13,LAB11,open_arm_entries_control_sd,2.69829357,1.966683786948252,value changed
+EPM13,LAB11,open_arm_entries_experimental_mean,3.78571429,3.6333333333333337,value changed
+EPM13,LAB11,open_arm_entries_experimental_n_lower,28,10,value changed
+EPM13,LAB11,open_arm_entries_experimental_n_upper,28,10,value changed
+EPM13,LAB11,open_arm_entries_experimental_sd,2.54379627,1.7826322609494585,value changed
+EPM13,LAB11,open_arm_entries_effect_size,-0.436547513367306,-0.7982439492848713,value changed
+EPM13,LAB11,open_arm_entries_effect_size_ci_lower,-0.960240359917669,-1.6635556151823567,value changed
+EPM13,LAB11,open_arm_entries_effect_size_ci_upper,0.091013772566011,0.0853606804061418,value changed
+EPM13,LAB11,pct_open_arm_entries_control_mean,52.32588293,52.43109514055556,value changed
+EPM13,LAB11,pct_open_arm_entries_control_n_lower,29,12,value changed
+EPM13,LAB11,pct_open_arm_entries_control_n_upper,29,12,value changed
+EPM13,LAB11,pct_open_arm_entries_control_sd,17.30941493,9.46078109841278,value changed
+EPM13,LAB11,pct_open_arm_entries_experimental_mean,49.26649739,46.501332001,value changed
+EPM13,LAB11,pct_open_arm_entries_experimental_n_lower,28,10,value changed
+EPM13,LAB11,pct_open_arm_entries_experimental_n_upper,28,10,value changed
+EPM13,LAB11,pct_open_arm_entries_experimental_sd,24.75423426,18.84156704431353,value changed
+EPM13,LAB11,pct_open_arm_entries_effect_size,-0.143687433174842,-0.4101893306826406,value changed
+EPM13,LAB11,pct_open_arm_entries_effect_size_ci_lower,-0.663015134832238,-1.2538635242132163,value changed
+EPM13,LAB11,pct_open_arm_entries_effect_size_ci_upper,0.376940168166823,0.4434511265917895,value changed
+EPM13,LAB11,pct_open_arm_entries_power,0.99957161,0.88711009,value changed
+EPM13,LAB91,type_of_effect,,NA,value removed
+EPM13,LAB91,species,Rats,Rat,spelling or label
+EPM13,LAB91,age_reported,NA,Prenatal intervention,missing code changed
+EPM13,LAB91,age_min,NA,Prenatal intervention,missing code changed
+EPM13,LAB91,age_max,NA,Prenatal intervention,missing code changed
+EPM13,LAB91,age_unit,NA,Prenatal intervention,missing code changed
+EPM13,LAB91,test_start_period,Morning,Morning and afternoon,value changed
+EPM13,LAB91,apparatus_material,MDF and acrylic,MDF; Acrylic,spelling or label
+EPM13,LAB91,starting_position_orientation,placed on the central platform facing an enclosed arm.,"Central platform, facing a closed arm",value changed
+EPM13,LAB91,epm_outcomes_reported,time in open arms; time in closed arms; % time in closed arms; % time in open arms; open-arm entries; closed-arm entries; % closed-arm entries; % open-arm entries.,Time in open arms; Time in closed arms; % time in closed arms; % time in open arms; Open-arm entries; Closed-arm entries; % closed-arm entries; % open-arm entries,spelling or label
+EPM13,LAB91,locomotion_assessed,No,NA,value removed
+EPM13,LAB91,time_open_arms_control_mean,180.53846154,170.50229276895942,value changed
+EPM13,LAB91,time_open_arms_control_n_lower,52,9,value changed
+EPM13,LAB91,time_open_arms_control_n_upper,52,9,value changed
+EPM13,LAB91,time_open_arms_control_sd,53.95330644,50.82369718408189,value changed
+EPM13,LAB91,time_open_arms_experimental_mean,181.04255319,184.2366071428572,value changed
+EPM13,LAB91,time_open_arms_experimental_n_lower,47,8,value changed
+EPM13,LAB91,time_open_arms_experimental_n_upper,47,8,value changed
+EPM13,LAB91,time_open_arms_experimental_sd,55.72407077,25.005781998603403,value changed
+EPM13,LAB91,time_open_arms_effect_size,0.00919872182213774,0.3361423473027985,value changed
+EPM13,LAB91,time_open_arms_effect_size_ci_lower,-0.385298079179384,-0.629132641080652,value changed
+EPM13,LAB91,time_open_arms_effect_size_ci_upper,0.403648169105106,1.290482719176223,value changed
+EPM13,LAB91,pct_time_open_arms_control_mean,66.90898506,63.13736297651147,value changed
+EPM13,LAB91,pct_time_open_arms_control_n_lower,52,9,value changed
+EPM13,LAB91,pct_time_open_arms_control_n_upper,52,9,value changed
+EPM13,LAB91,pct_time_open_arms_control_sd,18.57463903,18.79448206467719,value changed
+EPM13,LAB91,pct_time_open_arms_experimental_mean,66.7230692,67.47962077655953,value changed
+EPM13,LAB91,pct_time_open_arms_experimental_n_lower,47,8,value changed
+EPM13,LAB91,pct_time_open_arms_experimental_n_upper,47,8,value changed
+EPM13,LAB91,pct_time_open_arms_experimental_sd,19.12145819,8.712816184497987,value changed
+EPM13,LAB91,pct_time_open_arms_effect_size,-0.00987027536219596,0.2902479917164502,value changed
+EPM13,LAB91,pct_time_open_arms_effect_size_ci_lower,-0.404318314727626,-0.6724123816533791,value changed
+EPM13,LAB91,pct_time_open_arms_effect_size_ci_upper,0.38462857470568,1.243429943827734,value changed
+EPM13,LAB91,pct_time_open_arms_power,0.99998238,0.664720201429984,value changed
+EPM13,LAB91,open_arm_entries_control_mean,7.55769231,7.298941798941799,value changed
+EPM13,LAB91,open_arm_entries_control_n_lower,52,9,value changed
+EPM13,LAB91,open_arm_entries_control_n_upper,52,9,value changed
+EPM13,LAB91,open_arm_entries_control_sd,2.39618538,1.832749168252824,value changed
+EPM13,LAB91,open_arm_entries_experimental_mean,7.59574468,7.474702380952381,value changed
+EPM13,LAB91,open_arm_entries_experimental_n_lower,47,8,value changed
+EPM13,LAB91,open_arm_entries_experimental_n_upper,47,8,value changed
+EPM13,LAB91,open_arm_entries_experimental_sd,2.75570219,0.9340213238108288,value changed
+EPM13,LAB91,open_arm_entries_effect_size,0.0147894036572803,0.1185363322118267,value changed
+EPM13,LAB91,open_arm_entries_effect_size_ci_lower,-0.379725143965911,-0.836716911170823,value changed
+EPM13,LAB91,open_arm_entries_effect_size_ci_upper,0.409227818758082,1.069881490670675,value changed
+EPM13,LAB91,pct_open_arm_entries_control_mean,56.35014491,56.30129198834215,value changed
+EPM13,LAB91,pct_open_arm_entries_control_n_lower,52,9,value changed
+EPM13,LAB91,pct_open_arm_entries_control_n_upper,52,9,value changed
+EPM13,LAB91,pct_open_arm_entries_control_sd,11.09328729,5.049177369385158,value changed
+EPM13,LAB91,pct_open_arm_entries_experimental_mean,55.45930466,55.07553754630952,value changed
+EPM13,LAB91,pct_open_arm_entries_experimental_n_lower,47,8,value changed
+EPM13,LAB91,pct_open_arm_entries_experimental_n_upper,47,8,value changed
+EPM13,LAB91,pct_open_arm_entries_experimental_sd,13.54880731,3.697862542747726,value changed
+EPM13,LAB91,pct_open_arm_entries_effect_size,-0.0723147303960815,-0.2742365945616825,value changed
+EPM13,LAB91,pct_open_arm_entries_effect_size_ci_lower,-0.466730608440418,-1.227080617404598,value changed
+EPM13,LAB91,pct_open_arm_entries_effect_size_ci_upper,0.322473182078417,0.6875739451733193,value changed
+EPM13,LAB91,pct_open_arm_entries_power,0.99999979,0.7842710998265406,value changed
+EPM15,Original,type_of_effect,,anxiolytic,value changed
+EPM15,Original,species,Rats,Rat,spelling or label
+EPM15,Original,age_reported,NA,Prenatal intervention,missing code changed
+EPM15,Original,age_min,NA,Prenatal intervention,missing code changed
+EPM15,Original,age_max,NA,Prenatal intervention,missing code changed
+EPM15,Original,age_unit,NA,Prenatal intervention,missing code changed
+EPM15,Original,experimental_group,Caffeine,Caffeine 1.0 g/L (throughout life),value changed
+EPM15,Original,handling,Not reported,No additional handling,value added
+EPM15,Original,illumination_description,low-intensity light (12 lux),low-intensity light,value changed
+EPM15,Original,room_habituation,Not reported,Yes,value added
+EPM15,Original,room_habituation_min,Not reported,60,value added
+EPM15,Original,starting_position_orientation,Each rat was placed in the central square facing an open arm.,"Central platform, facing a open arm",value changed
+EPM15,Original,epm_outcomes_reported,"Time in open arms
+Entries in open arms
+Time in closed arms
+Entries in closed arms",Time in open arms; Entries in open arms; Time in closed arms; Entries in closed arms,spelling or label
+EPM15,Original,locomotion_outcomes,Distance (OF),Total distance (Open field); Total arm entries (EPM),value changed
+EPM15,Original,open_arm_entries_control_mean,NA,Not reported,missing code changed
+EPM15,Original,open_arm_entries_control_n_lower,NA,Not reported,missing code changed
+EPM15,Original,open_arm_entries_control_n_upper,NA,Not reported,missing code changed
+EPM15,Original,open_arm_entries_control_sd,NA,Not reported,missing code changed
+EPM15,Original,open_arm_entries_experimental_mean,NA,Not reported,missing code changed
+EPM15,Original,open_arm_entries_experimental_n_lower,NA,Not reported,missing code changed
+EPM15,Original,open_arm_entries_experimental_n_upper,NA,Not reported,missing code changed
+EPM15,Original,open_arm_entries_experimental_sd,NA,Not reported,missing code changed
+EPM15,LAB11,primary_outcome,Percent time in open arms,Time in open arms,value changed
+EPM15,LAB11,type_of_effect,,NA,value removed
+EPM15,LAB11,species,Rats,Rat,spelling or label
+EPM15,LAB11,age_reported,90-106 days,Prenatal intervention,value removed
+EPM15,LAB11,age_min,90,Prenatal intervention,value removed
+EPM15,LAB11,age_max,106,Prenatal intervention,value removed
+EPM15,LAB11,age_unit,days,Prenatal intervention,value removed
+EPM15,LAB11,experimental_group,Caffeine,Caffeine 1.0 g/L (throughout life),value changed
+EPM15,LAB11,locomotion_assessed,Yes,NA,value removed
+EPM15,LAB11,locomotion_outcomes,Total number of arm entries (EPM),NA,value removed
+EPM15,LAB11,behavioral_measure_count_total,12,8,value changed
+EPM19,Original,type_of_effect,,anxiolytic,value changed
+EPM19,Original,species,Mice,Mouse,spelling or label
+EPM19,Original,control_group,Vehicle,Tween 80 0.2% (inhalation),value changed
+EPM19,Original,experimental_group,Linalool oxide,Linalool oxide 0.65% (inhalation),value changed
+EPM19,Original,intervention_duration_reported,Acute,7 min,value changed
+EPM19,Original,intervention_duration_value,NA,7,value added
+EPM19,Original,intervention_duration_unit,NA,min,value added
+EPM19,Original,starting_position_orientation,"At the beginning of the trial, an animal was placed on the central platform of the maze, facing an open arm.","Central platform, facing a open arm",value changed
+EPM19,Original,epm_outcomes_reported,"Time in open arms
+Entries in open arms
+Total entries",Time in open arms; Open-arm entries; Total arm entries,value changed
+EPM19,Original,locomotion_outcomes,Total entries (EPM),Total arm entries (EPM),value changed
+EPM19,LAB07,type_of_effect,,NA,value removed
+EPM19,LAB07,species,Mice,Mouse,spelling or label
+EPM19,LAB07,age_reported,85-86 days,85–86 days,spelling or label
+EPM19,LAB07,intervention_duration_reported,Acute,7 min,value changed
+EPM19,LAB07,intervention_duration_value,NA,7,value added
+EPM19,LAB07,intervention_duration_unit,NA,min,value added
+EPM19,LAB07,locomotion_assessed,Yes,NA,value removed
+EPM19,LAB07,locomotion_outcomes,Total entries (EPM),NA,value removed
+EPM19,LAB24,type_of_effect,,NA,value removed
+EPM19,LAB24,species,Mice,Mouse,spelling or label
+EPM19,LAB24,experimental_group,Linalool oxide,"Linalool oxide (0.65%, inhalation)",value changed
+EPM19,LAB24,intervention_duration_reported,Acute,7 min,value changed
+EPM19,LAB24,intervention_duration_value,NA,7,value added
+EPM19,LAB24,intervention_duration_unit,NA,min,value added
+EPM19,LAB24,locomotion_assessed,Yes,NA,value removed
+EPM19,LAB24,locomotion_outcomes,Total entries (EPM),NA,value removed
+EPM19,LAB24,time_open_arms_control_mean,105.55973077,71.511,value changed
+EPM19,LAB24,time_open_arms_control_sd,72.11715928,40.768968122948614,value changed
+EPM19,LAB24,time_open_arms_experimental_mean,90.69386154,71.22097692307693,value changed
+EPM19,LAB24,time_open_arms_experimental_sd,61.77395287,26.545750187589785,value changed
+EPM19,LAB24,time_open_arms_effect_size,-0.221399449598495,-0.00843078653237524,value changed
+EPM19,LAB24,time_open_arms_effect_size_ci_lower,-0.99040170460239,-0.7771082312745918,value changed
+EPM19,LAB24,time_open_arms_effect_size_ci_upper,0.552160946297539,0.7604213361571205,value changed
+EPM19,LAB24,pct_time_open_arms_control_mean,35.18657692,23.836999999999996,value changed
+EPM19,LAB24,pct_time_open_arms_control_sd,24.03905309,13.58965604098287,value changed
+EPM19,LAB24,pct_time_open_arms_experimental_mean,30.23128718,23.740325641025645,value changed
+EPM19,LAB24,pct_time_open_arms_experimental_sd,20.59131762,8.848583395863262,value changed
+EPM19,LAB24,pct_time_open_arms_effect_size,-0.221399449482439,-0.00843078653237493,value changed
+EPM19,LAB24,pct_time_open_arms_effect_size_ci_lower,-0.990401704484876,-0.7771082312745915,value changed
+EPM19,LAB24,pct_time_open_arms_effect_size_ci_upper,0.552160946409777,0.7604213361571205,value changed
+EPM21,Original,type_of_effect,,anxiogenic,value changed
+EPM21,Original,species,Mice,Mouse,spelling or label
+EPM21,Original,age_reported,Not reported,Unclear,missing code changed
+EPM21,Original,age_min,Not reported,Unclear,missing code changed
+EPM21,Original,age_max,Not reported,Unclear,missing code changed
+EPM21,Original,age_unit,Not reported,Unclear,missing code changed
+EPM21,Original,weight_reported,18–20 g,Not reported,value removed
+EPM21,Original,weight_min_g,18,Not reported,value removed
+EPM21,Original,weight_max_g,20,Not reported,value removed
+EPM21,Original,handling,Not reported,"Animal marking (tail, stress sessions)",value added
+EPM21,Original,test_start_period,Not reported,Morning and afternoon,value added
+EPM21,Original,room_habituation,Not reported,Yes,value added
+EPM21,Original,room_habituation_min,Not reported,30,value added
+EPM21,Original,apparatus_material,Wood,Wood; Laminate; Glass,value changed
+EPM21,Original,starting_position_orientation,Animals were placed in the center of the maze facing an open arm.,"Central platform, facing a open arm",value changed
+EPM21,Original,locomotion_assessed,Yes,No,value changed
+EPM21,Original,locomotion_outcomes,Closed-arm entries (EPM),NA,value removed
+EPM21,LAB24,type_of_effect,,NA,value removed
+EPM21,LAB24,species,Mice,Mouse,spelling or label
+EPM21,LAB24,weight_reported,23-30g,Unclear,value removed
+EPM21,LAB24,weight_min_g,23,Unclear,value removed
+EPM21,LAB24,weight_max_g,30,Unclear,value removed
+EPM21,LAB24,room_habituation,Unclear,Yes,value added
+EPM21,LAB24,room_habituation_min,Unclear,60,value added
+EPM21,LAB24,locomotion_assessed,No,NA,value removed
+EPM21,LAB24,time_open_arms_control_mean,105.328135,67.02562,value changed
+EPM21,LAB24,time_open_arms_control_n_lower,20,10,value changed
+EPM21,LAB24,time_open_arms_control_n_upper,20,10,value changed
+EPM21,LAB24,time_open_arms_control_sd,64.15602678,25.44669008041015,value changed
+EPM21,LAB24,time_open_arms_experimental_mean,106.71099,88.63332,value changed
+EPM21,LAB24,time_open_arms_experimental_sd,46.0928058,40.12776141666626,value changed
+EPM21,LAB24,time_open_arms_effect_size,0.0234554521857633,0.643107490396819,value changed
+EPM21,LAB24,time_open_arms_effect_size_ci_lower,-0.735868401443793,-0.2662890998003214,value changed
+EPM21,LAB24,time_open_arms_effect_size_ci_upper,0.782362437071227,1.5357042802092962,value changed
+EPM21,LAB24,pct_time_open_arms_control_mean,35.10937833,22.341873333200002,value changed
+EPM21,LAB24,pct_time_open_arms_control_n_lower,20,10,value changed
+EPM21,LAB24,pct_time_open_arms_control_n_upper,20,10,value changed
+EPM21,LAB24,pct_time_open_arms_control_sd,21.38534226,8.482230026742933,value changed
+EPM21,LAB24,pct_time_open_arms_experimental_mean,35.57033,29.544440000300007,value changed
+EPM21,LAB24,pct_time_open_arms_experimental_sd,15.3642686,13.375920473536164,value changed
+EPM21,LAB24,pct_time_open_arms_effect_size,0.0234554523553796,0.6431074903917658,value changed
+EPM21,LAB24,pct_time_open_arms_effect_size_ci_lower,-0.735868401276039,-0.2662890998049364,value changed
+EPM21,LAB24,pct_time_open_arms_effect_size_ci_upper,0.782362437239692,1.5357042802039225,value changed
+EPM21,LAB24,pct_time_open_arms_power,0.89341432,0.776290799273111,value changed
+EPM21,LAB24,open_arm_entries_control_n_lower,20,10,value changed
+EPM21,LAB24,open_arm_entries_control_n_upper,20,10,value changed
+EPM21,LAB24,open_arm_entries_control_sd,6.63543121,3.567211796347394,value changed
+EPM21,LAB24,open_arm_entries_effect_size,0.749609833587117,0.9402077322307317,value changed
+EPM21,LAB24,open_arm_entries_effect_size_ci_lower,-0.0404966345087645,0.0005716445806117872,value changed
+EPM21,LAB24,open_arm_entries_effect_size_ci_upper,1.52719513083834,1.8566662240632006,value changed
+EPM21,LAB24,pct_open_arm_entries_control_n_lower,20,10,value changed
+EPM21,LAB24,pct_open_arm_entries_control_n_upper,20,10,value changed
+EPM21,LAB24,pct_open_arm_entries_control_sd,14.64301019,9.238136997630956,value changed
+EPM21,LAB24,pct_open_arm_entries_effect_size,0.436801676779687,0.5175973111714214,value changed
+EPM21,LAB24,pct_open_arm_entries_effect_size_ci_lower,-0.334583254576928,-0.381743338420615,value changed
+EPM21,LAB24,pct_open_arm_entries_effect_size_ci_upper,1.20058844349041,1.4031619637237793,value changed
+EPM21,LAB24,pct_open_arm_entries_power,0.9920894,0.959859597131613,value changed
+EPM21,LAB80,type_of_effect,,NA,value removed
+EPM21,LAB80,species,Mice,Mouse,spelling or label
+EPM21,LAB80,illumination_description,Unclear,Not reported,missing code changed
+EPM21,LAB80,illuminance_lux,Unclear,Not reported,missing code changed
+EPM21,LAB80,room_habituation,Unclear,Not reported,missing code changed
+EPM21,LAB80,room_habituation_min,NA,Not reported,missing code changed
+EPM21,LAB80,locomotion_assessed,No,NA,value removed
+EPM21,LAB80,time_open_arms_control_n_lower,20,10,value changed
+EPM21,LAB80,time_open_arms_control_n_upper,20,10,value changed
+EPM21,LAB80,time_open_arms_control_sd,34.05896435,26.323814735372643,value changed
+EPM21,LAB80,time_open_arms_effect_size,-0.594738025155003,-0.7109490925164083,value changed
+EPM21,LAB80,time_open_arms_effect_size_ci_lower,-1.36442357374775,-1.6081129401830645,value changed
+EPM21,LAB80,time_open_arms_effect_size_ci_upper,0.185108238133056,0.2045726785777896,value changed
+EPM21,LAB80,pct_time_open_arms_control_n_lower,20,10,value changed
+EPM21,LAB80,pct_time_open_arms_control_n_upper,20,10,value changed
+EPM21,LAB80,pct_time_open_arms_control_sd,11.35298812,8.77460491105637,value changed
+EPM21,LAB80,pct_time_open_arms_effect_size,-0.594738024919453,-0.7109490925215157,value changed
+EPM21,LAB80,pct_time_open_arms_effect_size_ci_lower,-1.36442357350177,-1.6081129401885361,value changed
+EPM21,LAB80,pct_time_open_arms_effect_size_ci_upper,0.185108238354459,0.20457267857316092,value changed
+EPM21,LAB80,pct_time_open_arms_power,0.89341432,0.776290799273111,value changed
+EPM21,LAB80,open_arm_entries_control_n_lower,20,10,value changed
+EPM21,LAB80,open_arm_entries_control_n_upper,20,10,value changed
+EPM21,LAB80,open_arm_entries_control_sd,7.36706754,6.285786435372356,value changed
+EPM21,LAB80,open_arm_entries_effect_size,-0.581958363668792,-0.6670785707323271,value changed
+EPM21,LAB80,open_arm_entries_effect_size_ci_lower,-1.35108492564815,-1.5612282290554522,value changed
+EPM21,LAB80,open_arm_entries_effect_size_ci_upper,0.197126988984734,0.24442786944316897,value changed
+EPM21,LAB80,pct_open_arm_entries_control_n_lower,20,10,value changed
+EPM21,LAB80,pct_open_arm_entries_control_n_upper,20,10,value changed
+EPM21,LAB80,pct_open_arm_entries_control_sd,6.53884593,3.877962973996852,value changed
+EPM21,LAB80,pct_open_arm_entries_effect_size,-0.361670447419216,-0.4151975701540266,value changed
+EPM21,LAB80,pct_open_arm_entries_effect_size_ci_lower,-1.12342859298555,-1.2964089582479643,value changed
+EPM21,LAB80,pct_open_arm_entries_effect_size_ci_upper,0.406421391507185,0.4772027630949583,value changed
+EPM21,LAB80,pct_open_arm_entries_power,0.9920894,0.959859597131613,value changed
+EPM25,Original,type_of_effect,,anxiogenic,value changed
+EPM25,Original,species,Rats,Rat,spelling or label
+EPM25,Original,weight_reported,Not reported,250–300 g,value added
+EPM25,Original,weight_min_g,Not reported,250,value added
+EPM25,Original,weight_max_g,Not reported,300,value added
+EPM25,Original,handling,Not reported,No additional handling,value added
+EPM25,Original,room_habituation,Not reported,Yes,value added
+EPM25,Original,room_habituation_min,Not reported,120,value added
+EPM25,Original,starting_position_orientation,"Each rat was used only once, and it was individually placed on the central platform facing an enclosed arm.","Central platform, facing a closed arm",value changed
+EPM25,Original,time_open_arms_control_mean,NA,Not reported,missing code changed
+EPM25,Original,time_open_arms_control_sd,NA,Not reported,missing code changed
+EPM25,Original,time_open_arms_experimental_mean,NA,Not reported,missing code changed
+EPM25,Original,time_open_arms_experimental_sd,NA,Not reported,missing code changed
+EPM25,Original,pct_time_open_arms_control_mean,35.35,35.47,value changed
+EPM25,Original,pct_time_open_arms_control_sd,12.42230252,12.08555335927983,value changed
+EPM25,Original,pct_time_open_arms_effect_size,-1.25348748077062,-1.2789022842634905,value changed
+EPM25,Original,pct_time_open_arms_effect_size_ci_lower,-2.22954973965619,-2.258010051990768,value changed
+EPM25,Original,pct_time_open_arms_effect_size_ci_upper,-0.249801094190217,-0.27178950962757764,value changed
+EPM25,Original,open_arm_entries_control_mean,NA,Not reported,missing code changed
+EPM25,Original,open_arm_entries_control_sd,NA,Not reported,missing code changed
+EPM25,Original,open_arm_entries_experimental_mean,NA,Not reported,missing code changed
+EPM25,Original,open_arm_entries_experimental_sd,NA,Not reported,missing code changed
+EPM25,LAB25,type_of_effect,,NA,value removed
+EPM25,LAB25,species,Rats,Rat,spelling or label
+EPM25,LAB25,handling,No additional handling,Animal marking (numbers),value changed
+EPM25,LAB25,illumination_description,15-W red light; 3 lux recorded in the experimental room,Red light,value changed
+EPM25,LAB25,apparatus_material,Wood and plexiglas,Wood; Laminate; Plexiglas,value changed
+EPM25,LAB25,starting_position_orientation,"Central arena/platform, facing an enclosed arm","Central arena, facing an enclosed arm",value changed
+EPM25,LAB25,locomotion_assessed,No,NA,value removed
+EPM25,LAB25,pct_time_open_arms_power,0.97738391,0.981364,value changed
+EPM25,LAB62,type_of_effect,,NA,value removed
+EPM25,LAB62,species,Rats,Rat,spelling or label
+EPM25,LAB62,age_reported,91-127 days,91–127 days,spelling or label
+EPM25,LAB62,control_group,Methylscopolamine + saline,Methylscopolamine + PBS,value changed
+EPM25,LAB62,handling,Not reported,Animal marking (numbers),value added
+EPM25,LAB62,illumination_description,Not reported,Lamp above central area; illumination adjusted with smartphone app,value added
+EPM25,LAB62,epm_outcome_count,10,12,value changed
+EPM25,LAB62,epm_outcomes_reported,Time until first movement; number of open-arm entries; number of closed-arm entries; % open-arm entries; time in open arms; % time in open arms; time in closed arms; unprotected head-dippings; protected stretch-attend postures; rearing episodes,Time until first movement; number of open-arm entries; number of closed-arm entries; % open-arm entries; time in open arms; % time in open arms; time in closed arms; unprotected head-dippings; protected stretch-attend postures; rearing episodes; time in central area; % time in closed arms,value changed
+EPM25,LAB62,locomotion_assessed,No,NA,value removed
+EPM25,LAB62,behavioral_measure_count_total,10,12,value changed
+EPM25,LAB62,pct_time_open_arms_power,0.85040161,0.864079,value changed
+EPM25,LAB83,type_of_effect,,NA,value removed
+EPM25,LAB83,species,Rats,Rat,spelling or label
+EPM25,LAB83,age_reported,86–99 days,86–101 days,value changed
+EPM25,LAB83,age_max,99,101,value changed
+EPM25,LAB83,illumination_description,Incandescent-lamp illumination; 64 lux recorded,Incandescent lamp,value changed
+EPM25,LAB83,room_habituation_min,69–232 min,69–232,value changed
+EPM25,LAB83,starting_position_orientation,"Central arena/platform, facing an enclosed arm","Central arena, facing an enclosed arm",value changed
+EPM25,LAB83,locomotion_assessed,No,NA,value removed
+EPM25,LAB83,pct_time_open_arms_power,0.97449224,0.978851,value changed
+EPM27,Original,type_of_effect,,not applicable,value changed
+EPM27,Original,species,Rats,Rat,spelling or label
+EPM27,Original,weight_reported,Not reported,12.5 ± 1.0 g,value added
+EPM27,Original,experimental_group,L-glutamine 500,L-glutamine 500 mg/kg/day by gavage,value changed
+EPM27,Original,handling,Not reported,No additional handling,value added
+EPM27,Original,illumination_description,under dim light,Dim red lighting,value changed
+EPM27,Original,test_start_period,Not reported,Afternoon,value added
+EPM27,Original,circadian_phase,Unclear,Light,value added
+EPM27,Original,room_habituation,Not reported,Yes,value added
+EPM27,Original,room_habituation_min,Not reported,30,value added
+EPM27,Original,apparatus_material,Not reported,Wood,value added
+EPM27,Original,starting_position_orientation,the rat was initially placed in the central platform facing an open arm.,"Central platform, facing a open arm",value changed
+EPM27,Original,epm_outcomes_reported,"Time in open arms
+Entries in open arms
+Total distance",Time in open arms; Open-arm entries; Total distance,value changed
+EPM27,Original,locomotion_outcomes,Total distance (EPM),Total distance (EPM); Total distance (Open field),value changed
+EPM27,LAB16,type_of_effect,,NA,value removed
+EPM27,LAB16,species,Rats,Rat,spelling or label
+EPM27,LAB16,experimental_group,L-glutamine 500,L-glutamine 500 mg/kg,value changed
+EPM27,LAB16,illumination_description,Dim light,Dim yellow light,value changed
+EPM27,LAB16,room_habituation_min,68-161,61–161,value changed
+EPM27,LAB16,epm_outcomes_reported,Time spent in open arms; Number of open-arm entries; Total distance travelled,Time in open arms; Open-arm entries; Total distance,value changed
+EPM27,LAB16,locomotion_assessed,Yes,NA,value removed
+EPM27,LAB16,locomotion_outcomes,Total distance (EPM),NA,value removed
+EPM27,LAB87,type_of_effect,,NA,value removed
+EPM27,LAB87,species,Rats,Rat,spelling or label
+EPM27,LAB87,experimental_group,L-glutamine 500,L-glutamine 500 mg/kg,value changed
+EPM27,LAB87,handling,No additional handling,Not reported,value removed
+EPM27,LAB87,test_start_period,Not reported,Afternoon,value added
+EPM27,LAB87,circadian_phase,Unclear,Light,value added
+EPM27,LAB87,locomotion_assessed,Yes,NA,value removed
+EPM27,LAB87,locomotion_outcomes,Total distance (EPM),NA,value removed
+EPM28,Original,type_of_effect,,anxiogenic,value changed
+EPM28,Original,species,Rats,Rat,spelling or label
+EPM28,Original,control_group,Sleep-deprived,REM sleep deprivation + saline,value changed
+EPM28,Original,experimental_group,Sleep-deprived + venlafaxine,REM sleep deprivation + venlafaxine 10 mg/kg,value changed
+EPM28,Original,circadian_phase,Unclear,Not reported,missing code changed
+EPM28,Original,room_habituation,Unclear,Not reported,missing code changed
+EPM28,Original,room_habituation_min,Unclear,Not reported,missing code changed
+EPM28,Original,apparatus_description,"The plus-maze consisted of two open (30_x0001_5 cm) and two closed (30_x0001_5_x0001_30 cm) arms, which were connected by a central platform (5_x0001_5 cm) elevated 25 cm from the floor.","The plus-maze consisted of two open (30 × 5 cm) and two closed (30 × 5 × 30 cm) arms, which were connected by a central platform (5 × 5 cm) elevated 25 cm from the floor.",value changed
+EPM28,Original,starting_position_orientation,Rats were placed on the central platform facing a closed arm.,"Central platform, facing a closed arm",value changed
+EPM28,Original,locomotion_outcomes,Crossings (OF),Crossings (Open field); Rearings (Open field),value changed
+EPM28,Original,pct_open_arm_entries_control_mean,NA,Not reported,missing code changed
+EPM28,Original,pct_open_arm_entries_control_n_lower,NA,Not reported,missing code changed
+EPM28,Original,pct_open_arm_entries_control_n_upper,NA,Not reported,missing code changed
+EPM28,Original,pct_open_arm_entries_control_sd,NA,Not reported,missing code changed
+EPM28,Original,pct_open_arm_entries_experimental_mean,NA,Not reported,missing code changed
+EPM28,Original,pct_open_arm_entries_experimental_n_lower,NA,Not reported,missing code changed
+EPM28,Original,pct_open_arm_entries_experimental_n_upper,NA,Not reported,missing code changed
+EPM28,Original,pct_open_arm_entries_experimental_sd,NA,Not reported,missing code changed
+EPM28,LAB07,type_of_effect,,NA,value removed
+EPM28,LAB07,species,Rats,Rat,spelling or label
+EPM28,LAB07,age_reported,84-106 days,92–98 days,value changed
+EPM28,LAB07,age_min,84,92,value changed
+EPM28,LAB07,age_max,106,98,value changed
+EPM28,LAB07,room_habituation_min,0-14,0–14,spelling or label
+EPM28,LAB07,epm_outcomes_reported,time spent in open arms; time spent in closed arms; number of open-arm entries; number of closed-arm entries,Time in open arms; Time in closed arms; Open-arm entries; Closed-arm entries,value changed
+EPM28,LAB07,locomotion_assessed,No,NA,value removed
+EPM28,LAB82,type_of_effect,,NA,value removed
+EPM28,LAB82,species,Rats,Rat,spelling or label
+EPM28,LAB82,age_reported,44-49 days,47–52 days,value changed
+EPM28,LAB82,age_min,44,47,value changed
+EPM28,LAB82,age_max,49,52,value changed
+EPM28,LAB82,test_start_period,Not reported,Afternoon,value added
+EPM28,LAB82,circadian_phase,Not reported,Light,value added
+EPM28,LAB82,room_habituation,Not reported,Yes,value added
+EPM28,LAB82,room_habituation_min,Not reported,5,value added
+EPM28,LAB82,starting_position_orientation,"central platform, facing an enclosed arm","Central platform, facing a closed arm",value changed
+EPM28,LAB82,locomotion_assessed,No,NA,value removed
+EPM28,LAB82,time_open_arms_control_mean,130.1298098,125.18985920000001,value changed
+EPM28,LAB82,time_open_arms_control_sd,21.05505505,28.67818970978635,value changed
+EPM28,LAB82,time_open_arms_experimental_mean,127.4498366,113.2499786,value changed
+EPM28,LAB82,time_open_arms_experimental_sd,25.12674682,46.77229978005378,value changed
+EPM28,LAB82,time_open_arms_effect_size,-0.115613390865757,-0.30776943485273334,value changed
+EPM28,LAB82,time_open_arms_effect_size_ci_lower,-0.621612751391867,-0.815597983309619,value changed
+EPM28,LAB82,time_open_arms_effect_size_ci_upper,0.391378807118999,0.20267592009760266,value changed
+EPM28,LAB82,pct_time_open_arms_control_mean,43.37660327,41.72995306666667,value changed
+EPM28,LAB82,pct_time_open_arms_control_sd,7.01835168,9.559396569928785,value changed
+EPM28,LAB82,pct_time_open_arms_experimental_mean,42.48327887,37.74999286666666,value changed
+EPM28,LAB82,pct_time_open_arms_experimental_sd,8.37558227,15.59076659335126,value changed
+EPM28,LAB82,pct_time_open_arms_effect_size,-0.115613390915439,-0.30776943485273367,value changed
+EPM28,LAB82,pct_time_open_arms_effect_size_ci_lower,-0.62161275144171,-0.8155979833096192,value changed
+EPM28,LAB82,pct_time_open_arms_effect_size_ci_upper,0.391378807069903,0.2026759200976014,value changed
+EPM28,LAB85,type_of_effect,,NA,value removed
+EPM28,LAB85,species,Rats,Rat,spelling or label
+EPM28,LAB85,age_reported,89–114 days,98–114 days,value changed
+EPM28,LAB85,age_min,89,98,value changed
+EPM28,LAB85,test_start_period,Not reported,Afternoon,value added
+EPM28,LAB85,circadian_phase,Not reported,Light,value added
+EPM28,LAB85,room_habituation,Not reported,Unclear,missing code changed
+EPM28,LAB85,starting_position_orientation,"central platform, facing an enclosed arm","Central platform, facing a closed arm",value changed
+EPM28,LAB85,locomotion_assessed,No,NA,value removed
+EPM29,Original,type_of_effect,,anxiogenic,value changed
+EPM29,Original,species,Rats,Rat,spelling or label
+EPM29,Original,handling,Not reported,Handling during drug treatment (5 days/week for 8 weeks),value added
+EPM29,Original,test_start_period,Unclear,Morning and afternoon,value added
+EPM29,Original,circadian_phase,Not reported,Light,value added
+EPM29,Original,room_habituation,Not reported,Yes,value added
+EPM29,Original,room_habituation_min,Unclear,60,value added
+EPM29,Original,apparatus_material,Not reported,Wood,value added
+EPM29,Original,central_platform_length_cm,5,Unclear,value removed
+EPM29,Original,central_platform_width_cm,5,Unclear,value removed
+EPM29,Original,starting_position_orientation,The rats were placed in the central region facing an open arm,"Central platform, facing a open arm",value changed
+EPM29,Original,epm_outcomes_reported,Entries in open arms; entries in closed arms; time in open arms; time in closed arms; open arm/total entries ratio; time spent in open arm/total ratio,Open-arm entries; Closed-arm entries; Time in open arms; Time in closed arms; % open-arm entries; % time in open arms,value changed
+EPM29,Original,locomotion_outcomes,Entries (EPM); Crossings (OF),Crossings (Open field),value changed
+EPM29,LAB10,type_of_effect,,NA,value removed
+EPM29,LAB10,species,Rats,Rat,spelling or label
+EPM29,LAB10,age_reported,83-88 days,83–88 days,spelling or label
+EPM29,LAB10,room_habituation_min,31–115 min,31–115,value changed
+EPM29,LAB10,starting_position_orientation,"Central platform, facing an open arm and facing away from the experimenter","Central arena, facing an open arm",value changed
+EPM29,LAB10,locomotion_assessed,No,NA,value removed
+EPM29,LAB85,type_of_effect,,NA,value removed
+EPM29,LAB85,species,Rats,Rat,spelling or label
+EPM29,LAB85,age_reported,87-88 days,87–88 days,spelling or label
+EPM29,LAB85,room_habituation_min,120–438 min,120–438,value changed
+EPM29,LAB85,locomotion_assessed,No,NA,value removed
+EPM29,LAB88,type_of_effect,,NA,value removed
+EPM29,LAB88,species,Rats,Rat,spelling or label
+EPM29,LAB88,age_reported,Not reported,105–153 days,value added
+EPM29,LAB88,age_min,Not reported,105,value added
+EPM29,LAB88,age_max,Not reported,153,value added
+EPM29,LAB88,age_unit,Not reported,days,value added
+EPM29,LAB88,locomotion_assessed,No,NA,value removed
+EPM31,Original,type_of_effect,,anxiolytic,value changed
+EPM31,Original,species,Rats,Rat,spelling or label
+EPM31,Original,circadian_phase,Unclear,Not reported,missing code changed
+EPM31,Original,starting_position_orientation,they were placed into the center of the EPM facing an enclosed arm.,"Central platform, facing a closed arm",value changed
+EPM31,LAB10,type_of_effect,,NA,value removed
+EPM31,LAB10,species,Rats,Rat,spelling or label
+EPM31,LAB10,age_reported,42 days,54–55 days,value changed
+EPM31,LAB10,age_min,42,54,value changed
+EPM31,LAB10,age_max,42,55,value changed
+EPM31,LAB10,weight_reported,150–250 g,172–258 g,value changed
+EPM31,LAB10,weight_min_g,150,172,value changed
+EPM31,LAB10,weight_max_g,250,258,value changed
+EPM31,LAB10,control_group,Saline,Saline with 2% DMSO,value changed
+EPM31,LAB10,experimental_group,Midazolam 60,Midazolam 60 nmol in saline with 2% DMSO,value changed
+EPM31,LAB10,central_platform_length_cm,11,Unclear,value removed
+EPM31,LAB10,central_platform_width_cm,13,Unclear,value removed
+EPM31,LAB10,starting_position_orientation,"Central arena, facing an enclosed arm and away from the experimenter","Central arena, facing an enclosed arm",value changed
+EPM31,LAB10,locomotion_assessed,Yes,NA,value removed
+EPM31,LAB10,locomotion_outcomes,Total entries (EPM),NA,value removed
+EPM31,LAB76,type_of_effect,,NA,value removed
+EPM31,LAB76,species,Rats,Rat,spelling or label
+EPM31,LAB76,age_reported,50–56 days,59–65 days,value changed
+EPM31,LAB76,age_min,50,59,value changed
+EPM31,LAB76,age_max,56,65,value changed
+EPM31,LAB76,weight_reported,250–380 g,260–380 g,value changed
+EPM31,LAB76,weight_min_g,250,260,value changed
+EPM31,LAB76,experimental_group,Midazolam 60,Midazolam 60 nmol,value changed
+EPM31,LAB76,illumination_description,70–79 lux during EPM,Two 40-W fluorescent lights 1.3 m from the maze,value changed
+EPM31,LAB76,room_habituation_min,90,90–200,value changed
+EPM31,LAB76,central_platform_length_cm,10,Unclear,value removed
+EPM31,LAB76,central_platform_width_cm,12,Unclear,value removed
+EPM31,LAB76,locomotion_assessed,Yes,NA,value removed
+EPM31,LAB76,locomotion_outcomes,Total entries (EPM),NA,value removed
+EPM31,LAB86,type_of_effect,,NA,value removed
+EPM31,LAB86,species,Rats,Rat,spelling or label
+EPM31,LAB86,age_reported,46–69 days,53–76 days,value changed
+EPM31,LAB86,age_min,46,53,value changed
+EPM31,LAB86,age_max,69,76,value changed
+EPM31,LAB86,weight_reported,200–255 g,200–254 g,value changed
+EPM31,LAB86,weight_max_g,255,254,value changed
+EPM31,LAB86,control_group,Saline,Saline with 15% DMSO,value changed
+EPM31,LAB86,experimental_group,Midazolam 60,Midazolam 60 nmol in saline with 15% DMSO,value changed
+EPM31,LAB86,room_habituation_min,78-332,88–342,value changed
+EPM31,LAB86,locomotion_assessed,Yes,NA,value removed
+EPM31,LAB86,locomotion_outcomes,Total entries (EPM),NA,value removed
+EPM37,Original,type_of_effect,,anxiolytic,value changed
+EPM37,Original,species,Rats,Rat,spelling or label
+EPM37,Original,weight_reported,250-300 g,250–300 g,spelling or label
+EPM37,Original,test_start_period,Not reported,Afternoon,value added
+EPM37,Original,room_habituation,Not reported,Yes,value added
+EPM37,Original,room_habituation_min,Not reported,15,value added
+EPM37,Original,starting_position_orientation,Each rat was gently placed in the central area with its nose facing one of the closed arms,"Central platform, facing a closed arm",value changed
+EPM37,LAB10,type_of_effect,,NA,value removed
+EPM37,LAB10,species,Rats,Rat,spelling or label
+EPM37,LAB10,age_reported,46–49 days,58–61 days,value changed
+EPM37,LAB10,age_min,46,58,value changed
+EPM37,LAB10,age_max,49,61,value changed
+EPM37,LAB10,room_habituation,Yes,Unclear,value removed
+EPM37,LAB10,room_habituation_min,30-178,Unclear,value removed
+EPM37,LAB10,central_platform_length_cm,11,Unclear,value removed
+EPM37,LAB10,central_platform_width_cm,13,Unclear,value removed
+EPM37,LAB10,starting_position_orientation,"central arena, facing an enclosed arm and away from the experimenter","Central arena, facing an enclosed arm",value changed
+EPM37,LAB10,locomotion_assessed,No,NA,value removed
+EPM37,LAB76,type_of_effect,,NA,value removed
+EPM37,LAB76,species,Rats,Rat,spelling or label
+EPM37,LAB76,age_reported,65–74 days,74–77 days,value changed
+EPM37,LAB76,age_min,65,74,value changed
+EPM37,LAB76,age_max,74,77,value changed
+EPM37,LAB76,room_habituation_min,90,90–252,value changed
+EPM37,LAB76,central_platform_length_cm,10,Unclear,value removed
+EPM37,LAB76,central_platform_width_cm,12,Unclear,value removed
+EPM37,LAB76,locomotion_assessed,No,NA,value removed
+EPM37,LAB76,time_open_arms_experimental_n_lower,NA,0,value added
+EPM37,LAB76,time_open_arms_experimental_n_upper,NA,0,value added
+EPM37,LAB76,pct_time_open_arms_experimental_n_lower,NA,0,value added
+EPM37,LAB76,pct_time_open_arms_experimental_n_upper,NA,0,value added
+EPM37,LAB76,open_arm_entries_experimental_n_lower,NA,0,value added
+EPM37,LAB76,open_arm_entries_experimental_n_upper,NA,0,value added
+EPM37,LAB76,pct_open_arm_entries_experimental_n_lower,NA,0,value added
+EPM37,LAB76,pct_open_arm_entries_experimental_n_upper,NA,0,value added
+EPM37,LAB82,type_of_effect,,NA,value removed
+EPM37,LAB82,species,Rats,Rat,spelling or label
+EPM37,LAB82,age_reported,58–63 days,Unclear,value removed
+EPM37,LAB82,age_min,58,Unclear,value removed
+EPM37,LAB82,age_max,63,Unclear,value removed
+EPM37,LAB82,age_unit,days,Unclear,value removed
+EPM37,LAB82,test_start_period,Morning and afternoon,Afternoon,value changed
+EPM37,LAB82,apparatus_description,custom-built acrylic EPM; elevated 50 cm; arms 50 × 10 cm; closed walls 50 cm; open walls 0.5 cm; central arena 144 cm²,Wooden EPM; elevated 50 cm; arms 50 × 10 cm; closed walls 50 cm; open walls 0.5 cm; central arena 144 cm²,value changed
+EPM37,LAB82,apparatus_material,Acrylic,Wood,value changed
+EPM37,LAB82,central_platform_length_cm,12,Not reported,value removed
+EPM37,LAB82,central_platform_width_cm,12,Not reported,value removed
+EPM37,LAB82,locomotion_assessed,No,NA,value removed
+EPM43,Original,type_of_effect,,anxiolytic,value changed
+EPM43,Original,species,Rats,Rat,spelling or label
+EPM43,Original,experimental_group,L-Arginine,L-arginine 100 nmol,value changed
+EPM43,Original,circadian_phase,Unclear,Not reported,missing code changed
+EPM43,Original,starting_position_orientation,rats were placed in the center of the maze facing a closed arm.,"Central platform, facing a closed arm",value changed
+EPM43,Original,epm_outcomes_reported,"Time in open arms
+% Time in open arms
+Entries in open arms
+% Entries in open arms
+Time in closed arms
+Entries in closed arms",Time in open arms; % time in open arms; Open-arm entries; % open-arm entries; Time in closed arms; Closed-arm entries,value changed
+EPM43,LAB82,type_of_effect,,NA,value removed
+EPM43,LAB82,species,Rats,Rat,spelling or label
+EPM43,LAB82,age_reported,60–65 days,66–73 days,value changed
+EPM43,LAB82,age_min,60,66,value changed
+EPM43,LAB82,age_max,65,73,value changed
+EPM43,LAB82,weight_reported,268–307 g,266–303 g,value changed
+EPM43,LAB82,weight_min_g,268,266,value changed
+EPM43,LAB82,weight_max_g,307,303,value changed
+EPM43,LAB82,apparatus_description,"our arms each 50 × 12 cm; central arena 10 × 10 cm; enclosed-arm walls 40 cm; open-arm walls 1 cm; maze elevated 50 cm above floor; acrylic, with clear Plexiglas open-arm walls","Four arms each 50 × 12 cm; central arena 10 × 10 cm; enclosed-arm walls 40 cm; open-arm walls 1 cm; maze elevated 50 cm above floor; acrylic, with clear Plexiglas open-arm walls",value changed
+EPM43,LAB82,locomotion_assessed,No,NA,value removed
+EPM46,Original,type_of_effect,,anxiolytic,value changed
+EPM46,Original,control_group,Vehicle,"Saline with 50% DMSO, Acb shell",value changed
+EPM46,Original,experimental_group,DNQX,"DNQX 330 ng, Acb shell",value changed
+EPM46,Original,apparatus_material,Wood and plexiglas,Wood; Plexiglas; Glass,value changed
+EPM46,Original,starting_position_orientation,Each animal was placed on the central square of the maze facing an enclosed arm.,"Central platform, facing a closed arm",value changed
+EPM46,Original,locomotion_outcomes,Enclosed-arm entries (EPM),Total arm entries (EPM),value changed
+EPM46,Original,behavioral_measure_count_total,16,8,value changed
+EPM46,LAB86,type_of_effect,,NA,value removed
+EPM46,LAB86,age_reported,60–89 days,75–95 days,value changed
+EPM46,LAB86,age_min,60,75,value changed
+EPM46,LAB86,age_max,89,95,value changed
+EPM46,LAB86,weight_reported,153–255 g,171–243 g,value changed
+EPM46,LAB86,weight_min_g,153,171,value changed
+EPM46,LAB86,weight_max_g,255,243,value changed
+EPM46,LAB86,illumination_description,"illumination measured only inside closed arms; 18–28 lx, mean 24 lx",Two 100-W fluorescent lights; measured in closed arms only,value changed
+EPM46,LAB86,illuminance_lux,24,18–28,value changed
+EPM46,LAB86,room_habituation_min,73-317,78–322,value changed
+EPM46,LAB86,apparatus_description,nsight® EPM: four 50 × 10 cm arms; 40-cm closed-arm walls; 0.5-cm open-arm walls; 10 × 10 cm center; 55 cm above floor; wood covered in beige laminate; clear Plexiglas open-arm walls,Insight® EPM: four 50 × 10 cm arms; 40-cm closed-arm walls; 0.5-cm open-arm walls; 10 × 10 cm center; 55 cm above floor; wood covered in beige laminate; clear Plexiglas open-arm walls,value changed
+EPM46,LAB86,apparatus_material,Wood and plexiglas,Wood; Laminate; Plexiglas,value changed
+EPM46,LAB86,locomotion_assessed,Yes,NA,value removed
+EPM46,LAB86,locomotion_outcomes,Total number of entries (EPM),NA,value removed

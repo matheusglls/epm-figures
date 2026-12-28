@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Make your own EPM figure</title>
+<meta name="claude:search" content="Chart builder for the elevated plus maze data: choose what goes on each axis, colour and filter the studies, then download the figure or its data, or copy a link to it.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<style>
+.builder{display:grid;grid-template-columns:290px minmax(0,1fr);gap:32px;padding-top:28px;padding-bottom:28px}
+.builder label{display:block;font-weight:600;font-size:15px;margin-bottom:12px}
+.builder select{display:block;width:100%;margin:4px 0 0}
+fieldset{border:0;padding:0;margin:0 0 12px}
+legend{font-weight:600;font-size:15px;padding:0}
+.builder .check{font-weight:400;display:flex;align-items:center;gap:8px;min-height:32px;margin:0}
+.check input{width:18px;height:18px;margin:0;accent-color:var(--teal)}
+#chart{width:100%;height:560px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.actions button,.examples button{background:#fff;border:1px solid #8b9aa3;color:var(--ink);padding:0 14px;cursor:pointer}
+.actions button:hover,.examples button:hover{border-color:var(--teal);color:var(--teal)}
+.examples{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:20px}
+#note{color:var(--soft);font-size:15px;margin:10px 0 0;min-height:24px}
+@media(max-width:860px){.builder{grid-template-columns:minmax(0,1fr)}#chart{height:460px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Make your own figure</h1>
+  <p>Each point is an original study or a replication. <a href="index.html">Back to the figures</a></p>
+</div></header>
+<main class="wrap">
+  <div class="examples"><span>Start from:</span>
+    <button type="button" data-example="x=source&y=pct_time_open_arms_control&color=species&ci=1">Baseline by laboratory</button>
+    <button type="button" data-example="x=pct_time_open_arms_control&y=pct_time_open_arms_d&color=expected_effect&ci=1">Effect and baseline</button>
+    <button type="button" data-example="x=weight_g&y=pct_time_open_arms_control&color=species">Baseline and weight</button>
+    <button type="button" data-example="x=exclusion_reason&y=pct_time_open_arms_power&color=species&orig=0&inc=0">Power of excluded replications</button>
+  </div>
+  <div class="builder">
+    <form id="controls">
+      <label>Vertical axis<select id="y"></select></label>
+      <label>Horizontal axis<select id="x"></select></label>
+      <label>Colour<select id="color"></select></label>
+      <label>Species<select id="species"><option value="">Both</option><option>Mouse</option><option>Rat</option></select></label>
+      <fieldset><legend>Studies</legend>
+        <label class="check"><input type="checkbox" id="orig" checked> Original</label>
+        <label class="check"><input type="checkbox" id="inc" checked> Replication</label>
+        <label class="check"><input type="checkbox" id="exc" checked> Replication (excluded)</label>
+      </fieldset>
+      <fieldset><legend>Show</legend>
+        <label class="check"><input type="checkbox" id="ci" checked> 95% confidence interval</label>
+        <label class="check"><input type="checkbox" id="box"> Median and quartiles</label>
+        <label class="check"><input type="checkbox" id="log"> Log scale (horizontal)</label>
+      </fieldset>
+    </form>
+    <div>
+      <div id="chart" role="img" aria-label="Chart built from the selected options"></div>
+      <p id="note" role="status"></p>
+      <div class="actions">
+        <button type="button" id="png">Download PNG</button>
+        <button type="button" id="svg">Download SVG</button>
+        <button type="button" id="csv">Download data (CSV)</button>
+        <button type="button" id="link">Copy link</button>
+      </div>
+      <h3>Propose this figure</h3>
+      <div id="propose"></div>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap">Open symbols: replications excluded from the primary analysis. Exploratory use only. Data: <a href="data/plot_data.csv">plot_data.csv</a>.</div></footer>
+
+<script src="comments.js"></script>
+<script src="https://cdn.plot.ly/plotly-basic-2.35.2.min.js"></script>
+<script>
+{
+// ---- What can be plotted -----------------------------------------------------
+const OUTCOMES = {pct_time_open_arms: "% time in open arms", pct_open_arm_entries: "% open-arm entries",
+                  time_open_arms: "Time in open arms (s)", open_arm_entries: "Open-arm entries"};
+const NUMBERS = {};
+for (const [column, name] of Object.entries(OUTCOMES)) {
+  NUMBERS[column + "_control"] = name + ": control mean";
+  NUMBERS[column + "_treated"] = name + ": treated mean";
+  NUMBERS[column + "_d"] = name + ": Cohen's d";
+  NUMBERS[column + "_power"] = name + ": power";
+  NUMBERS[column + "_control_n"] = name + ": control n";
+}
+Object.assign(NUMBERS, {age_epm_days: "Age at the EPM test (days)", age_start_days: "Age at intervention start (days)",
+  weight_g: "Body weight (g)", lux: "Light intensity (lux)", open_arm_length_cm: "Arm length (cm)",
+  open_arm_width_cm: "Arm width (cm)", closed_arm_wall_height_cm: "Closed-arm wall height (cm)", maze_height_cm: "Maze height (cm)"});
+const GROUPS = {source: "Laboratory", experiment_id: "Experiment", species: "Species", status: "Original or replication",
+  expected_effect: "Expected effect", primary_outcome: "Primary outcome", exclusion_reason: "Reason for exclusion",
+  sex: "Sex", test_start_period: "Time of testing", room_habituation: "Room habituation"};
+const FIXED_COLOURS = {Mouse: "#c8443a", Rat: "#1b6ca8", Original: "#000000", Replication: "#1f8a7d", "Replication (excluded)": "#1f8a7d"};
+const COLOURS = ["#0072b2", "#d55e00", "#009e73", "#cc79a7", "#b58900", "#56b4e9", "#5b4b9a", "#7a7a7a"];
+const FIXED_SHAPES = {Mouse: "triangle-up", Rat: "circle", Original: "square", Replication: "circle", "Replication (excluded)": "circle"};
+const SHAPES = ["circle", "triangle-up", "square", "diamond", "triangle-down", "pentagon", "star", "hexagon"];
+
+const $ = id => document.getElementById(id);
+const selects = ["y", "x", "color", "species"], checks = ["orig", "inc", "exc", "ci", "box", "log"];
+const options = o => Object.entries(o).map(([v, t]) => `<option value="${v}">${t}</option>`).join("");
+$("y").innerHTML = options(NUMBERS);
+$("x").innerHTML = `<optgroup label="Groups">${options(GROUPS)}</optgroup><optgroup label="Numbers">${options(NUMBERS)}</optgroup>`;
+$("color").innerHTML = options(GROUPS);
+
+// ---- Settings are kept in the address, so that a link opens the same figure ---
+function apply(text) {
+  const given = new URLSearchParams(text);
+  for (const id of selects) $(id).value = given.get(id) ?? {y: "pct_time_open_arms_control", x: "source", color: "species", species: ""}[id];
+  for (const id of checks) $(id).checked = (given.get(id) ?? (["box", "log", "ci"].includes(id) ? "0" : "1")) === "1";
+}
+const settings = () => new URLSearchParams([...selects.map(id => [id, $(id).value]), ...checks.map(id => [id, $(id).checked ? "1" : "0"])]).toString();
+const address = () => location.href.split("#")[0] + "#" + settings();
+
+// ---- Read the CSV (values with commas are quoted) ----------------------------
+function parseCSV(text) {
+  const [head, ...rows] = text.trim().split(/\r?\n/).map(line =>
+    [...line.matchAll(/("(?:[^"]|"")*"|[^,]*)(?:,|$)/g)].slice(0, -1).map(m => m[1].replace(/^"|"$/g, "").replace(/""/g, '"')));
+  // The last field of each line is followed by the end of the line, not a comma
+  return rows.map(r => Object.fromEntries(head.map((name, i) => [name, r[i] ?? ""])));
+}
+const number = v => v === "" || v === undefined || isNaN(v) ? null : +v;
+
+let data = [], shown = [];
+function draw() {
+  const [x, y, color] = [$("x").value, $("y").value, $("color").value];
+  const isNumber = x in NUMBERS;
+  const wanted = {"Original": $("orig").checked, "Replication": $("inc").checked, "Replication (excluded)": $("exc").checked};
+  const kept = data.filter(d => wanted[d.status] && (!$("species").value || d.species === $("species").value));
+  shown = kept.filter(d => number(d[y]) !== null && (isNumber ? number(d[x]) !== null && (!$("log").checked || +d[x] > 0) : d[x] !== "NA" && d[x] !== ""));
+
+  const byName = (a, b) => (b === "Original") - (a === "Original") || a.localeCompare(b);
+  const categories = isNumber ? [] : [...new Set(shown.map(d => d[x]))].sort(byName);
+  const groups = [...new Set(shown.map(d => d[color]))].sort(byName);
+  // Each group gets a width according to its number of points, so that they do not overlap
+  const members = categories.map(c => shown.filter(d => d[x] === c));
+  const step = shown.length / Math.max(categories.length, 1) / 2;
+  let end = 0;
+  const centre = members.map(m => { const width = m.length + 2 * step; end += width; return end - width / 2; });
+  const spread = d => {
+    const group = categories.indexOf(d[x]);
+    return centre[group] + members[group].indexOf(d) - (members[group].length - 1) / 2;
+  };
+  const wrapped = t => t.replace(/(.{10,}?) /g, "$1<br>");
+  const hasInterval = /_(control|d)$/.test(y);
+  const low = y + "_low", high = y + "_high";
+  const place = d => isNumber ? +d[x] : spread(d);
+
+  const traces = groups.map((g, i) => {
+    const rows = shown.filter(d => d[color] === g);
+    const paint = FIXED_COLOURS[g] ?? COLOURS[i % COLOURS.length];
+    return {
+      type: "scatter", mode: "markers", name: g === "NA" ? "Not applicable" : g, x: rows.map(place), y: rows.map(d => +d[y]),
+      marker: {size: 9, color: rows.map(d => d.status === "Replication (excluded)" ? "#ffffff" : paint),
+               symbol: FIXED_SHAPES[g] ?? SHAPES[i % SHAPES.length], line: {color: paint, width: 1.6}},
+      error_y: {visible: $("ci").checked && hasInterval, type: "data", symmetric: false, width: 0, thickness: 1.2, color: paint,
+                array: rows.map(d => number(d[high]) === null ? 0 : d[high] - d[y]), arrayminus: rows.map(d => number(d[low]) === null ? 0 : d[y] - d[low])},
+      text: rows.map(d => `<b>${d.experiment_id} - ${d.source}</b> (${d.species})<br>${d.status}<br>${NUMBERS[y]}: ${(+d[y]).toPrecision(3)}<br>${isNumber ? NUMBERS[x] + ": " + (+d[x]).toPrecision(3) : GROUPS[x] + ": " + d[x]}`),
+      hovertemplate: "%{text}<extra></extra>"
+    };
+  });
+  if ($("box").checked && !isNumber) traces.unshift({
+    type: "box", x: shown.map(d => centre[categories.indexOf(d[x])]), width: Math.max(step, 1) * 1.6, y: shown.map(d => +d[y]), boxpoints: false,
+    line: {color: "#9aa5ab", width: 1}, fillcolor: "rgba(0,0,0,0)", showlegend: false, hoverinfo: "skip"});
+
+  const lines = [];
+  const line = value => lines.push({type: "line", xref: "paper", x0: 0, x1: 1, y0: value, y1: value, line: {color: "#7a868d", width: 1, dash: "dash"}, layer: "below"});
+  if (y.endsWith("_d")) line(0);
+  if (/^pct_.*_(control|treated)$/.test(y)) line(50);
+  if (y.endsWith("_power")) line(0.8);
+
+  Plotly.react("chart", traces, {
+    font: {family: "Arial, Helvetica, sans-serif", size: 13, color: "#14212b"},
+    margin: {l: 70, r: 16, t: 16, b: 60}, paper_bgcolor: "#fff", plot_bgcolor: "#fff", shapes: lines,
+    legend: {orientation: "h", y: 1.02, yanchor: "bottom", x: 0}, showlegend: true,
+    xaxis: isNumber ? {title: NUMBERS[x], type: $("log").checked ? "log" : "linear", gridcolor: "#eceff1", zeroline: false, automargin: true}
+      : {title: GROUPS[x], tickvals: centre, ticktext: categories.map(wrapped), range: [0, end || 1], showgrid: false, zeroline: false, automargin: true},
+    yaxis: {title: {text: NUMBERS[y]}, gridcolor: "#eceff1", zeroline: false, automargin: true, tickformat: y.endsWith("_power") ? ".0%" : ""}
+  }, {responsive: true, displayModeBar: false});
+
+  const missing = kept.length - shown.length;
+  $("note").textContent = `${shown.length} studies shown` + (missing ? `; ${missing} left out because a value is missing or does not apply.` : ".");
+  $("ci").disabled = !hasInterval; $("box").disabled = isNumber; $("log").disabled = !isNumber;
+  try { history.replaceState(null, "", "#" + settings()); } catch { /* the figure still works */ }
+}
+
+// ---- Buttons -----------------------------------------------------------------
+const save = (format) => Plotly.downloadImage("chart", {format, filename: "epm_figure", width: 1000, height: 620, scale: format === "png" ? 2 : 1});
+$("png").onclick = () => save("png");
+$("svg").onclick = () => save("svg");
+$("csv").onclick = () => {
+  const columns = [...new Set(["experiment_id", "source", "status", $("color").value, $("x").value, $("y").value])];
+  const quote = v => /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v;
+  const text = [columns, ...shown.map(d => columns.map(c => quote(d[c])))].map(r => r.join(",")).join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], {type: "text/csv"}));
+  a.download = "epm_figure_data.csv"; a.click();
+};
+$("link").onclick = async () => {
+  try { await navigator.clipboard.writeText(address()); $("note").textContent = "Link copied."; }
+  catch { $("note").textContent = "Copy the address of this page: it opens the same figure."; }
+};
+document.querySelector(".examples").onclick = e => { if (e.target.dataset.example) { apply(e.target.dataset.example); draw(); } };
+$("controls").onchange = draw;
+$("controls").onsubmit = e => e.preventDefault();
+
+// Comments (comments.js): the figure on the screen is saved with the comment
+commentBox($("propose"), "New figure", address);
+
+fetch("data/plot_data.csv").then(r => r.text()).then(text => {
+  data = parseCSV(text);
+  apply(location.hash.length > 1 ? location.hash.slice(1) : "ci=1");
+  draw();
+}).catch(() => { $("note").textContent = "The data could not be loaded. Open this page through GitHub Pages or a local web server."; });
+}
+</script>
+</body>
+</html>

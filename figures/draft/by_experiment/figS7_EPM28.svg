@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='figS7_EPM28' viewBox='0 0 720 302.4' width='720' height='302.4'>
+ <defs id='figS7_EPM28_defs'>
+  <clipPath id='figS7_EPM28_c1'>
+   <rect x='0' y='0' width='720' height='302.4'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c2'>
+   <rect x='43.17' y='60.23' width='665.87' height='166.61'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c3'>
+   <rect x='5.48' y='38.1' width='456.28' height='258.82'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c4'>
+   <rect x='461.76' y='38.1' width='252.76' height='258.82'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c5'>
+   <rect x='43.17' y='60.23' width='99.17' height='166.61'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c6'>
+   <rect x='147.81' y='60.23' width='99.17' height='166.61'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c7'>
+   <rect x='252.46' y='60.23' width='99.17' height='166.61'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c8'>
+   <rect x='357.11' y='60.23' width='99.17' height='166.61'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c9'>
+   <rect x='43.17' y='43.58' width='99.17' height='16.65'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c10'>
+   <rect x='147.81' y='43.58' width='99.17' height='16.65'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c11'>
+   <rect x='252.46' y='43.58' width='99.17' height='16.65'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c12'>
+   <rect x='357.11' y='43.58' width='99.17' height='16.65'/>
+  </clipPath>
+  <clipPath id='figS7_EPM28_c13'>
+   <rect x='502.49' y='60.23' width='206.55' height='166.61'/>
+  </clipPath>
+ </defs>
+ <g id='figS7_EPM28_rootg' class='ggiraph-svg-rootg'>
+  <g clip-path='url(#figS7_EPM28_c1)'>
+   <rect x='0' y='0' width='720' height='302.4' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>
+   <rect x='0' y='0' width='720' height='302.4' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c3)'>
+   <rect x='5.48' y='38.1' width='456.28' height='258.82' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c4)'>
+   <rect x='461.76' y='38.1' width='252.76' height='258.82' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c5)'>
+   <rect x='43.17' y='60.23' width='99.17' height='166.61' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='43.17,223.75 142.34,223.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='43.17,166.99 142.34,166.99' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='43.17,110.23 142.34,110.23' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='70.21' y1='151.01' x2='70.21' y2='98.98' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='115.29' y1='198.84' x2='115.29' y2='131.35' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figS7_EPM28_e1' x='67.54' y='122.31' width='5.36' height='5.36' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Original - Control&amp;lt;br/&amp;gt;Mean = 87.0, n = 10'/>
+   <rect id='figS7_EPM28_e2' x='112.61' y='162.42' width='5.36' height='5.36' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Original - Treated&amp;lt;br/&amp;gt;Mean = 51.7, n = 10'/>
+   <rect x='43.17' y='60.23' width='99.17' height='166.61' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c6)'>
+   <rect x='147.81' y='60.23' width='99.17' height='166.61' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='147.81,223.75 246.98,223.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='147.81,166.99 246.98,166.99' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='147.81,110.23 246.98,110.23' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='174.86' y1='193.35' x2='174.86' y2='165.31' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='219.94' y1='197.93' x2='219.94' y2='170.69' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figS7_EPM28_e3' cx='174.86' cy='179.33' r='2.27pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='LAB07 - Control&amp;lt;br/&amp;gt;Mean = 39.1, n = 30'/>
+   <circle id='figS7_EPM28_e4' cx='219.94' cy='184.31' r='2.27pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='LAB07 - Treated&amp;lt;br/&amp;gt;Mean = 34.7, n = 30'/>
+   <rect x='147.81' y='60.23' width='99.17' height='166.61' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c7)'>
+   <rect x='252.46' y='60.23' width='99.17' height='166.61' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='252.46,223.75 351.63,223.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='252.46,166.99 351.63,166.99' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='252.46,110.23 351.63,110.23' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='279.51' y1='93.8' x2='279.51' y2='69.48' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='324.58' y1='115.02' x2='324.58' y2='75.37' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figS7_EPM28_e5' cx='279.51' cy='81.64' r='2.27pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='LAB82 - Control&amp;lt;br/&amp;gt;Mean = 125.2, n = 30'/>
+   <circle id='figS7_EPM28_e6' cx='324.58' cy='95.19' r='2.27pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='LAB82 - Treated&amp;lt;br/&amp;gt;Mean = 113.2, n = 30'/>
+   <rect x='252.46' y='60.23' width='99.17' height='166.61' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c8)'>
+   <rect x='357.11' y='60.23' width='99.17' height='166.61' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='357.11,223.75 456.28,223.75' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='357.11,166.99 456.28,166.99' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='357.11,110.23 456.28,110.23' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='384.15' y1='148.35' x2='384.15' y2='88.66' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='429.23' y1='144.31' x2='429.23' y2='86.24' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <circle id='figS7_EPM28_e7' cx='384.15' cy='118.5' r='2.27pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='LAB85 - Control&amp;lt;br/&amp;gt;Mean = 92.7, n = 28'/>
+   <circle id='figS7_EPM28_e8' cx='429.23' cy='115.27' r='2.27pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='LAB85 - Treated&amp;lt;br/&amp;gt;Mean = 95.6, n = 32'/>
+   <rect x='357.11' y='60.23' width='99.17' height='166.61' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c9)'>
+   <rect x='43.17' y='43.58' width='99.17' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='77.59' y='54.93' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>Original</text>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c10)'>
+   <rect x='147.81' y='43.58' width='99.17' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='184.19' y='54.93' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>LAB07</text>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c11)'>
+   <rect x='252.46' y='43.58' width='99.17' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='288.83' y='54.93' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>LAB82</text>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c12)'>
+   <rect x='357.11' y='43.58' width='99.17' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='393.48' y='54.93' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>LAB85</text>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c1)'>
+   <polyline points='70.21,229.58 70.21,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='115.29,229.58 115.29,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='56.03' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Control</text>
+   <text x='100.28' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Treated</text>
+   <polyline points='174.86,229.58 174.86,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='219.94,229.58 219.94,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='160.68' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Control</text>
+   <text x='204.93' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Treated</text>
+   <polyline points='279.51,229.58 279.51,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='324.58,229.58 324.58,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='265.32' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Control</text>
+   <text x='309.58' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Treated</text>
+   <polyline points='384.15,229.58 384.15,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='429.23,229.58 429.23,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='369.97' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Control</text>
+   <text x='414.23' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Treated</text>
+   <text x='33.34' y='226.78' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0</text>
+   <text x='28.44' y='170.02' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>50</text>
+   <text x='23.55' y='113.26' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>100</text>
+   <polyline points='40.43,223.75 43.17,223.75' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='40.43,166.99 43.17,166.99' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='40.43,110.23 43.17,110.23' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text transform='translate(18.53,196.83) rotate(-90.00)' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Time in open arms (s)</text>
+   <rect x='124.16' y='263.2' width='251.12' height='28.24' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='129.64' y='268.68' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='135.61' y='274.64' width='5.36' height='5.36' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round'/>
+   <rect x='188.2' y='268.68' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <circle cx='196.84' cy='277.32' r='2.27pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round'/>
+   <rect x='259.97' y='268.68' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <circle cx='268.61' cy='277.32' r='2.27pt' fill='#FFFFFF' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round'/>
+   <text x='152.4' y='280.35' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Original</text>
+   <text x='210.96' y='280.35' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Replication</text>
+   <text x='282.73' y='280.35' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Replication (excluded)</text>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c13)'>
+   <rect x='502.49' y='60.23' width='206.55' height='166.61' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='502.49,203.04 709.04,203.04' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='502.49,163.37 709.04,163.37' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='502.49,123.70 709.04,123.70' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='502.49,84.03 709.04,84.03' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='540.60,226.84 540.60,60.23' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='579.43,226.84 579.43,60.23' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='618.26,226.84 618.26,60.23' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='657.09,226.84 657.09,60.23' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='695.92,226.84 695.92,60.23' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='657.09' y1='226.84' x2='657.09' y2='60.23' stroke='#7F7F7F' stroke-opacity='1' stroke-width='1.07' stroke-dasharray='4,4' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='511.88' y1='84.03' x2='656.22' y2='84.03' stroke='#000000' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='607.35' y1='123.7' x2='686.04' y2='123.7' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='593.75' y1='163.37' x2='672.83' y2='163.37' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <line x1='620.87' y1='203.04' x2='699.65' y2='203.04' stroke='#1F8A7D' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figS7_EPM28_e9' x='580.46' y='81.35' width='5.36' height='5.36' fill='#000000' fill-opacity='1' stroke='#000000' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='Original&amp;lt;br/&amp;gt;d = -0.95 [-1.87, -0.01]'/>
+   <circle id='figS7_EPM28_e10' cx='646.65' cy='123.7' r='2.27pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='LAB07&amp;lt;br/&amp;gt;d = -0.13 [-0.64, 0.37]'/>
+   <circle id='figS7_EPM28_e11' cx='633.19' cy='163.37' r='2.27pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='LAB82&amp;lt;br/&amp;gt;d = -0.31 [-0.82, 0.20]'/>
+   <circle id='figS7_EPM28_e12' cx='660.27' cy='203.04' r='2.27pt' fill='#1F8A7D' fill-opacity='1' stroke='#1F8A7D' stroke-opacity='1' stroke-width='0.71' stroke-linejoin='round' stroke-linecap='round' title='LAB85&amp;lt;br/&amp;gt;d = 0.04 [-0.47, 0.55]'/>
+   <rect x='502.49' y='60.23' width='206.55' height='166.61' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS7_EPM28_c1)'>
+   <text x='471.13' y='206.06' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB85</text>
+   <text x='471.13' y='166.39' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB82</text>
+   <text x='471.13' y='126.73' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>LAB07</text>
+   <text x='467.24' y='87.06' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original</text>
+   <polyline points='499.75,203.04 502.49,203.04' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.75,163.37 502.49,163.37' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.75,123.70 502.49,123.70' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='499.75,84.03 502.49,84.03' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='540.60,229.58 540.60,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='579.43,229.58 579.43,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='618.26,229.58 618.26,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='657.09,229.58 657.09,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='695.92,229.58 695.92,226.84' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='533.02' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>-1.5</text>
+   <text x='571.85' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>-1.0</text>
+   <text x='610.68' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>-0.5</text>
+   <text x='650.97' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0.0</text>
+   <text x='689.8' y='237.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0.5</text>
+   <text x='581.16' y='249.96' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Cohen's d</text>
+   <text x='10.96' y='30.33' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>REM sleep deprivation + venlafaxine 10 mg/kg vs REM sleep deprivation + saline</text>
+   <text x='10.96' y='14.55' font-size='9.9pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>EPM28</text>
+  </g>
+ </g>
+</svg>

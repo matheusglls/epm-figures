@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EPM paper figures</title>
+<meta name="claude:search" content="Review page for the draft figures of a paper on the elevated plus maze: figures with captions, notes on what changed and questions to decide. Readers hover over points to see values and comment on each figure without an account.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Elevated plus maze: figures for discussion</h1>
+  <p>Figures from 17 original experiments and their 41 replications. Hover over a point to see its values.</p>
+  <a class="cta" href="explore.html">Make your own figure from the data</a>
+</div></header>
+<nav aria-label="Figures"><div class="wrap" id="menu"></div></nav>
+<main id="figures"></main>
+<footer><div class="wrap">Code: MIT licence. Data and figures: CC BY 4.0.</div></footer>
+<div id="tip" hidden></div>
+
+<script src="figures/figures.js"></script>
+<script src="comments.js"></script>
+<script>
+{
+const STAGES = {
+  figures: ["Figures", ""],
+  alternatives: ["Alternatives", "Other versions, and figures not selected in the meeting."]
+};
+const slug = id => id.toLowerCase().replace(" ", "-");
+const list = items => "<ul>" + items.map(i => `<li>${i}</li>`).join("") + "</ul>";
+
+// Load the tooltips of a figure only when it is close to the screen
+const near = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { near.unobserve(e.target); addTooltips(e.target); }
+}), {rootMargin: "600px"});
+
+// ---- Build the page from figures/figures.js ----------------------------------
+const main = document.getElementById("figures");
+const menu = document.getElementById("menu");
+for (const [stage, [name, note]] of Object.entries(STAGES)) {
+  const figures = FIGURES.filter(f => f.stage === stage);
+  if (!figures.length) continue;
+  main.insertAdjacentHTML("beforeend",
+    `<section class="stage" id="${stage}"><div class="wrap"><h2>${name}</h2>${note && `<p>${note}</p>`}</div></section>`);
+  const wrap = main.lastElementChild.firstElementChild;
+  for (const f of figures) {
+    menu.insertAdjacentHTML("beforeend", `<a href="#${slug(f.id)}">${f.id.replace("Figure ", "Fig. ")}</a>`);
+    wrap.insertAdjacentHTML("beforeend", `
+      <article id="${slug(f.id)}">
+        <h3>${f.id}. ${f.title}</h3>
+        ${f.experiments ? `<label>Experiment<select id="pick-${slug(f.id)}">${f.experiments.map(e => `<option>${e}</option>`).join("")}</select></label>` : ""}
+        <div class="plot" tabindex="0" role="region" aria-label="${f.id}"></div>
+        <p class="caption">${f.caption}</p>
+        <p class="files"></p>
+        <div class="tabs" role="tablist" aria-label="About ${f.id}"></div>
+        <div class="panel" role="tabpanel" tabindex="0"></div>
+        <div class="comments"></div>
+      </article>`);
+    const article = wrap.lastElementChild;
+    f.article = article;
+    show(f, f.file);
+    addTabs(f);
+    if (f.experiments) {
+      article.querySelector("select").addEventListener("change", e =>
+        show(f, f.file.replace(/EPM\d+$/, e.target.value)));
+    }
+  }
+}
+
+// ---- Tabs under each figure --------------------------------------------------
+function addTabs(f) {
+  const tabs = f.article.querySelector(".tabs"), panel = f.article.querySelector(".panel");
+  const block = (title, items) => items.length ? `<div><h4>${title}</h4>${list(items)}</div>` : "";
+  const content = {
+    "Discussion": () => `<div class="columns">${block("What was discussed", f.discussed)}${block("What changed and why", f.changed)}${block("To decide", f.open)}</div>`
+  };
+  if (f.analysis) content["Analysis"] = () => list(f.analysis);
+  content["Code"] = () => `<p>Part of <a href="code/02_figures.R">code/02_figures.R</a> that draws this figure. It uses the data prepared in <a href="code/01_data.R">code/01_data.R</a> and may use functions defined earlier in the script.</p><button type="button" class="copy">Copy code</button><pre><code></code></pre>`;
+  if (f.previous) content["Previous version"] = () => f.previous.map(n =>
+    `<img src="figures/previous/slide${String(n).padStart(2, "0")}.png" alt="Previous version, slide ${n}" loading="lazy">`).join("");
+
+  const open = name => {
+    for (const t of tabs.children) t.setAttribute("aria-selected", t.textContent === name);
+    panel.innerHTML = content[name]();
+    if (name === "Code") showCode(f, panel);
+  };
+  for (const name of Object.keys(content)) {
+    const tab = document.createElement("button");
+    tab.type = "button"; tab.setAttribute("role", "tab"); tab.textContent = name;
+    tab.onclick = () => open(name);
+    tabs.append(tab);
+  }
+  open("Discussion");
+}
+
+// The code of a figure starts at its heading ("# ---- Figure S9: ..." or
+// "# ---- X1: ...") and ends at the next heading
+let script;
+async function showCode(f, panel) {
+  const code = panel.querySelector("code"), copy = panel.querySelector(".copy");
+  try {
+    script ??= fetch("code/02_figures.R").then(answer => answer.text());
+    const name = f.id.replace("Figure X", "X");
+    const part = (await script).split(/\n(?=# (?:----|====))/).find(t => t.startsWith(`# ---- ${name}:`));
+    code.textContent = part.trim();
+  } catch { code.textContent = "The code could not be loaded here. Open code/02_figures.R."; }
+  copy.onclick = async () => {
+    try { await navigator.clipboard.writeText(code.textContent); copy.textContent = "Copied"; }
+    catch { copy.textContent = "Select the code to copy it"; }
+  };
+}
+
+// ---- Show a figure: PNG first, then the SVG with tooltips --------------------
+function show(f, file) {
+  const plot = f.article.querySelector(".plot");
+  plot.innerHTML = `<img src="${file}.png" alt="${f.id}. ${f.title}" loading="lazy">`;
+  f.article.querySelector(".files").innerHTML = "Open: " +
+    ["png", "pdf", "svg"].map(t => `<a href="${file}.${t}">${t.toUpperCase()}</a>`).join(" · ");
+  plot.dataset.file = file;
+  near.unobserve(plot);
+  near.observe(plot);
+}
+async function addTooltips(plot) {
+  const file = plot.dataset.file;
+  try {
+    const answer = await fetch(file + ".svg");
+    if (!answer.ok) return;
+    const svg = new DOMParser().parseFromString(await answer.text(), "image/svg+xml").documentElement;
+    if (svg.nodeName !== "svg" || plot.dataset.file !== file) return;
+    plot.style.setProperty("--w", Math.max(700, svg.getAttribute("width") * 1.15) + "px");
+    svg.removeAttribute("width"); svg.removeAttribute("height");
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", plot.querySelector("img").alt);
+    plot.replaceChildren(svg);
+  } catch { /* the PNG stays on the page */ }
+}
+
+const tip = document.getElementById("tip");
+document.addEventListener("pointerover", e => {
+  const mark = e.target.closest(".plot [title]");
+  tip.hidden = !mark;
+  if (mark) tip.textContent = mark.getAttribute("title").replace(/&lt;br\/&gt;|<br\/>/g, "\n");
+});
+document.addEventListener("pointermove", e => {
+  if (tip.hidden) return;
+  tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + "px";
+  tip.style.top = Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8) + "px";
+});
+
+// ---- Comments (comments.js) --------------------------------------------------
+for (const f of FIGURES) commentBox(f.article.querySelector(".comments"), f.id);
+}
+</script>
+</body>
+</html>

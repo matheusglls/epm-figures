@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='fig6_replication_success' viewBox='0 0 648 288' width='648' height='288'>
+ <defs id='fig6_replication_success_defs'>
+  <clipPath id='fig6_replication_success_c1'>
+   <rect x='0' y='0' width='648' height='288'/>
+  </clipPath>
+  <clipPath id='fig6_replication_success_c2'>
+   <rect x='219.99' y='4.98' width='393.43' height='153'/>
+  </clipPath>
+  <clipPath id='fig6_replication_success_c3'>
+   <rect x='219.99' y='163.46' width='393.43' height='94.15'/>
+  </clipPath>
+  <clipPath id='fig6_replication_success_c4'>
+   <rect x='613.42' y='4.98' width='16.65' height='153'/>
+  </clipPath>
+  <clipPath id='fig6_replication_success_c5'>
+   <rect x='613.42' y='163.46' width='16.65' height='94.15'/>
+  </clipPath>
+ </defs>
+ <g id='fig6_replication_success_rootg' class='ggiraph-svg-rootg'>
+  <g clip-path='url(#fig6_replication_success_c1)'>
+   <rect x='0' y='0' width='648' height='288' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>
+   <rect x='0' y='0' width='648' height='288' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#fig6_replication_success_c2)'>
+   <rect x='219.99' y='4.98' width='393.43' height='153' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='219.99,157.98 219.99,4.98' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='318.34,157.98 318.34,4.98' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='416.70,157.98 416.70,4.98' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='515.06,157.98 515.06,4.98' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='613.42,157.98 613.42,4.98' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='fig6_replication_success_e1' x='219.99' y='71.92' width='56.2' height='19.12' fill='#1F8A7D' fill-opacity='1' stroke='none' title='Meta-analytic estimate significant, same direction&amp;lt;br/&amp;gt;2 of 14'/>
+   <rect id='fig6_replication_success_e2' x='219.99' y='101.34' width='56.2' height='19.12' fill='#1F8A7D' fill-opacity='1' stroke='none' title='At least 50% of replications significant, same direction&amp;lt;br/&amp;gt;2 of 14'/>
+   <rect id='fig6_replication_success_e3' x='219.99' y='130.76' width='112.41' height='19.12' fill='#1F8A7D' fill-opacity='1' stroke='none' title='At least 50% of laboratories judged it successful&amp;lt;br/&amp;gt;4 of 14'/>
+   <rect id='fig6_replication_success_e4' x='219.99' y='13.07' width='35.77' height='19.12' fill='#1F8A7D' fill-opacity='1' stroke='none' title='Original within the replications&amp;#39; 95% prediction interval&amp;lt;br/&amp;gt;1 of 11'/>
+   <rect id='fig6_replication_success_e5' x='219.99' y='42.5' width='84.31' height='19.12' fill='#1F8A7D' fill-opacity='1' stroke='none' title='Meta-analytic estimate within the original 95% CI&amp;lt;br/&amp;gt;3 of 14'/>
+   <text x='279.84' y='84.71' font-size='7.04pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>2/14</text>
+   <text x='279.84' y='114.13' font-size='7.04pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>2/14</text>
+   <text x='336.04' y='143.55' font-size='7.04pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>4/14</text>
+   <text x='259.26' y='25.86' font-size='7.04pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>1/11</text>
+   <text x='307.94' y='55.28' font-size='7.04pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>3/14</text>
+   <rect x='219.99' y='4.98' width='393.43' height='153' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#fig6_replication_success_c3)'>
+   <rect x='219.99' y='163.46' width='393.43' height='94.15' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='219.99,257.61 219.99,163.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='318.34,257.61 318.34,163.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='416.70,257.61 416.70,163.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='515.06,257.61 515.06,163.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='613.42,257.61 613.42,163.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='fig6_replication_success_e6' x='219.99' y='171.55' width='135.67' height='19.12' fill='#1F8A7D' fill-opacity='1' stroke='none' title='Replication within the original 95% CI&amp;lt;br/&amp;gt;10 of 29'/>
+   <rect id='fig6_replication_success_e7' x='219.99' y='200.97' width='27.13' height='19.12' fill='#1F8A7D' fill-opacity='1' stroke='none' title='Replication significant, same direction&amp;lt;br/&amp;gt;2 of 29'/>
+   <rect id='fig6_replication_success_e8' x='219.99' y='230.4' width='81.4' height='19.12' fill='#1F8A7D' fill-opacity='1' stroke='none' title='Laboratory judged it successful&amp;lt;br/&amp;gt;6 of 29'/>
+   <text x='360.34' y='184.34' font-size='7.04pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>10/29</text>
+   <text x='250.77' y='213.76' font-size='7.04pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>2/29</text>
+   <text x='305.04' y='243.19' font-size='7.04pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>6/29</text>
+   <rect x='219.99' y='163.46' width='393.43' height='94.15' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#fig6_replication_success_c4)'>
+   <rect x='613.42' y='4.98' width='16.65' height='153' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text transform='translate(618.71,53.35) rotate(90.00)' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>By experiment</text>
+  </g>
+  <g clip-path='url(#fig6_replication_success_c5)'>
+   <rect x='613.42' y='163.46' width='16.65' height='94.15' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text transform='translate(618.71,184.12) rotate(90.00)' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>By replication</text>
+  </g>
+  <g clip-path='url(#fig6_replication_success_c1)'>
+   <polyline points='219.99,260.35 219.99,257.61' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='318.34,260.35 318.34,257.61' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='416.70,260.35 416.70,257.61' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='515.06,260.35 515.06,257.61' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='613.42,260.35 613.42,257.61' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='213.63' y='268.6' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0%</text>
+   <text x='309.54' y='268.6' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25%</text>
+   <text x='407.89' y='268.6' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>50%</text>
+   <text x='506.25' y='268.6' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>75%</text>
+   <text x='602.16' y='268.6' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>100%</text>
+   <text x='28.15' y='143.35' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>At least 50% of laboratories judged it successful</text>
+   <text x='5.18' y='113.93' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>At least 50% of replications significant, same direction</text>
+   <text x='23.3' y='84.51' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Meta-analytic estimate significant, same direction</text>
+   <text x='25.25' y='55.09' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Meta-analytic estimate within the original 95% CI</text>
+   <text x='4.98' y='25.66' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Original within the replications' 95% prediction interval</text>
+   <polyline points='217.25,140.33 219.99,140.33' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='217.25,110.90 219.99,110.90' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='217.25,81.48 219.99,81.48' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='217.25,52.06 219.99,52.06' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='217.25,22.64 219.99,22.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='93.71' y='242.99' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Laboratory judged it successful</text>
+   <text x='67.82' y='213.56' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Replication significant, same direction</text>
+   <text x='69.77' y='184.14' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Replication within the original 95% CI</text>
+   <polyline points='217.25,239.96 219.99,239.96' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='217.25,210.54 219.99,210.54' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='217.25,181.11 219.99,181.11' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='385.21' y='280.74' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Criterion met</text>
+  </g>
+ </g>
+</svg>

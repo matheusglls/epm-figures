@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='figS1_reporting' viewBox='0 0 720 396' width='720' height='396'>
+ <defs id='figS1_reporting_defs'>
+  <clipPath id='figS1_reporting_c1'>
+   <rect x='0' y='0' width='720' height='396'/>
+  </clipPath>
+  <clipPath id='figS1_reporting_c2'>
+   <rect x='105.32' y='22.13' width='295.63' height='303.79'/>
+  </clipPath>
+  <clipPath id='figS1_reporting_c3'>
+   <rect x='418.89' y='22.13' width='295.63' height='303.79'/>
+  </clipPath>
+  <clipPath id='figS1_reporting_c4'>
+   <rect x='105.32' y='5.48' width='295.63' height='16.65'/>
+  </clipPath>
+  <clipPath id='figS1_reporting_c5'>
+   <rect x='418.89' y='5.48' width='295.63' height='16.65'/>
+  </clipPath>
+ </defs>
+ <g id='figS1_reporting_rootg' class='ggiraph-svg-rootg'>
+  <g clip-path='url(#figS1_reporting_c1)'>
+   <rect x='0' y='0' width='720' height='396' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>
+   <rect x='0' y='0' width='720' height='396' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS1_reporting_c2)'>
+   <rect x='105.32' y='22.13' width='295.63' height='303.79' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='105.32,314.67 400.95,314.67' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,295.91 400.95,295.91' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,277.16 400.95,277.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,258.41 400.95,258.41' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,239.66 400.95,239.66' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,220.91 400.95,220.91' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,202.15 400.95,202.15' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,183.40 400.95,183.40' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,164.65 400.95,164.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,145.90 400.95,145.90' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,127.14 400.95,127.14' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,108.39 400.95,108.39' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,89.64 400.95,89.64' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,70.89 400.95,70.89' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,52.13 400.95,52.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,33.38 400.95,33.38' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='105.32,325.92 105.32,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='176.39,325.92 176.39,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='247.45,325.92 247.45,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='318.52,325.92 318.52,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='389.58,325.92 389.58,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figS1_reporting_e1' x='105.32' y='307.63' width='284.26' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Starting position&amp;lt;br/&amp;gt;Reported: 17 of 17'/>
+   <rect id='figS1_reporting_e2' x='105.32' y='288.88' width='284.26' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Maze height&amp;lt;br/&amp;gt;Reported: 17 of 17'/>
+   <rect id='figS1_reporting_e3' x='105.32' y='270.13' width='250.82' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Closed-arm wall height&amp;lt;br/&amp;gt;Reported: 15 of 17'/>
+   <rect id='figS1_reporting_e4' x='356.14' y='270.13' width='33.44' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Closed-arm wall height&amp;lt;br/&amp;gt;Not reported: 2 of 17'/>
+   <rect id='figS1_reporting_e5' x='105.32' y='251.38' width='284.26' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Arm length&amp;lt;br/&amp;gt;Reported: 17 of 17'/>
+   <rect id='figS1_reporting_e6' x='105.32' y='232.63' width='217.38' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Apparatus material&amp;lt;br/&amp;gt;Reported: 13 of 17'/>
+   <rect id='figS1_reporting_e7' x='322.7' y='232.63' width='16.72' height='14.06' fill='#F0C96B' fill-opacity='1' stroke='none' title='Apparatus material&amp;lt;br/&amp;gt;Unclear: 1 of 17'/>
+   <rect id='figS1_reporting_e8' x='339.42' y='232.63' width='50.16' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Apparatus material&amp;lt;br/&amp;gt;Not reported: 3 of 17'/>
+   <rect id='figS1_reporting_e9' x='105.32' y='213.87' width='117.05' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Room habituation&amp;lt;br/&amp;gt;Reported: 7 of 17'/>
+   <rect id='figS1_reporting_e10' x='222.37' y='213.87' width='16.72' height='14.06' fill='#F0C96B' fill-opacity='1' stroke='none' title='Room habituation&amp;lt;br/&amp;gt;Unclear: 1 of 17'/>
+   <rect id='figS1_reporting_e11' x='239.09' y='213.87' width='150.49' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Room habituation&amp;lt;br/&amp;gt;Not reported: 9 of 17'/>
+   <rect id='figS1_reporting_e12' x='105.32' y='195.12' width='167.21' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Circadian phase&amp;lt;br/&amp;gt;Reported: 10 of 17'/>
+   <rect id='figS1_reporting_e13' x='272.53' y='195.12' width='16.72' height='14.06' fill='#F0C96B' fill-opacity='1' stroke='none' title='Circadian phase&amp;lt;br/&amp;gt;Unclear: 1 of 17'/>
+   <rect id='figS1_reporting_e14' x='289.26' y='195.12' width='100.33' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Circadian phase&amp;lt;br/&amp;gt;Not reported: 6 of 17'/>
+   <rect id='figS1_reporting_e15' x='105.32' y='176.37' width='150.49' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Time of testing&amp;lt;br/&amp;gt;Reported: 9 of 17'/>
+   <rect id='figS1_reporting_e16' x='255.81' y='176.37' width='133.77' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Time of testing&amp;lt;br/&amp;gt;Not reported: 8 of 17'/>
+   <rect id='figS1_reporting_e17' x='105.32' y='157.62' width='133.77' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Light intensity (lux)&amp;lt;br/&amp;gt;Reported: 8 of 17'/>
+   <rect id='figS1_reporting_e18' x='239.09' y='157.62' width='150.49' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Light intensity (lux)&amp;lt;br/&amp;gt;Not reported: 9 of 17'/>
+   <rect id='figS1_reporting_e19' x='105.32' y='138.86' width='234.1' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Lighting description&amp;lt;br/&amp;gt;Reported: 14 of 17'/>
+   <rect id='figS1_reporting_e20' x='339.42' y='138.86' width='50.16' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Lighting description&amp;lt;br/&amp;gt;Not reported: 3 of 17'/>
+   <rect id='figS1_reporting_e21' x='105.32' y='120.11' width='217.38' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Prior behavioural testing&amp;lt;br/&amp;gt;Reported: 13 of 17'/>
+   <rect id='figS1_reporting_e22' x='322.7' y='120.11' width='50.16' height='14.06' fill='#F0C96B' fill-opacity='1' stroke='none' title='Prior behavioural testing&amp;lt;br/&amp;gt;Unclear: 3 of 17'/>
+   <rect id='figS1_reporting_e23' x='372.86' y='120.11' width='16.72' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Prior behavioural testing&amp;lt;br/&amp;gt;Not reported: 1 of 17'/>
+   <rect id='figS1_reporting_e24' x='105.32' y='101.36' width='167.21' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Handling&amp;lt;br/&amp;gt;Reported: 10 of 17'/>
+   <rect id='figS1_reporting_e25' x='272.53' y='101.36' width='117.05' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Handling&amp;lt;br/&amp;gt;Not reported: 7 of 17'/>
+   <rect id='figS1_reporting_e26' x='105.32' y='82.61' width='200.66' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Animal source&amp;lt;br/&amp;gt;Reported: 12 of 17'/>
+   <rect id='figS1_reporting_e27' x='305.98' y='82.61' width='83.61' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Animal source&amp;lt;br/&amp;gt;Not reported: 5 of 17'/>
+   <rect id='figS1_reporting_e28' x='105.32' y='63.85' width='217.38' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Body weight&amp;lt;br/&amp;gt;Reported: 13 of 17'/>
+   <rect id='figS1_reporting_e29' x='322.7' y='63.85' width='33.44' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Body weight&amp;lt;br/&amp;gt;Not reported: 2 of 17'/>
+   <rect id='figS1_reporting_e30' x='356.14' y='63.85' width='33.44' height='14.06' fill='#D9D9D9' fill-opacity='1' stroke='none' title='Body weight&amp;lt;br/&amp;gt;Not applicable (prenatal intervention): 2 of 17'/>
+   <rect id='figS1_reporting_e31' x='105.32' y='45.1' width='133.77' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Age at the EPM test&amp;lt;br/&amp;gt;Reported: 8 of 17'/>
+   <rect id='figS1_reporting_e32' x='239.09' y='45.1' width='50.16' height='14.06' fill='#F0C96B' fill-opacity='1' stroke='none' title='Age at the EPM test&amp;lt;br/&amp;gt;Unclear: 3 of 17'/>
+   <rect id='figS1_reporting_e33' x='289.26' y='45.1' width='100.33' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Age at the EPM test&amp;lt;br/&amp;gt;Not reported: 6 of 17'/>
+   <rect id='figS1_reporting_e34' x='105.32' y='26.35' width='133.77' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Age at intervention start&amp;lt;br/&amp;gt;Reported: 8 of 17'/>
+   <rect id='figS1_reporting_e35' x='239.09' y='26.35' width='16.72' height='14.06' fill='#F0C96B' fill-opacity='1' stroke='none' title='Age at intervention start&amp;lt;br/&amp;gt;Unclear: 1 of 17'/>
+   <rect id='figS1_reporting_e36' x='255.81' y='26.35' width='100.33' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Age at intervention start&amp;lt;br/&amp;gt;Not reported: 6 of 17'/>
+   <rect id='figS1_reporting_e37' x='356.14' y='26.35' width='33.44' height='14.06' fill='#D9D9D9' fill-opacity='1' stroke='none' title='Age at intervention start&amp;lt;br/&amp;gt;Not applicable (prenatal intervention): 2 of 17'/>
+   <rect x='105.32' y='22.13' width='295.63' height='303.79' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS1_reporting_c3)'>
+   <rect x='418.89' y='22.13' width='295.63' height='303.79' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <polyline points='418.89,314.67 714.52,314.67' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,295.91 714.52,295.91' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,277.16 714.52,277.16' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,258.41 714.52,258.41' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,239.66 714.52,239.66' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,220.91 714.52,220.91' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,202.15 714.52,202.15' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,183.40 714.52,183.40' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,164.65 714.52,164.65' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,145.90 714.52,145.90' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,127.14 714.52,127.14' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,108.39 714.52,108.39' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,89.64 714.52,89.64' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,70.89 714.52,70.89' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,52.13 714.52,52.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,33.38 714.52,33.38' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='418.89,325.92 418.89,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='489.95,325.92 489.95,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='561.02,325.92 561.02,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='632.08,325.92 632.08,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='703.15,325.92 703.15,22.13' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <rect id='figS1_reporting_e38' x='418.89' y='307.63' width='284.26' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Starting position&amp;lt;br/&amp;gt;Reported: 41 of 41'/>
+   <rect id='figS1_reporting_e39' x='418.89' y='288.88' width='284.26' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Maze height&amp;lt;br/&amp;gt;Reported: 41 of 41'/>
+   <rect id='figS1_reporting_e40' x='418.89' y='270.13' width='284.26' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Closed-arm wall height&amp;lt;br/&amp;gt;Reported: 41 of 41'/>
+   <rect id='figS1_reporting_e41' x='418.89' y='251.38' width='284.26' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Arm length&amp;lt;br/&amp;gt;Reported: 41 of 41'/>
+   <rect id='figS1_reporting_e42' x='418.89' y='232.63' width='284.26' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Apparatus material&amp;lt;br/&amp;gt;Reported: 41 of 41'/>
+   <rect id='figS1_reporting_e43' x='418.89' y='213.87' width='228.8' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Room habituation&amp;lt;br/&amp;gt;Reported: 33 of 41'/>
+   <rect id='figS1_reporting_e44' x='647.68' y='213.87' width='48.53' height='14.06' fill='#F0C96B' fill-opacity='1' stroke='none' title='Room habituation&amp;lt;br/&amp;gt;Unclear: 7 of 41'/>
+   <rect id='figS1_reporting_e45' x='696.22' y='213.87' width='6.93' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Room habituation&amp;lt;br/&amp;gt;Not reported: 1 of 41'/>
+   <rect id='figS1_reporting_e46' x='418.89' y='195.12' width='284.26' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Circadian phase&amp;lt;br/&amp;gt;Reported: 41 of 41'/>
+   <rect id='figS1_reporting_e47' x='418.89' y='176.37' width='277.33' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Time of testing&amp;lt;br/&amp;gt;Reported: 40 of 41'/>
+   <rect id='figS1_reporting_e48' x='696.22' y='176.37' width='6.93' height='14.06' fill='#F0C96B' fill-opacity='1' stroke='none' title='Time of testing&amp;lt;br/&amp;gt;Unclear: 1 of 41'/>
+   <rect id='figS1_reporting_e49' x='418.89' y='157.62' width='187.2' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Light intensity (lux)&amp;lt;br/&amp;gt;Reported: 27 of 41'/>
+   <rect id='figS1_reporting_e50' x='606.08' y='157.62' width='97.07' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Light intensity (lux)&amp;lt;br/&amp;gt;Not reported: 14 of 41'/>
+   <rect id='figS1_reporting_e51' x='418.89' y='138.86' width='263.46' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Lighting description&amp;lt;br/&amp;gt;Reported: 38 of 41'/>
+   <rect id='figS1_reporting_e52' x='682.35' y='138.86' width='20.8' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Lighting description&amp;lt;br/&amp;gt;Not reported: 3 of 41'/>
+   <rect id='figS1_reporting_e53' x='418.89' y='120.11' width='284.26' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Prior behavioural testing&amp;lt;br/&amp;gt;Reported: 41 of 41'/>
+   <rect id='figS1_reporting_e54' x='418.89' y='101.36' width='263.46' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Handling&amp;lt;br/&amp;gt;Reported: 38 of 41'/>
+   <rect id='figS1_reporting_e55' x='682.35' y='101.36' width='20.8' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Handling&amp;lt;br/&amp;gt;Not reported: 3 of 41'/>
+   <rect id='figS1_reporting_e56' x='418.89' y='82.61' width='277.33' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Animal source&amp;lt;br/&amp;gt;Reported: 40 of 41'/>
+   <rect id='figS1_reporting_e57' x='696.22' y='82.61' width='6.93' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Animal source&amp;lt;br/&amp;gt;Not reported: 1 of 41'/>
+   <rect id='figS1_reporting_e58' x='418.89' y='63.85' width='249.6' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Body weight&amp;lt;br/&amp;gt;Reported: 36 of 41'/>
+   <rect id='figS1_reporting_e59' x='668.48' y='63.85' width='6.93' height='14.06' fill='#F0C96B' fill-opacity='1' stroke='none' title='Body weight&amp;lt;br/&amp;gt;Unclear: 1 of 41'/>
+   <rect id='figS1_reporting_e60' x='675.42' y='63.85' width='6.93' height='14.06' fill='#C8443A' fill-opacity='1' stroke='none' title='Body weight&amp;lt;br/&amp;gt;Not reported: 1 of 41'/>
+   <rect id='figS1_reporting_e61' x='682.35' y='63.85' width='20.8' height='14.06' fill='#D9D9D9' fill-opacity='1' stroke='none' title='Body weight&amp;lt;br/&amp;gt;Not applicable (prenatal intervention): 3 of 41'/>
+   <rect id='figS1_reporting_e62' x='418.89' y='45.1' width='277.33' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Age at the EPM test&amp;lt;br/&amp;gt;Reported: 40 of 41'/>
+   <rect id='figS1_reporting_e63' x='696.22' y='45.1' width='6.93' height='14.06' fill='#F0C96B' fill-opacity='1' stroke='none' title='Age at the EPM test&amp;lt;br/&amp;gt;Unclear: 1 of 41'/>
+   <rect id='figS1_reporting_e64' x='418.89' y='26.35' width='256.53' height='14.06' fill='#4A90C2' fill-opacity='1' stroke='none' title='Age at intervention start&amp;lt;br/&amp;gt;Reported: 37 of 41'/>
+   <rect id='figS1_reporting_e65' x='675.42' y='26.35' width='6.93' height='14.06' fill='#F0C96B' fill-opacity='1' stroke='none' title='Age at intervention start&amp;lt;br/&amp;gt;Unclear: 1 of 41'/>
+   <rect id='figS1_reporting_e66' x='682.35' y='26.35' width='20.8' height='14.06' fill='#D9D9D9' fill-opacity='1' stroke='none' title='Age at intervention start&amp;lt;br/&amp;gt;Not applicable (prenatal intervention): 3 of 41'/>
+   <rect x='418.89' y='22.13' width='295.63' height='303.79' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='round'/>
+  </g>
+  <g clip-path='url(#figS1_reporting_c4)'>
+   <rect x='105.32' y='5.48' width='295.63' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='206.29' y='16.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>Original studies (n = 17)</text>
+  </g>
+  <g clip-path='url(#figS1_reporting_c5)'>
+   <rect x='418.89' y='5.48' width='295.63' height='16.65' fill='#EDEDED' fill-opacity='1' stroke='none'/>
+   <text x='526.22' y='16.83' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#1A1A1A' fill-opacity='1'>Replications (n = 41)</text>
+  </g>
+  <g clip-path='url(#figS1_reporting_c1)'>
+   <polyline points='105.32,328.66 105.32,325.92' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='176.39,328.66 176.39,325.92' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='247.45,328.66 247.45,325.92' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='318.52,328.66 318.52,325.92' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='389.58,328.66 389.58,325.92' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='98.96' y='336.9' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0%</text>
+   <text x='167.58' y='336.9' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25%</text>
+   <text x='238.64' y='336.9' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>50%</text>
+   <text x='309.71' y='336.9' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>75%</text>
+   <text x='378.33' y='336.9' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>100%</text>
+   <polyline points='418.89,328.66 418.89,325.92' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='489.95,328.66 489.95,325.92' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='561.02,328.66 561.02,325.92' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='632.08,328.66 632.08,325.92' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='703.15,328.66 703.15,325.92' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='412.53' y='336.9' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>0%</text>
+   <text x='481.14' y='336.9' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>25%</text>
+   <text x='552.21' y='336.9' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>50%</text>
+   <text x='623.28' y='336.9' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>75%</text>
+   <text x='691.89' y='336.9' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>100%</text>
+   <text x='37.27' y='317.69' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Starting position</text>
+   <text x='52.44' y='298.94' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Maze height</text>
+   <text x='10.89' y='280.19' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Closed-arm wall height</text>
+   <text x='57.83' y='261.44' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Arm length</text>
+   <text x='26.52' y='242.68' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Apparatus material</text>
+   <text x='31.4' y='223.93' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Room habituation</text>
+   <text x='36.79' y='205.18' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Circadian phase</text>
+   <text x='42.99' y='186.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Time of testing</text>
+   <text x='27.01' y='167.68' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Light intensity (lux)</text>
+   <text x='24.55' y='148.92' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Lighting description</text>
+   <text x='5.48' y='130.17' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Prior behavioural testing</text>
+   <text x='65.66' y='111.42' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Handling</text>
+   <text x='44.63' y='92.67' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Animal source</text>
+   <text x='52.45' y='73.91' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Body weight</text>
+   <text x='22.1' y='55.16' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Age at the EPM test</text>
+   <text x='7.42' y='36.41' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif' fill='#333333' fill-opacity='1'>Age at intervention start</text>
+   <polyline points='102.58,314.67 105.32,314.67' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,295.91 105.32,295.91' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,277.16 105.32,277.16' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,258.41 105.32,258.41' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,239.66 105.32,239.66' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,220.91 105.32,220.91' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,202.15 105.32,202.15' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,183.40 105.32,183.40' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,164.65 105.32,164.65' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,145.90 105.32,145.90' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,127.14 105.32,127.14' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,108.39 105.32,108.39' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,89.64 105.32,89.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,70.89 105.32,70.89' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,52.13 105.32,52.13' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <polyline points='102.58,33.38 105.32,33.38' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>
+   <text x='384.54' y='349.04' font-size='8.25pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Proportion</text>
+   <rect x='221.05' y='362.28' width='377.74' height='28.24' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='226.53' y='367.76' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='227.24' y='368.47' width='15.86' height='15.86' fill='#4A90C2' fill-opacity='1' stroke='none'/>
+   <rect x='290.98' y='367.76' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='291.69' y='368.47' width='15.86' height='15.86' fill='#F0C96B' fill-opacity='1' stroke='none'/>
+   <rect x='349.54' y='367.76' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='350.25' y='368.47' width='15.86' height='15.86' fill='#C8443A' fill-opacity='1' stroke='none'/>
+   <rect x='426.71' y='367.76' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>
+   <rect x='427.42' y='368.47' width='15.86' height='15.86' fill='#D9D9D9' fill-opacity='1' stroke='none'/>
+   <text x='249.29' y='379.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Reported</text>
+   <text x='313.74' y='379.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Unclear</text>
+   <text x='372.3' y='379.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Not reported</text>
+   <text x='449.47' y='379.43' font-size='6.6pt' font-family='Liberation Sans, Arial, Helvetica, sans-serif'>Not applicable (prenatal intervention)</text>
+  </g>
+ </g>
+</svg>

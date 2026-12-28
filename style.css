@@ -1,0 +1,61 @@
+/* Shared by index.html and explore.html */
+:root{color-scheme:light;--ink:#14212b;--soft:#51616d;--line:#d9e0e4;--teal:#17695f;--dark:#123c3a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 "Source Sans 3","Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+header{background:var(--dark);color:#fff;padding:36px 0 32px}
+header h1{font-size:clamp(30px,5vw,44px);line-height:1.08;margin:0 0 12px}
+header p{max-width:68ch;margin:0;color:#dcebe8;font-size:17px}
+header a{color:#fff}
+nav{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;padding:12px 10px;text-decoration:none;color:var(--ink);font-size:15px}
+nav a:hover{text-decoration:underline}
+.stage{padding:40px 0 0}
+.stage h2{font-size:28px;margin:0;line-height:1.2}
+.stage>.wrap>p{margin:4px 0 0;color:var(--soft)}
+article{padding:32px 0;border-bottom:1px solid var(--line)}
+article h3{font-size:22px;line-height:1.25;margin:0 0 14px}
+.plot{overflow-x:auto}
+.plot svg,.plot img{display:block;width:100%;height:auto;max-width:var(--w,1000px)}
+.plot [title]{cursor:pointer}
+.panel h4{margin:0 0 4px;font-size:16px}
+.panel ul{margin:0 0 14px;padding-left:18px}
+.files{font-size:15px;color:var(--soft)}
+button,.button,select{font:inherit;min-height:44px;border-radius:4px}
+.button{display:inline-flex;align-items:center;background:var(--teal);color:#fff;padding:0 16px;text-decoration:none}
+.button:hover{background:var(--dark)}
+select{border:1px solid #8b9aa3;background:#fff;color:var(--ink);padding:0 10px;font-size:16px;margin:0 0 12px 8px}
+.comment{border-left:2px solid var(--line);padding:2px 0 2px 14px;margin:12px 0;max-width:75ch;white-space:pre-wrap;overflow-wrap:anywhere}
+.comment b{display:block;font-size:14px;color:var(--soft);font-weight:600}
+#tip{position:fixed;z-index:9;pointer-events:none;background:#14212b;color:#fff;font-size:14px;line-height:1.4;padding:8px 10px;border-radius:4px;white-space:pre-line;max-width:300px}
+footer{padding:28px 0 48px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.plot svg,.plot img{min-width:680px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.cta{display:inline-block;margin-top:16px;font-weight:600}
+[hidden]{display:none!important}
+.comments{margin-top:20px}
+.comments h4,#propose h4{margin:0 0 4px;font-size:16px}
+.comment-form{max-width:640px;margin-top:10px}
+.comment-form label{display:block;font-weight:600;font-size:15px;margin-bottom:10px}
+.comment-form input,.comment-form textarea{display:block;width:100%;font:inherit;font-weight:400;font-size:16px;color:var(--ink);background:#fff;border:1px solid #8b9aa3;border-radius:4px;padding:9px 10px;margin-top:4px}
+.comment-form button{border:0;cursor:pointer}
+.comment-form button:disabled{opacity:.6}
+.comment-form [role=status]{margin-left:10px;color:var(--soft);font-size:15px}
+.trap{position:absolute;left:-9999px}
+.caption{margin:16px 0 8px;max-width:90ch}
+.files{margin:0 0 14px}
+.tabs{display:flex;flex-wrap:wrap;border-bottom:1px solid #8b9aa3}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;border-radius:0;color:var(--ink);padding:0 14px;cursor:pointer}
+.tabs button:hover{color:var(--teal)}
+.tabs [aria-selected=true]{border-color:var(--teal);font-weight:600}
+.panel{padding:16px 0 4px}
+.columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 40px}
+.panel>ul{max-width:90ch}
+.panel li{margin-bottom:4px}
+.panel pre{overflow:auto;max-height:520px;background:#f4f6f7;border:1px solid var(--line);border-radius:4px;padding:14px;font:13px/1.5 Consolas,Menlo,monospace;margin:12px 0 0}
+.panel img{display:block;width:100%;max-width:900px;height:auto;border:1px solid var(--line);margin:0 0 12px}
+.copy{background:#fff;border:1px solid #8b9aa3;color:var(--ink);padding:0 14px;cursor:pointer}
