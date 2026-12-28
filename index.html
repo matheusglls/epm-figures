@@ -139,7 +139,7 @@ const tip = document.getElementById("tip");
 document.addEventListener("pointerover", e => {
   const mark = e.target.closest(".plot [title]");
   tip.hidden = !mark;
-  if (mark) tip.textContent = mark.getAttribute("title").replace(/&lt;br\/&gt;|<br\/>/g, "\n");
+    if (mark) tip.textContent = mark.getAttribute("title").replace(/&lt;br\/&gt;|<br\/>/g, "\n").replace(/&#39;/g, "'");
 });
 document.addEventListener("pointermove", e => {
   if (tip.hidden) return;
