@@ -1,7 +1,7 @@
 // Comments on the web page. People write a name and a comment; no account is needed.
 // They are stored in a Google Sheet through code/comments.gs (see the README).
 // Paste the address of the Google web app here:
-const COMMENTS_URL = "";
+const COMMENTS_URL = "https://script.google.com/macros/s/AKfycbz_r34YAzzqRhjWaxw908Pdgr0QDPynWjBfSqPKpct-t66H3WOdVya3HJe3ICx97Z2c/exec";
 
 // All comments are read once and shared by the forms on the page
 const allComments = !COMMENTS_URL ? Promise.resolve([])
